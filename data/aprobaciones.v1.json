@@ -820,6 +820,146 @@
       },
       "revisionIndependienteChatGPT": "OPCIONAL_NO_REALIZADA",
       "funcionamiento": "PROBADA_POR_CLAUDE"
+    },
+    {
+      "id": "documento-claro",
+      "revision": 1,
+      "sha256": "8009ee498bc8d7c1f46e6e4f7fa69b13bdd07694c98ff74497ff7747fc309ecb",
+      "modalidad": "opcion-A",
+      "estadoRevision": "AUTOVERIFICADA_POR_CLAUDE",
+      "autoverificacion": {
+        "por": "Claude",
+        "fecha": "2026-11-11",
+        "alcance": "fuentes abiertas y comprobadas por Claude; controles automáticos del lote; prueba local en la app"
+      },
+      "publicacion": "AUTORIZADA_POR_DELEGACION_GENERAL_DE_MAX",
+      "delegacion": {
+        "por": "Max Monsalves Blanco",
+        "fecha": "2026-10-20",
+        "referencia": "Declaración expresa de Max del 20-10-2026 (\"dale opcion A\"), confirmada a ChatGPT"
+      },
+      "revisionIndependienteChatGPT": "OPCIONAL_NO_REALIZADA",
+      "funcionamiento": "PROBADA_POR_CLAUDE"
+    },
+    {
+      "id": "proporciones-perfectas",
+      "revision": 1,
+      "sha256": "281f1c0b34b18889ac8da7ec25898c3135be62d81ba6c80bcf26cfc39b15dfdf",
+      "modalidad": "opcion-A",
+      "estadoRevision": "AUTOVERIFICADA_POR_CLAUDE",
+      "autoverificacion": {
+        "por": "Claude",
+        "fecha": "2026-11-11",
+        "alcance": "fuentes abiertas y comprobadas por Claude; controles automáticos del lote; prueba local en la app"
+      },
+      "publicacion": "AUTORIZADA_POR_DELEGACION_GENERAL_DE_MAX",
+      "delegacion": {
+        "por": "Max Monsalves Blanco",
+        "fecha": "2026-10-20",
+        "referencia": "Declaración expresa de Max del 20-10-2026 (\"dale opcion A\"), confirmada a ChatGPT"
+      },
+      "revisionIndependienteChatGPT": "OPCIONAL_NO_REALIZADA",
+      "funcionamiento": "PROBADA_POR_CLAUDE"
+    },
+    {
+      "id": "ceramica-diaguita",
+      "revision": 1,
+      "sha256": "2ddb3d60330445ca86d313ee09e3cc7668cbf715f82fc059ea3d2fa9c0e8b68f",
+      "modalidad": "opcion-A",
+      "estadoRevision": "AUTOVERIFICADA_POR_CLAUDE",
+      "autoverificacion": {
+        "por": "Claude",
+        "fecha": "2026-11-11",
+        "alcance": "fuentes abiertas y comprobadas por Claude; controles automáticos del lote; prueba local en la app"
+      },
+      "publicacion": "AUTORIZADA_POR_DELEGACION_GENERAL_DE_MAX",
+      "delegacion": {
+        "por": "Max Monsalves Blanco",
+        "fecha": "2026-10-20",
+        "referencia": "Declaración expresa de Max del 20-10-2026 (\"dale opcion A\"), confirmada a ChatGPT"
+      },
+      "revisionIndependienteChatGPT": "OPCIONAL_NO_REALIZADA",
+      "funcionamiento": "PROBADA_POR_CLAUDE"
+    },
+    {
+      "id": "cinturon-seguridad",
+      "revision": 1,
+      "sha256": "cc165d3e351111c951006f504748ea44eb96ff3b7a4f6f240d342b2621e1fd05",
+      "modalidad": "opcion-A",
+      "estadoRevision": "AUTOVERIFICADA_POR_CLAUDE",
+      "autoverificacion": {
+        "por": "Claude",
+        "fecha": "2026-11-11",
+        "alcance": "fuentes abiertas y comprobadas por Claude; controles automáticos del lote; prueba local en la app"
+      },
+      "publicacion": "AUTORIZADA_POR_DELEGACION_GENERAL_DE_MAX",
+      "delegacion": {
+        "por": "Max Monsalves Blanco",
+        "fecha": "2026-10-20",
+        "referencia": "Declaración expresa de Max del 20-10-2026 (\"dale opcion A\"), confirmada a ChatGPT"
+      },
+      "revisionIndependienteChatGPT": "OPCIONAL_NO_REALIZADA",
+      "funcionamiento": "PROBADA_POR_CLAUDE"
+    },
+    {
+      "id": "codigo-qr",
+      "revision": 1,
+      "sha256": "3c058f83a1605753dfef5d033107d8c16718bd4c0a8da17cc0fd423b4e715d54",
+      "modalidad": "opcion-A",
+      "estadoRevision": "AUTOVERIFICADA_POR_CLAUDE",
+      "autoverificacion": {
+        "por": "Claude",
+        "fecha": "2026-11-11",
+        "alcance": "fuentes abiertas y comprobadas por Claude; controles automáticos del lote; prueba local en la app"
+      },
+      "publicacion": "AUTORIZADA_POR_DELEGACION_GENERAL_DE_MAX",
+      "delegacion": {
+        "por": "Max Monsalves Blanco",
+        "fecha": "2026-10-20",
+        "referencia": "Declaración expresa de Max del 20-10-2026 (\"dale opcion A\"), confirmada a ChatGPT"
+      },
+      "revisionIndependienteChatGPT": "OPCIONAL_NO_REALIZADA",
+      "funcionamiento": "PROBADA_POR_CLAUDE"
+    },
+    {
+      "id": "hervir-altura",
+      "revision": 1,
+      "sha256": "8a848abfed36d86c2db9e020ddd5f8ae14e72a892e4a2dbb1f0babf8fd882b7e",
+      "modalidad": "opcion-A",
+      "estadoRevision": "AUTOVERIFICADA_POR_CLAUDE",
+      "autoverificacion": {
+        "por": "Claude",
+        "fecha": "2026-11-11",
+        "alcance": "fuentes abiertas y comprobadas por Claude; controles automáticos del lote; prueba local en la app"
+      },
+      "publicacion": "AUTORIZADA_POR_DELEGACION_GENERAL_DE_MAX",
+      "delegacion": {
+        "por": "Max Monsalves Blanco",
+        "fecha": "2026-10-20",
+        "referencia": "Declaración expresa de Max del 20-10-2026 (\"dale opcion A\"), confirmada a ChatGPT"
+      },
+      "revisionIndependienteChatGPT": "OPCIONAL_NO_REALIZADA",
+      "funcionamiento": "PROBADA_POR_CLAUDE"
+    },
+    {
+      "id": "hierro-oxido",
+      "revision": 1,
+      "sha256": "b26eeeb80966ca179fdf76224b8605814a8e0676f376cd9b4cea876d4069e05b",
+      "modalidad": "opcion-A",
+      "estadoRevision": "AUTOVERIFICADA_POR_CLAUDE",
+      "autoverificacion": {
+        "por": "Claude",
+        "fecha": "2026-11-11",
+        "alcance": "fuentes abiertas y comprobadas por Claude; controles automáticos del lote; prueba local en la app"
+      },
+      "publicacion": "AUTORIZADA_POR_DELEGACION_GENERAL_DE_MAX",
+      "delegacion": {
+        "por": "Max Monsalves Blanco",
+        "fecha": "2026-10-20",
+        "referencia": "Declaración expresa de Max del 20-10-2026 (\"dale opcion A\"), confirmada a ChatGPT"
+      },
+      "revisionIndependienteChatGPT": "OPCIONAL_NO_REALIZADA",
+      "funcionamiento": "PROBADA_POR_CLAUDE"
     }
   ],
   "reglas": [

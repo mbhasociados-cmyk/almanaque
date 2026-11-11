@@ -1,0 +1,179 @@
+{
+  "schemaVersion": "2.0",
+  "id": "ceramica-diaguita",
+  "revision": 1,
+  "idioma": "es-CL",
+  "disciplina": "Historia",
+  "familia": "historia",
+  "titulo": "¿Qué nos puede contar una pieza de cerámica diaguita?",
+  "subtitulo": "Colores, formas y rostros que hablan de un pueblo del Norte Chico.",
+  "minutosEstimados": 5,
+  "tarjetas": [
+    {
+      "id": "c1",
+      "tipo": "portada",
+      "titulo": "¿Qué nos puede contar una pieza de cerámica diaguita?",
+      "texto": "Hace siglos, entre los ríos Elqui y Choapa, los diaguitas hicieron y pintaron vasijas. ¿Qué nos dicen hoy?",
+      "fuenteIds": [
+        "mc-diaguita"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Una escudilla pintada con figuras geométricas, de la zona entre los ríos Elqui y Choapa</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><path d=\"M85.0 62 L235.0 62 C235.0 118.0 197.5 132 160 132 C122.5 132 85.0 118.0 85.0 62 Z\" class=\"as-svg__warm\"/><path d=\"M85.0 62 L235.0 62 C235.0 118.0 197.5 132 160 132 C122.5 132 85.0 118.0 85.0 62 Z\" class=\"as-svg__ink\"/><path d=\"M100.0 88 L110.0 74 L120.0 88 Z\" class=\"as-svg__fill\"/><path d=\"M120.0 88 L130.0 74 L140.0 88 Z\" class=\"as-svg__fill\"/><path d=\"M140.0 88 L150.0 74 L160.0 88 Z\" class=\"as-svg__fill\"/><path d=\"M160.0 88 L170.0 74 L180.0 88 Z\" class=\"as-svg__fill\"/><path d=\"M180.0 88 L190.0 74 L200.0 88 Z\" class=\"as-svg__fill\"/><path d=\"M200.0 88 L210.0 74 L220.0 88 Z\" class=\"as-svg__fill\"/><line x1=\"104.0\" y1=\"72\" x2=\"216.0\" y2=\"72\" class=\"as-svg__ink\" /><line x1=\"108.0\" y1=\"90\" x2=\"212.0\" y2=\"90\" class=\"as-svg__ink\" /><path d=\"M110 108 L118.0 98 L126.0 108 L134.0 98 L142.0 108 L150.0 98 L158.0 108 L166.0 98 L174.0 108 L182.0 98 L190.0 108 L198.0 98 L206.0 108\" class=\"as-svg__ink\" stroke-width=\"2.5\"/><text x=\"160\" y=\"40\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">¿qué nos cuenta?</text><text x=\"160\" y=\"172\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">entre los ríos Elqui y Choapa</text></svg>"
+    },
+    {
+      "id": "c2",
+      "tipo": "idea",
+      "titulo": "Tres colores",
+      "texto": "La cerámica diaguita se decoraba con pintura negra, roja y blanca, con figuras geométricas. Seguía patrones de simetría muy elaborados.",
+      "fuenteIds": [
+        "mc-diaguita"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Una vasija decorada con figuras geométricas simétricas pintadas en negro, rojo y blanco</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><path d=\"M75.0 40 L245.0 40 C245.0 104.0 202.5 120 160 120 C117.5 120 75.0 104.0 75.0 40 Z\" class=\"as-svg__warm\"/><path d=\"M75.0 40 L245.0 40 C245.0 104.0 202.5 120 160 120 C117.5 120 75.0 104.0 75.0 40 Z\" class=\"as-svg__ink\"/><path d=\"M90.0 66 L100.0 52 L110.0 66 Z\" class=\"as-svg__fill\"/><path d=\"M110.0 66 L120.0 52 L130.0 66 Z\" class=\"as-svg__fill\"/><path d=\"M130.0 66 L140.0 52 L150.0 66 Z\" class=\"as-svg__fill\"/><path d=\"M150.0 66 L160.0 52 L170.0 66 Z\" class=\"as-svg__fill\"/><path d=\"M170.0 66 L180.0 52 L190.0 66 Z\" class=\"as-svg__fill\"/><path d=\"M190.0 66 L200.0 52 L210.0 66 Z\" class=\"as-svg__fill\"/><path d=\"M210.0 66 L220.0 52 L230.0 66 Z\" class=\"as-svg__fill\"/><line x1=\"94.0\" y1=\"50\" x2=\"226.0\" y2=\"50\" class=\"as-svg__ink\" /><line x1=\"98.0\" y1=\"68\" x2=\"222.0\" y2=\"68\" class=\"as-svg__ink\" /><path d=\"M100 92 L108.0 82 L116.0 92 L124.0 82 L132.0 92 L140.0 82 L148.0 92 L156.0 82 L164.0 92 L172.0 82 L180.0 92 L188.0 82 L196.0 92 L204.0 82 L212.0 92 L220.0 82\" class=\"as-svg__ink\" stroke-width=\"2.5\"/><line x1=\"160\" y1=\"40\" x2=\"160\" y2=\"120\" class=\"as-svg__ink\" stroke-dasharray=\"4 4\"/><text x=\"160\" y=\"150\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">negro, rojo y blanco</text><text x=\"160\" y=\"174\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">figuras geométricas simétricas</text></svg>"
+    },
+    {
+      "id": "c3",
+      "tipo": "pregunta",
+      "pregunta": "Los diaguitas introdujeron una forma nueva, el jarro pato. ¿Qué tiene de especial?",
+      "correctaId": "a",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Es asimétrico",
+          "retro": "¡Exacto! Memoria Chilena lo menciona entre las formas nuevas y asimétricas."
+        },
+        {
+          "id": "b",
+          "texto": "Es de metal",
+          "retro": "No: es una pieza de cerámica."
+        },
+        {
+          "id": "c",
+          "texto": "No lleva decoración",
+          "retro": "No: lo que lo distingue es su forma asimétrica."
+        }
+      ],
+      "fuenteIds": [
+        "mc-diaguita"
+      ]
+    },
+    {
+      "id": "c4",
+      "tipo": "idea",
+      "titulo": "Una historia en fases",
+      "texto": "Los arqueólogos dividen la cultura diaguita en tres fases, entre el año 900 y 1536. La primera se reconoce, entre otras cosas, por vasijas parecidas a las de la cultura Las Ánimas.",
+      "fuenteIds": [
+        "mc-diaguita"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Una línea de tiempo desde el año 900 hasta 1536, dividida en tres fases: I, II y III</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><line x1=\"30\" y1=\"100\" x2=\"290\" y2=\"100\" class=\"as-svg__ink\" stroke-width=\"3\"/><rect x=\"30\" y=\"80\" width=\"86\" height=\"40\" rx=\"4\" class=\"as-svg__soft\"/><rect x=\"30\" y=\"80\" width=\"86\" height=\"40\" rx=\"4\" class=\"as-svg__ink\"/><rect x=\"116\" y=\"80\" width=\"98\" height=\"40\" rx=\"4\" class=\"as-svg__warm\"/><rect x=\"116\" y=\"80\" width=\"98\" height=\"40\" rx=\"4\" class=\"as-svg__ink\"/><rect x=\"214\" y=\"80\" width=\"76\" height=\"40\" rx=\"4\" class=\"as-svg__fill\"/><rect x=\"214\" y=\"80\" width=\"76\" height=\"40\" rx=\"4\" class=\"as-svg__ink\"/><text x=\"73\" y=\"106\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"18\">I</text><text x=\"165\" y=\"106\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"18\">II</text><text x=\"252\" y=\"106\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"18\">III</text><text x=\"30\" y=\"146\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">900</text><text x=\"290\" y=\"146\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">1536</text><text x=\"160\" y=\"46\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">tres fases</text><text x=\"160\" y=\"182\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">la fase I, por sus vasijas</text></svg>"
+    },
+    {
+      "id": "c5",
+      "tipo": "idea",
+      "titulo": "La huella del Inca",
+      "texto": "En la última fase, desde 1470, los diaguitas incorporaron formas y dibujos de la cerámica inca. Sus vasijas muestran ese contacto.",
+      "fuenteIds": [
+        "mc-diaguita"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Desde 1470, la cerámica diaguita incorporó formas y dibujos de la cerámica inca</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"ceramica-diaguita-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><rect x=\"22\" y=\"66\" width=\"86\" height=\"46\" rx=\"8\" class=\"as-svg__fill\"/><rect x=\"22\" y=\"66\" width=\"86\" height=\"46\" rx=\"8\" class=\"as-svg__ink\"/><text x=\"65\" y=\"95\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">Inca</text><line x1=\"116\" y1=\"89\" x2=\"160\" y2=\"89\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"3\" marker-end=\"url(#ceramica-diaguita-ah)\"/><path d=\"M176.0 70 L296.0 70 C296.0 118.0 266.0 130 236 130 C206.0 130 176.0 118.0 176.0 70 Z\" class=\"as-svg__warm\"/><path d=\"M176.0 70 L296.0 70 C296.0 118.0 266.0 130 236 130 C206.0 130 176.0 118.0 176.0 70 Z\" class=\"as-svg__ink\"/><path d=\"M186.0 96 L196.0 82 L206.0 96 Z\" class=\"as-svg__fill\"/><path d=\"M206.0 96 L216.0 82 L226.0 96 Z\" class=\"as-svg__fill\"/><path d=\"M226.0 96 L236.0 82 L246.0 96 Z\" class=\"as-svg__fill\"/><path d=\"M246.0 96 L256.0 82 L266.0 96 Z\" class=\"as-svg__fill\"/><path d=\"M266.0 96 L276.0 82 L286.0 96 Z\" class=\"as-svg__fill\"/><line x1=\"190.0\" y1=\"80\" x2=\"282.0\" y2=\"80\" class=\"as-svg__ink\" /><line x1=\"194.0\" y1=\"98\" x2=\"278.0\" y2=\"98\" class=\"as-svg__ink\" /><text x=\"160\" y=\"36\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">desde 1470</text><text x=\"160\" y=\"168\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">formas y dibujos incas</text><text x=\"160\" y=\"188\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">en las vasijas diaguitas</text></svg>"
+    },
+    {
+      "id": "c6",
+      "tipo": "pregunta",
+      "pregunta": "Una vasija diaguita tiene formas y dibujos incas. ¿Qué nos indica?",
+      "correctaId": "b",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Que es anterior al año 900",
+          "retro": "No: la influencia inca corresponde a la última fase, desde 1470."
+        },
+        {
+          "id": "b",
+          "texto": "Que es de la época de contacto con el Imperio Inca",
+          "retro": "¡Así es! Esa influencia marca la última fase, desde 1470."
+        },
+        {
+          "id": "c",
+          "texto": "Que los diaguitas no pintaban sus vasijas",
+          "retro": "No: la cerámica diaguita se pintaba en negro, rojo y blanco."
+        }
+      ],
+      "fuenteIds": [
+        "mc-diaguita"
+      ]
+    },
+    {
+      "id": "c7",
+      "tipo": "revelar",
+      "titulo": "Rostros en la greda",
+      "texto": "Además de figuras geométricas, en la cerámica diaguita aparecen rostros. ¿De qué?",
+      "revelado": "De aves, felinos y reptiles, según el Museo Chileno de Arte Precolombino.",
+      "fuenteIds": [
+        "precolombino"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Tres rostros simples, de ave, de felino y de reptil, como los que aparecen en la cerámica diaguita</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><circle cx=\"64\" cy=\"86\" r=\"30\" class=\"as-svg__warm\"/><circle cx=\"64\" cy=\"86\" r=\"30\" class=\"as-svg__ink\"/><path d=\"M90 86 L112 92 L90 98 Z\" class=\"as-svg__fill\"/><circle cx=\"64\" cy=\"78\" r=\"4\" class=\"as-svg__label\"/><path d=\"M134 104 L134 64 L148 76 L172 76 L186 64 L186 104 C186 124 134 124 134 104 Z\" class=\"as-svg__warm\"/><path d=\"M134 104 L134 64 L148 76 L172 76 L186 64 L186 104 C186 124 134 124 134 104 Z\" class=\"as-svg__ink\"/><circle cx=\"150\" cy=\"92\" r=\"4\" class=\"as-svg__label\"/><circle cx=\"170\" cy=\"92\" r=\"4\" class=\"as-svg__label\"/><line x1=\"124\" y1=\"104\" x2=\"146\" y2=\"102\" class=\"as-svg__ink\" /><line x1=\"174\" y1=\"102\" x2=\"196\" y2=\"104\" class=\"as-svg__ink\" /><path d=\"M216 98 C216 74 290 74 302 92 C290 108 216 116 216 98 Z\" class=\"as-svg__warm\"/><path d=\"M216 98 C216 74 290 74 302 92 C290 108 216 116 216 98 Z\" class=\"as-svg__ink\"/><circle cx=\"240\" cy=\"88\" r=\"4\" class=\"as-svg__label\"/><text x=\"64\" y=\"150\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">ave</text><text x=\"160\" y=\"150\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">felino</text><text x=\"258\" y=\"150\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">reptil</text><text x=\"160\" y=\"184\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">rostros en la greda</text></svg>"
+    },
+    {
+      "id": "c8",
+      "tipo": "dato",
+      "texto": "Para el Museo Chileno de Arte Precolombino, los diaguitas sintieron la necesidad de representarse a sí mismos en su cerámica.",
+      "fuenteIds": [
+        "precolombino"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Una vasija con un rostro pintado: los diaguitas se representaron a sí mismos en su cerámica</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><path d=\"M85.0 44 L235.0 44 C235.0 116.0 197.5 134 160 134 C122.5 134 85.0 116.0 85.0 44 Z\" class=\"as-svg__warm\"/><path d=\"M85.0 44 L235.0 44 C235.0 116.0 197.5 134 160 134 C122.5 134 85.0 116.0 85.0 44 Z\" class=\"as-svg__ink\"/><circle cx=\"136\" cy=\"76\" r=\"6\" class=\"as-svg__fill\"/><circle cx=\"136\" cy=\"76\" r=\"6\" class=\"as-svg__ink\"/><circle cx=\"184\" cy=\"76\" r=\"6\" class=\"as-svg__fill\"/><circle cx=\"184\" cy=\"76\" r=\"6\" class=\"as-svg__ink\"/><path d=\"M160 82 L160 102\" class=\"as-svg__ink\" stroke-width=\"2.5\"/><path d=\"M144 114 L176 114\" class=\"as-svg__ink\" stroke-width=\"2.5\"/><text x=\"160\" y=\"168\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">representarse</text><text x=\"160\" y=\"188\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">a sí mismos</text></svg>"
+    }
+  ],
+  "resumen": {
+    "titulo": "La cerámica diaguita",
+    "puntos": [
+      "Se pintaba en negro, rojo y blanco, con figuras geométricas y simetrías elaboradas.",
+      "Sus formas y dibujos ayudan a reconocer fases, desde el año 900 hasta 1536.",
+      "Desde 1470 muestra la influencia inca, y en ella aparecen rostros de aves, felinos y reptiles."
+    ]
+  },
+  "fuentes": [
+    {
+      "id": "mc-diaguita",
+      "entidad": "Memoria Chilena, Biblioteca Nacional de Chile",
+      "titulo": "Cultura Diaguita",
+      "url": "https://www.memoriachilena.gob.cl/602/w3-article-93148.html",
+      "ubicacion": "Texto principal",
+      "afirmaciones": [
+        "Entre los ríos Elqui y Choapa, el complejo Las Ánimas derivó en la cultura Diaguita",
+        "Diaguita I (900 a 1200 d.C.), relacionada con vasijas cerámicas e inhumaciones similares a las de Las Ánimas; Diaguita II (1200 a 1470); Diaguita III (1470 a 1536), con aculturación al Imperio Inca",
+        "La cerámica fue decorada con pintura negra, roja y blanca y diseños geométricos, con patrones de simetría más complejos que los de Las Ánimas",
+        "Introdujeron formas nuevas, asimétricas, como el jarro pato",
+        "En la fase III incorporaron formas e iconografía cerámica inca"
+      ],
+      "respalda": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5",
+        "c6"
+      ],
+      "consultadaEl": "2026-11-11"
+    },
+    {
+      "id": "precolombino",
+      "entidad": "Museo Chileno de Arte Precolombino",
+      "titulo": "El arte de ser Diaguita",
+      "url": "https://precolombino.cl/wp/?p=39200",
+      "ubicacion": "Títulos de las secciones de la exposición",
+      "afirmaciones": [
+        "Los diaguitas sintieron la necesidad de representarse a sí mismos en la cerámica",
+        "La cerámica diaguita exhibe rostros de aves, felinos y reptiles"
+      ],
+      "respalda": [
+        "c7",
+        "c8"
+      ],
+      "consultadaEl": "2026-11-11"
+    }
+  ],
+  "controlEditorial": {
+    "estado": "borrador",
+    "revisadoPor": null,
+    "fechaRevision": null
+  }
+}

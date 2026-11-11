@@ -1,0 +1,183 @@
+{
+  "schemaVersion": "2.0",
+  "id": "hervir-altura",
+  "revision": 1,
+  "idioma": "es-CL",
+  "disciplina": "Física cotidiana",
+  "familia": "fisica",
+  "titulo": "¿Por qué el agua hierve a distinta temperatura en la montaña?",
+  "subtitulo": "Menos aire encima, menos temperatura para hervir.",
+  "minutosEstimados": 5,
+  "tarjetas": [
+    {
+      "id": "c1",
+      "tipo": "portada",
+      "titulo": "¿Por qué el agua hierve a distinta temperatura en la montaña?",
+      "texto": "A nivel del mar, el agua hierve a 100 °C. En la montaña hierve a menos temperatura. ¿Por qué?",
+      "fuenteIds": [
+        "brit-hervir"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Una olla a nivel del mar hierve a 100 grados; otra en la montaña hierve a menos temperatura</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><path d=\"M150 200 L250 54 L320 200 Z\" class=\"as-svg__warm\"/><path d=\"M150 200 L250 54 L320 200 Z\" class=\"as-svg__ink\"/><rect x=\"30\" y=\"120\" width=\"60\" height=\"40\" rx=\"4\" class=\"as-svg__soft\"/><rect x=\"30\" y=\"120\" width=\"60\" height=\"40\" rx=\"4\" class=\"as-svg__ink\"/><rect x=\"33\" y=\"130\" width=\"54\" height=\"27\" rx=\"3\" class=\"as-svg__cool\"/><line x1=\"22\" y1=\"126\" x2=\"30\" y2=\"126\" class=\"as-svg__ink\" /><line x1=\"90\" y1=\"126\" x2=\"98\" y2=\"126\" class=\"as-svg__ink\" /><circle cx=\"42\" cy=\"114\" r=\"4\" class=\"as-svg__ink\"/><circle cx=\"54\" cy=\"104\" r=\"3\" class=\"as-svg__ink\"/><circle cx=\"64\" cy=\"116\" r=\"4\" class=\"as-svg__ink\"/><circle cx=\"76\" cy=\"106\" r=\"3\" class=\"as-svg__ink\"/><rect x=\"222\" y=\"60\" width=\"56\" height=\"34\" rx=\"4\" class=\"as-svg__soft\"/><rect x=\"222\" y=\"60\" width=\"56\" height=\"34\" rx=\"4\" class=\"as-svg__ink\"/><rect x=\"225\" y=\"70\" width=\"50\" height=\"21\" rx=\"3\" class=\"as-svg__cool\"/><line x1=\"214\" y1=\"66\" x2=\"222\" y2=\"66\" class=\"as-svg__ink\" /><line x1=\"278\" y1=\"66\" x2=\"286\" y2=\"66\" class=\"as-svg__ink\" /><circle cx=\"232\" cy=\"54\" r=\"4\" class=\"as-svg__ink\"/><circle cx=\"244\" cy=\"44\" r=\"3\" class=\"as-svg__ink\"/><circle cx=\"254\" cy=\"56\" r=\"4\" class=\"as-svg__ink\"/><circle cx=\"266\" cy=\"46\" r=\"3\" class=\"as-svg__ink\"/><line x1=\"0\" y1=\"168\" x2=\"150\" y2=\"168\" class=\"as-svg__coolline\"/><text x=\"60\" y=\"190\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">100 °C</text><text x=\"250\" y=\"118\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">menos</text><text x=\"60\" y=\"40\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">nivel del mar</text></svg>"
+    },
+    {
+      "id": "c2",
+      "tipo": "idea",
+      "titulo": "El aire presiona",
+      "texto": "El aire presiona sobre todo lo que toca. A nivel del mar esa presión es mayor, y a medida que se sube, disminuye.",
+      "fuenteIds": [
+        "usda-altura",
+        "brit-hervir"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Al nivel del mar el aire presiona más; en altura, la presión del aire es menor</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"hervir-altura-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><path d=\"M150 200 L240 70 L320 200 Z\" class=\"as-svg__warm\"/><path d=\"M150 200 L240 70 L320 200 Z\" class=\"as-svg__ink\"/><line x1=\"30\" y1=\"40\" x2=\"30\" y2=\"128\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"2\" marker-end=\"url(#hervir-altura-ah)\"/><line x1=\"60\" y1=\"40\" x2=\"60\" y2=\"128\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"2\" marker-end=\"url(#hervir-altura-ah)\"/><line x1=\"90\" y1=\"40\" x2=\"90\" y2=\"128\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"2\" marker-end=\"url(#hervir-altura-ah)\"/><line x1=\"120\" y1=\"40\" x2=\"120\" y2=\"128\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"2\" marker-end=\"url(#hervir-altura-ah)\"/><line x1=\"220\" y1=\"30\" x2=\"220\" y2=\"64\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"2\" marker-end=\"url(#hervir-altura-ah)\"/><line x1=\"260\" y1=\"30\" x2=\"260\" y2=\"64\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"2\" marker-end=\"url(#hervir-altura-ah)\"/><line x1=\"0\" y1=\"150\" x2=\"150\" y2=\"150\" class=\"as-svg__coolline\"/><text x=\"75\" y=\"176\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">más presión</text><text x=\"240\" y=\"186\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">menos presión</text></svg>"
+    },
+    {
+      "id": "c3",
+      "tipo": "pregunta",
+      "pregunta": "Si subes a un lugar alto, ¿qué pasa con la temperatura a la que hierve el agua?",
+      "correctaId": "b",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Sube",
+          "retro": "No: con menos presión del aire, el agua hierve a menos temperatura."
+        },
+        {
+          "id": "b",
+          "texto": "Baja",
+          "retro": "¡Exacto! En altura hay menos presión y el agua hierve antes."
+        },
+        {
+          "id": "c",
+          "texto": "No cambia",
+          "retro": "Sí cambia: depende de la presión del aire, que en altura es menor."
+        }
+      ],
+      "fuenteIds": [
+        "brit-hervir"
+      ]
+    },
+    {
+      "id": "c4",
+      "tipo": "idea",
+      "titulo": "Hervir es empujar al aire",
+      "texto": "El agua hierve cuando su vapor empuja con la misma fuerza que el aire que tiene encima. Con menos aire empujando, lo logra a menor temperatura.",
+      "fuenteIds": [
+        "brit-hervir"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>El vapor del agua empuja hacia arriba y el aire empuja hacia abajo; hierve cuando empujan con igual fuerza</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"hervir-altura-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><rect x=\"110\" y=\"110\" width=\"100\" height=\"56\" rx=\"4\" class=\"as-svg__soft\"/><rect x=\"110\" y=\"110\" width=\"100\" height=\"56\" rx=\"4\" class=\"as-svg__ink\"/><rect x=\"113\" y=\"120\" width=\"94\" height=\"43\" rx=\"3\" class=\"as-svg__cool\"/><line x1=\"102\" y1=\"116\" x2=\"110\" y2=\"116\" class=\"as-svg__ink\" /><line x1=\"210\" y1=\"116\" x2=\"218\" y2=\"116\" class=\"as-svg__ink\" /><circle cx=\"130\" cy=\"104\" r=\"4\" class=\"as-svg__ink\"/><circle cx=\"142\" cy=\"94\" r=\"3\" class=\"as-svg__ink\"/><circle cx=\"152\" cy=\"106\" r=\"4\" class=\"as-svg__ink\"/><circle cx=\"164\" cy=\"96\" r=\"3\" class=\"as-svg__ink\"/><line x1=\"140\" y1=\"96\" x2=\"140\" y2=\"40\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"4\" marker-end=\"url(#hervir-altura-ah)\"/><line x1=\"180\" y1=\"20\" x2=\"180\" y2=\"92\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"4\" marker-end=\"url(#hervir-altura-ah)\"/><text x=\"90\" y=\"60\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">vapor</text><text x=\"240\" y=\"50\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">aire</text><text x=\"160\" y=\"192\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">hierve cuando empujan igual</text></svg>"
+    },
+    {
+      "id": "c5",
+      "tipo": "idea",
+      "titulo": "Un ejemplo",
+      "texto": "A unos 2.300 metros de altura, el agua hierve a unos 92 °C, en vez de 100 °C.",
+      "fuenteIds": [
+        "usda-altura"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>En una montaña, a unos 2.300 metros, el agua hierve a unos 92 grados en vez de 100</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><path d=\"M60 200 L180 50 L300 200 Z\" class=\"as-svg__warm\"/><path d=\"M60 200 L180 50 L300 200 Z\" class=\"as-svg__ink\"/><rect x=\"152\" y=\"66\" width=\"56\" height=\"30\" rx=\"4\" class=\"as-svg__soft\"/><rect x=\"152\" y=\"66\" width=\"56\" height=\"30\" rx=\"4\" class=\"as-svg__ink\"/><rect x=\"155\" y=\"76\" width=\"50\" height=\"17\" rx=\"3\" class=\"as-svg__cool\"/><line x1=\"144\" y1=\"72\" x2=\"152\" y2=\"72\" class=\"as-svg__ink\" /><line x1=\"208\" y1=\"72\" x2=\"216\" y2=\"72\" class=\"as-svg__ink\" /><circle cx=\"162\" cy=\"60\" r=\"4\" class=\"as-svg__ink\"/><circle cx=\"174\" cy=\"50\" r=\"3\" class=\"as-svg__ink\"/><circle cx=\"184\" cy=\"62\" r=\"4\" class=\"as-svg__ink\"/><circle cx=\"196\" cy=\"52\" r=\"3\" class=\"as-svg__ink\"/><text x=\"66\" y=\"46\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">unos 2.300 m</text><text x=\"180\" y=\"130\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">unos 92 °C</text><text x=\"180\" y=\"160\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">en vez de 100 °C</text></svg>"
+    },
+    {
+      "id": "c6",
+      "tipo": "pregunta",
+      "pregunta": "Estás en la montaña y el agua ya hierve. ¿Sirve subir el fuego para cocinar más rápido?",
+      "correctaId": "a",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "No, no ayuda a cocinar más rápido",
+          "retro": "¡Así es! Según el Departamento de Agricultura de EE. UU., subir el fuego no acelera la cocción."
+        },
+        {
+          "id": "b",
+          "texto": "Sí, el agua se calienta mucho más",
+          "retro": "No: subir el fuego no ayuda a cocinar más rápido."
+        },
+        {
+          "id": "c",
+          "texto": "Sí, pero solo con la olla tapada",
+          "retro": "No: según el Departamento de Agricultura de EE. UU., subir el fuego no acelera la cocción."
+        }
+      ],
+      "fuenteIds": [
+        "usda-altura"
+      ]
+    },
+    {
+      "id": "c7",
+      "tipo": "revelar",
+      "titulo": "Cocinar en altura",
+      "texto": "Si el agua hierve a menos temperatura, ¿qué pasa con la cocción?",
+      "revelado": "Hay que cocinar por más tiempo. A unos 1.500 metros, las carnes cocidas en agua pueden tardar hasta un cuarto más.",
+      "fuenteIds": [
+        "usda-altura"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>En altura la cocción en agua toma más tiempo: a unos 1.500 metros, la carne puede tardar hasta un cuarto más</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"hervir-altura-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><circle cx=\"90\" cy=\"92\" r=\"46\" class=\"as-svg__soft\"/><circle cx=\"90\" cy=\"92\" r=\"46\" class=\"as-svg__ink\"/><path d=\"M90 92 L90 46 A46 46 0 0 1 136 92 Z\" class=\"as-svg__fill\"/><circle cx=\"90\" cy=\"92\" r=\"46\" class=\"as-svg__surface\"/><circle cx=\"90\" cy=\"92\" r=\"46\" class=\"as-svg__ink\"/><line x1=\"90\" y1=\"92\" x2=\"90\" y2=\"58\" class=\"as-svg__ink\" stroke-width=\"3\"/><line x1=\"90\" y1=\"92\" x2=\"116\" y2=\"92\" class=\"as-svg__ink\" stroke-width=\"3\"/><text x=\"220\" y=\"56\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">más tiempo</text><text x=\"220\" y=\"96\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">hasta un</text><text x=\"220\" y=\"116\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">cuarto más</text><text x=\"160\" y=\"178\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">a unos 1.500 m</text></svg>"
+    },
+    {
+      "id": "c8",
+      "tipo": "dato",
+      "texto": "La mayoría de los libros de cocina de Estados Unidos considera \"gran altura\" desde unos 900 metros (3.000 pies).",
+      "fuenteIds": [
+        "usda-altura"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Un libro de cocina y una montaña marcada desde unos 900 metros como gran altura</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><rect x=\"30\" y=\"50\" width=\"80\" height=\"104\" rx=\"4\" class=\"as-svg__warm\"/><rect x=\"30\" y=\"50\" width=\"80\" height=\"104\" rx=\"4\" class=\"as-svg__ink\"/><line x1=\"40\" y1=\"50\" x2=\"40\" y2=\"154\" class=\"as-svg__ink\" /><text x=\"76\" y=\"100\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">recetas</text><path d=\"M140 190 L225 36 L310 190 Z\" class=\"as-svg__warm\"/><path d=\"M140 190 L225 36 L310 190 Z\" class=\"as-svg__ink\"/><line x1=\"160\" y1=\"128\" x2=\"292\" y2=\"128\" class=\"as-svg__ink\" stroke-dasharray=\"6 5\"/><text x=\"225\" y=\"152\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">unos 900 m</text><text x=\"225\" y=\"116\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">gran altura</text></svg>"
+    }
+  ],
+  "resumen": {
+    "titulo": "Hervir en la montaña",
+    "puntos": [
+      "En altura el aire presiona menos.",
+      "El agua hierve cuando su vapor empuja tanto como el aire: con menos presión, hierve a menos temperatura.",
+      "Por eso en altura hay que cocinar más tiempo, y subir el fuego no lo acelera."
+    ]
+  },
+  "fuentes": [
+    {
+      "id": "brit-hervir",
+      "entidad": "Encyclopaedia Britannica",
+      "titulo": "When does water boil?",
+      "url": "https://www.britannica.com/question/When-does-water-boil",
+      "ubicacion": "Respuesta a la pregunta",
+      "afirmaciones": [
+        "A nivel del mar la presión atmosférica es alta y el agua hierve a 100 °C",
+        "El punto de ebullición es la temperatura a la que la presión de vapor del líquido iguala la presión atmosférica",
+        "En altura la presión es menor, así que el agua hierve a menor temperatura"
+      ],
+      "respalda": [
+        "c1",
+        "c2",
+        "c3",
+        "c4"
+      ],
+      "consultadaEl": "2026-11-11"
+    },
+    {
+      "id": "usda-altura",
+      "entidad": "Departamento de Agricultura de EE. UU. (USDA), Servicio de Inocuidad e Inspección de los Alimentos",
+      "titulo": "High Altitude Cooking and Food Safety",
+      "url": "https://www.fsis.usda.gov/es/node/3340",
+      "ubicacion": "Texto principal",
+      "afirmaciones": [
+        "La presión del aire es de 14,7 libras por pulgada cuadrada a nivel del mar, 12,3 a 5.000 pies y 10,2 a 10.000 pies",
+        "A 7.500 pies el agua hierve a unos 198 °F",
+        "Al ser más bajo el punto de ebullición, hay que aumentar el tiempo de cocción; carnes cocidas con calor húmedo pueden tardar hasta un cuarto más a 5.000 pies",
+        "Subir el fuego no ayuda a cocinar más rápido",
+        "La mayoría de los libros de cocina considera gran altura desde 3.000 pies",
+        "Cálculos propios: 7.500 pies × 0,3048 = 2.286 m (unos 2.300 m); (198 − 32) × 5 ÷ 9 = 92,2 °C (unos 92 °C); 5.000 pies = 1.524 m (unos 1.500 m); 3.000 pies = 914 m (unos 900 m)"
+      ],
+      "respalda": [
+        "c2",
+        "c5",
+        "c6",
+        "c7",
+        "c8"
+      ],
+      "consultadaEl": "2026-11-11"
+    }
+  ],
+  "controlEditorial": {
+    "estado": "borrador",
+    "revisadoPor": null,
+    "fechaRevision": null
+  }
+}

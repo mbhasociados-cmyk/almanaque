@@ -151,6 +151,41 @@
       "fecha": "2026-11-17",
       "id": "rebaja-alza",
       "revision": 1
+    },
+    {
+      "fecha": "2026-11-18",
+      "id": "documento-claro",
+      "revision": 1
+    },
+    {
+      "fecha": "2026-11-19",
+      "id": "proporciones-perfectas",
+      "revision": 1
+    },
+    {
+      "fecha": "2026-11-20",
+      "id": "ceramica-diaguita",
+      "revision": 1
+    },
+    {
+      "fecha": "2026-11-21",
+      "id": "cinturon-seguridad",
+      "revision": 1
+    },
+    {
+      "fecha": "2026-11-22",
+      "id": "codigo-qr",
+      "revision": 1
+    },
+    {
+      "fecha": "2026-11-23",
+      "id": "hervir-altura",
+      "revision": 1
+    },
+    {
+      "fecha": "2026-11-24",
+      "id": "hierro-oxido",
+      "revision": 1
     }
   ]
 }

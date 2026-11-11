@@ -517,6 +517,90 @@
       "estado": "publicado",
       "archivo": "data/lessons/rebaja-alza.r1.json",
       "sha256": "6f3318776582657731685f8f9275f7a44ef90eb50d588cf3c339e14098c7f437"
+    },
+    {
+      "id": "documento-claro",
+      "revision": 1,
+      "schemaVersion": "2.0",
+      "titulo": "¿Qué hace que un documento sea fácil de leer?",
+      "disciplina": "Lenguaje y escritura",
+      "familia": "literatura",
+      "minutosEstimados": 5,
+      "estado": "publicado",
+      "archivo": "data/lessons/documento-claro.r1.json",
+      "sha256": "8009ee498bc8d7c1f46e6e4f7fa69b13bdd07694c98ff74497ff7747fc309ecb"
+    },
+    {
+      "id": "proporciones-perfectas",
+      "revision": 1,
+      "schemaVersion": "2.0",
+      "titulo": "¿Por qué desconfiar de las \"proporciones perfectas\" en todas partes?",
+      "disciplina": "Matemática",
+      "familia": "matematica",
+      "minutosEstimados": 5,
+      "estado": "publicado",
+      "archivo": "data/lessons/proporciones-perfectas.r1.json",
+      "sha256": "281f1c0b34b18889ac8da7ec25898c3135be62d81ba6c80bcf26cfc39b15dfdf"
+    },
+    {
+      "id": "ceramica-diaguita",
+      "revision": 1,
+      "schemaVersion": "2.0",
+      "titulo": "¿Qué nos puede contar una pieza de cerámica diaguita?",
+      "disciplina": "Historia",
+      "familia": "historia",
+      "minutosEstimados": 5,
+      "estado": "publicado",
+      "archivo": "data/lessons/ceramica-diaguita.r1.json",
+      "sha256": "2ddb3d60330445ca86d313ee09e3cc7668cbf715f82fc059ea3d2fa9c0e8b68f"
+    },
+    {
+      "id": "cinturon-seguridad",
+      "revision": 1,
+      "schemaVersion": "2.0",
+      "titulo": "¿Por qué un cinturón de seguridad nos protege al frenar?",
+      "disciplina": "Física cotidiana",
+      "familia": "fisica",
+      "minutosEstimados": 5,
+      "estado": "publicado",
+      "archivo": "data/lessons/cinturon-seguridad.r1.json",
+      "sha256": "cc165d3e351111c951006f504748ea44eb96ff3b7a4f6f240d342b2621e1fd05"
+    },
+    {
+      "id": "codigo-qr",
+      "revision": 1,
+      "schemaVersion": "2.0",
+      "titulo": "¿Cómo reconoce un código QR el celular?",
+      "disciplina": "Tecnología",
+      "familia": "tecnologia",
+      "minutosEstimados": 5,
+      "estado": "publicado",
+      "archivo": "data/lessons/codigo-qr.r1.json",
+      "sha256": "3c058f83a1605753dfef5d033107d8c16718bd4c0a8da17cc0fd423b4e715d54"
+    },
+    {
+      "id": "hervir-altura",
+      "revision": 1,
+      "schemaVersion": "2.0",
+      "titulo": "¿Por qué el agua hierve a distinta temperatura en la montaña?",
+      "disciplina": "Física cotidiana",
+      "familia": "fisica",
+      "minutosEstimados": 5,
+      "estado": "publicado",
+      "archivo": "data/lessons/hervir-altura.r1.json",
+      "sha256": "8a848abfed36d86c2db9e020ddd5f8ae14e72a892e4a2dbb1f0babf8fd882b7e"
+    },
+    {
+      "id": "hierro-oxido",
+      "revision": 1,
+      "schemaVersion": "2.0",
+      "titulo": "¿Por qué se oxida el hierro?",
+      "disciplina": "Química cotidiana",
+      "familia": "quimica",
+      "minutosEstimados": 5,
+      "estado": "publicado",
+      "archivo": "data/lessons/hierro-oxido.r1.json",
+      "sha256": "b26eeeb80966ca179fdf76224b8605814a8e0676f376cd9b4cea876d4069e05b"
     }
   ]
 }

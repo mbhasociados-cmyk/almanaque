@@ -1,0 +1,178 @@
+{
+  "schemaVersion": "2.0",
+  "id": "cinturon-seguridad",
+  "revision": 1,
+  "idioma": "es-CL",
+  "disciplina": "Física cotidiana",
+  "familia": "fisica",
+  "titulo": "¿Por qué un cinturón de seguridad nos protege al frenar?",
+  "subtitulo": "Cuando el auto se detiene, el cuerpo quiere seguir.",
+  "minutosEstimados": 5,
+  "tarjetas": [
+    {
+      "id": "c1",
+      "tipo": "portada",
+      "titulo": "¿Por qué un cinturón de seguridad nos protege al frenar?",
+      "texto": "Si el auto se detiene de golpe, tu cuerpo sigue avanzando. ¿Qué hace el cinturón para frenarlo?",
+      "fuenteIds": [
+        "mt-cinturon"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Un auto que se detiene de golpe mientras el cuerpo del pasajero sigue avanzando</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"cinturon-seguridad-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><path d=\"M40 150 L40 120 L70 116 L90 74 L160 74 L180 116 L210 124 L210 150 Z\" class=\"as-svg__warm\"/><path d=\"M40 150 L40 120 L70 116 L90 74 L160 74 L180 116 L210 124 L210 150 Z\" class=\"as-svg__ink\"/><circle cx=\"74\" cy=\"150\" r=\"13\" class=\"as-svg__soft\"/><circle cx=\"74\" cy=\"150\" r=\"13\" class=\"as-svg__ink\"/><circle cx=\"176\" cy=\"150\" r=\"13\" class=\"as-svg__soft\"/><circle cx=\"176\" cy=\"150\" r=\"13\" class=\"as-svg__ink\"/><circle cx=\"116\" cy=\"88\" r=\"12\" class=\"as-svg__soft\"/><circle cx=\"116\" cy=\"88\" r=\"12\" class=\"as-svg__ink\"/><path d=\"M102 146 L106 104 L126 104 L126 146 Z\" class=\"as-svg__soft\"/><path d=\"M102 146 L106 104 L126 104 L126 146 Z\" class=\"as-svg__ink\"/><path d=\"M126 134 L160 134 L160 146 L126 146 Z\" class=\"as-svg__soft\"/><path d=\"M126 134 L160 134 L160 146 L126 146 Z\" class=\"as-svg__ink\"/><line x1=\"150\" y1=\"100\" x2=\"222\" y2=\"100\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"3\" marker-end=\"url(#cinturon-seguridad-ah)\"/><line x1=\"250\" y1=\"60\" x2=\"250\" y2=\"170\" class=\"as-svg__ink\" stroke-width=\"6\"/><text x=\"160\" y=\"34\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">el cuerpo sigue avanzando</text><text x=\"160\" y=\"190\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">el auto se detiene de golpe</text></svg>"
+    },
+    {
+      "id": "c2",
+      "tipo": "idea",
+      "titulo": "El cuerpo quiere seguir",
+      "texto": "Un cuerpo en movimiento tiende a seguir moviéndose hasta que algo lo frena: es la inercia. Si el auto choca con un poste y se detiene, los pasajeros siguen avanzando a la misma velocidad.",
+      "fuenteIds": [
+        "mt-cinturon"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Un auto choca con un poste y se detiene; el pasajero sigue avanzando a la misma velocidad</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"cinturon-seguridad-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><path d=\"M30 140 L30 110 L60 106 L80 64 L150 64 L170 106 L200 114 L200 140 Z\" class=\"as-svg__warm\"/><path d=\"M30 140 L30 110 L60 106 L80 64 L150 64 L170 106 L200 114 L200 140 Z\" class=\"as-svg__ink\"/><circle cx=\"64\" cy=\"140\" r=\"13\" class=\"as-svg__soft\"/><circle cx=\"64\" cy=\"140\" r=\"13\" class=\"as-svg__ink\"/><circle cx=\"166\" cy=\"140\" r=\"13\" class=\"as-svg__soft\"/><circle cx=\"166\" cy=\"140\" r=\"13\" class=\"as-svg__ink\"/><line x1=\"212\" y1=\"50\" x2=\"212\" y2=\"160\" class=\"as-svg__ink\" stroke-width=\"8\"/><circle cx=\"104\" cy=\"80\" r=\"12\" class=\"as-svg__soft\"/><circle cx=\"104\" cy=\"80\" r=\"12\" class=\"as-svg__ink\"/><path d=\"M90 138 L94 96 L114 96 L114 138 Z\" class=\"as-svg__soft\"/><path d=\"M90 138 L94 96 L114 96 L114 138 Z\" class=\"as-svg__ink\"/><path d=\"M114 126 L148 126 L148 138 L114 138 Z\" class=\"as-svg__soft\"/><path d=\"M114 126 L148 126 L148 138 L114 138 Z\" class=\"as-svg__ink\"/><line x1=\"136\" y1=\"90\" x2=\"196\" y2=\"90\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"3\" marker-end=\"url(#cinturon-seguridad-ah)\"/><text x=\"110\" y=\"30\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">el pasajero sigue</text><text x=\"266\" y=\"100\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">poste</text><text x=\"120\" y=\"186\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">el auto se detiene</text></svg>"
+    },
+    {
+      "id": "c3",
+      "tipo": "pregunta",
+      "pregunta": "Un auto frena de golpe. ¿Qué pasa con un pasajero sin cinturón?",
+      "correctaId": "b",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Se detiene junto con el auto",
+          "retro": "No: su velocidad no depende de la del auto; sigue avanzando."
+        },
+        {
+          "id": "b",
+          "texto": "Sigue avanzando hasta que algo lo frena",
+          "retro": "¡Exacto! Es la inercia: sigue en movimiento hasta que algo lo detiene."
+        },
+        {
+          "id": "c",
+          "texto": "Se va hacia atrás",
+          "retro": "No: sigue avanzando hacia adelante, en la dirección en que iba."
+        }
+      ],
+      "fuenteIds": [
+        "mt-cinturon"
+      ]
+    },
+    {
+      "id": "c4",
+      "tipo": "idea",
+      "titulo": "La fuerza en las partes fuertes",
+      "texto": "Bien puesto, el cinturón lleva la mayor parte de la fuerza que te detiene a las costillas y la pelvis. Son partes más resistentes que la cabeza.",
+      "fuenteIds": [
+        "mt-cinturon"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>El cinturón apoya la fuerza que detiene el cuerpo en las costillas y la pelvis, más resistentes que la cabeza</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><circle cx=\"160\" cy=\"40\" r=\"20\" class=\"as-svg__soft\"/><circle cx=\"160\" cy=\"40\" r=\"20\" class=\"as-svg__ink\"/><path d=\"M124 64 L196 64 L204 150 L116 150 Z\" class=\"as-svg__soft\"/><path d=\"M124 64 L196 64 L204 150 L116 150 Z\" class=\"as-svg__ink\"/><path d=\"M190 62 L202 70 L128 144 L116 136 Z\" class=\"as-svg__fill\"/><path d=\"M190 62 L202 70 L128 144 L116 136 Z\" class=\"as-svg__ink\"/><rect x=\"112\" y=\"130\" width=\"96\" height=\"12\" rx=\"2\" class=\"as-svg__fill\"/><rect x=\"112\" y=\"130\" width=\"96\" height=\"12\" rx=\"2\" class=\"as-svg__ink\"/><text x=\"260\" y=\"96\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">costillas</text><line x1=\"224\" y1=\"92\" x2=\"178\" y2=\"92\" class=\"as-svg__ink\" /><text x=\"260\" y=\"140\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">pelvis</text><line x1=\"232\" y1=\"136\" x2=\"210\" y2=\"136\" class=\"as-svg__ink\" /><text x=\"84\" y=\"46\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">cabeza</text><line x1=\"114\" y1=\"41\" x2=\"138\" y2=\"41\" class=\"as-svg__ink\" /><text x=\"160\" y=\"186\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">la fuerza va a las partes fuertes</text></svg>"
+    },
+    {
+      "id": "c5",
+      "tipo": "idea",
+      "titulo": "Un frenado menos brusco",
+      "texto": "El cinturón se estira un poco, así la detención no es tan brusca. Aun así, un buen cinturón solo te deja avanzar un poco.",
+      "fuenteIds": [
+        "mt-cinturon"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>El cinturón se estira un poco y el cuerpo avanza solo un poco: la detención es menos brusca</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"cinturon-seguridad-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><circle cx=\"86\" cy=\"82\" r=\"12\" class=\"as-svg__soft\"/><circle cx=\"86\" cy=\"82\" r=\"12\" class=\"as-svg__ink\"/><path d=\"M72 140 L76 98 L96 98 L96 140 Z\" class=\"as-svg__soft\"/><path d=\"M72 140 L76 98 L96 98 L96 140 Z\" class=\"as-svg__ink\"/><path d=\"M96 128 L130 128 L130 140 L96 140 Z\" class=\"as-svg__soft\"/><path d=\"M96 128 L130 128 L130 140 L96 140 Z\" class=\"as-svg__ink\"/><path d=\"M110 92 q10 -10 20 0 t20 0 t20 0 t20 0\" class=\"as-svg__ink\" stroke-width=\"4\"/><line x1=\"96\" y1=\"56\" x2=\"136\" y2=\"56\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"3\" marker-end=\"url(#cinturon-seguridad-ah)\"/><text x=\"240\" y=\"70\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">se estira</text><text x=\"240\" y=\"90\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">un poco</text><text x=\"160\" y=\"182\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">detención menos brusca</text><text x=\"150\" y=\"36\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">avanza solo un poco</text></svg>"
+    },
+    {
+      "id": "c6",
+      "tipo": "pregunta",
+      "pregunta": "¿Para qué sirve que el cinturón se estire un poco en un choque?",
+      "correctaId": "b",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Para que sea más cómodo al manejar",
+          "retro": "No: en un choque, estirarse un poco hace que la detención sea menos brusca."
+        },
+        {
+          "id": "b",
+          "texto": "Para que la detención sea menos brusca",
+          "retro": "¡Así es! La fuerza que te frena actúa durante más tiempo."
+        },
+        {
+          "id": "c",
+          "texto": "Para que puedas soltarte más rápido",
+          "retro": "No: solo te deja avanzar un poco, y la detención es menos brusca."
+        }
+      ],
+      "fuenteIds": [
+        "mt-cinturon"
+      ]
+    },
+    {
+      "id": "c7",
+      "tipo": "revelar",
+      "titulo": "¿Cómo sabe cuándo trabarse?",
+      "texto": "Normalmente puedes estirar el cinturón con calma. ¿Por qué se traba en un frenazo?",
+      "revelado": "El carrete tiene un mecanismo que lo traba cuando el auto desacelera de golpe o cuando el cinturón recibe un tirón brusco.",
+      "fuenteIds": [
+        "mt-cinturon"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>El carrete del cinturón se traba ante una desaceleración brusca o un tirón del cinturón</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"cinturon-seguridad-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><circle cx=\"110\" cy=\"92\" r=\"40\" class=\"as-svg__warm\"/><circle cx=\"110\" cy=\"92\" r=\"40\" class=\"as-svg__ink\"/><circle cx=\"110\" cy=\"92\" r=\"12\" class=\"as-svg__soft\"/><circle cx=\"110\" cy=\"92\" r=\"12\" class=\"as-svg__ink\"/><path d=\"M146 84 L230 46 L236 58 L150 98 Z\" class=\"as-svg__fill\"/><path d=\"M146 84 L230 46 L236 58 L150 98 Z\" class=\"as-svg__ink\"/><line x1=\"150.0\" y1=\"92.0\" x2=\"160.0\" y2=\"92.0\" class=\"as-svg__ink\" stroke-width=\"3\"/><line x1=\"138.2842712474619\" y1=\"120.2842712474619\" x2=\"145.35533905932738\" y2=\"127.35533905932738\" class=\"as-svg__ink\" stroke-width=\"3\"/><line x1=\"110.0\" y1=\"132.0\" x2=\"110.0\" y2=\"142.0\" class=\"as-svg__ink\" stroke-width=\"3\"/><line x1=\"81.7157287525381\" y1=\"120.2842712474619\" x2=\"74.64466094067262\" y2=\"127.35533905932738\" class=\"as-svg__ink\" stroke-width=\"3\"/><line x1=\"70.0\" y1=\"92.0\" x2=\"60.0\" y2=\"92.0\" class=\"as-svg__ink\" stroke-width=\"3\"/><line x1=\"81.7157287525381\" y1=\"63.7157287525381\" x2=\"74.64466094067262\" y2=\"56.64466094067263\" class=\"as-svg__ink\" stroke-width=\"3\"/><line x1=\"109.99999999999999\" y1=\"52.0\" x2=\"109.99999999999999\" y2=\"42.0\" class=\"as-svg__ink\" stroke-width=\"3\"/><line x1=\"138.2842712474619\" y1=\"63.71572875253809\" x2=\"145.35533905932738\" y2=\"56.644660940672615\" class=\"as-svg__ink\" stroke-width=\"3\"/><rect x=\"70\" y=\"150\" width=\"80\" height=\"26\" rx=\"4\" class=\"as-svg__fill\"/><rect x=\"70\" y=\"150\" width=\"80\" height=\"26\" rx=\"4\" class=\"as-svg__ink\"/><text x=\"110\" y=\"168\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">se traba</text><text x=\"250\" y=\"110\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">frenazo</text><text x=\"250\" y=\"140\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">o tirón</text><text x=\"110\" y=\"30\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">carrete</text></svg>"
+    },
+    {
+      "id": "c8",
+      "tipo": "dato",
+      "texto": "En Estados Unidos, cerca de la mitad de los ocupantes de autos que murieron en choques en 2022 no usaba cinturón, según la NHTSA, la agencia de seguridad vial de ese país.",
+      "fuenteIds": [
+        "nhtsa-2022"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Diez figuras, la mitad destacadas: cerca de la mitad de los ocupantes que murieron en choques en 2022 en Estados Unidos no usaba cinturón</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><circle cx=\"40\" cy=\"52\" r=\"11\" class=\"as-svg__fill\"/><circle cx=\"40\" cy=\"52\" r=\"11\" class=\"as-svg__ink\"/><path d=\"M26 92 C26 66 54 66 54 92 Z\" class=\"as-svg__fill\"/><path d=\"M26 92 C26 66 54 66 54 92 Z\" class=\"as-svg__ink\"/><circle cx=\"100\" cy=\"52\" r=\"11\" class=\"as-svg__fill\"/><circle cx=\"100\" cy=\"52\" r=\"11\" class=\"as-svg__ink\"/><path d=\"M86 92 C86 66 114 66 114 92 Z\" class=\"as-svg__fill\"/><path d=\"M86 92 C86 66 114 66 114 92 Z\" class=\"as-svg__ink\"/><circle cx=\"160\" cy=\"52\" r=\"11\" class=\"as-svg__fill\"/><circle cx=\"160\" cy=\"52\" r=\"11\" class=\"as-svg__ink\"/><path d=\"M146 92 C146 66 174 66 174 92 Z\" class=\"as-svg__fill\"/><path d=\"M146 92 C146 66 174 66 174 92 Z\" class=\"as-svg__ink\"/><circle cx=\"220\" cy=\"52\" r=\"11\" class=\"as-svg__soft\"/><circle cx=\"220\" cy=\"52\" r=\"11\" class=\"as-svg__ink\"/><path d=\"M206 92 C206 66 234 66 234 92 Z\" class=\"as-svg__soft\"/><path d=\"M206 92 C206 66 234 66 234 92 Z\" class=\"as-svg__ink\"/><circle cx=\"280\" cy=\"52\" r=\"11\" class=\"as-svg__soft\"/><circle cx=\"280\" cy=\"52\" r=\"11\" class=\"as-svg__ink\"/><path d=\"M266 92 C266 66 294 66 294 92 Z\" class=\"as-svg__soft\"/><path d=\"M266 92 C266 66 294 66 294 92 Z\" class=\"as-svg__ink\"/><circle cx=\"40\" cy=\"110\" r=\"11\" class=\"as-svg__fill\"/><circle cx=\"40\" cy=\"110\" r=\"11\" class=\"as-svg__ink\"/><path d=\"M26 150 C26 124 54 124 54 150 Z\" class=\"as-svg__fill\"/><path d=\"M26 150 C26 124 54 124 54 150 Z\" class=\"as-svg__ink\"/><circle cx=\"100\" cy=\"110\" r=\"11\" class=\"as-svg__fill\"/><circle cx=\"100\" cy=\"110\" r=\"11\" class=\"as-svg__ink\"/><path d=\"M86 150 C86 124 114 124 114 150 Z\" class=\"as-svg__fill\"/><path d=\"M86 150 C86 124 114 124 114 150 Z\" class=\"as-svg__ink\"/><circle cx=\"220\" cy=\"110\" r=\"11\" class=\"as-svg__soft\"/><circle cx=\"220\" cy=\"110\" r=\"11\" class=\"as-svg__ink\"/><path d=\"M206 150 C206 124 234 124 234 150 Z\" class=\"as-svg__soft\"/><path d=\"M206 150 C206 124 234 124 234 150 Z\" class=\"as-svg__ink\"/><circle cx=\"280\" cy=\"110\" r=\"11\" class=\"as-svg__soft\"/><circle cx=\"280\" cy=\"110\" r=\"11\" class=\"as-svg__ink\"/><path d=\"M266 150 C266 124 294 124 294 150 Z\" class=\"as-svg__soft\"/><path d=\"M266 150 C266 124 294 124 294 150 Z\" class=\"as-svg__ink\"/><circle cx=\"160\" cy=\"110\" r=\"11\" class=\"as-svg__soft\"/><circle cx=\"160\" cy=\"110\" r=\"11\" class=\"as-svg__ink\"/><path d=\"M146 150 C146 124 174 124 174 150 Z\" class=\"as-svg__soft\"/><path d=\"M146 150 C146 124 174 124 174 150 Z\" class=\"as-svg__ink\"/><text x=\"160\" y=\"182\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">cerca de la mitad, sin cinturón (2022)</text></svg>"
+    }
+  ],
+  "resumen": {
+    "titulo": "El cinturón de seguridad",
+    "puntos": [
+      "Por inercia, si el auto se detiene de golpe, el cuerpo sigue avanzando.",
+      "El cinturón lleva la fuerza a las costillas y la pelvis, y se estira un poco para frenar menos brusco.",
+      "Su carrete se traba ante un frenazo o un tirón brusco."
+    ]
+  },
+  "fuentes": [
+    {
+      "id": "mt-cinturon",
+      "entidad": "Montana Office of Public Instruction (gobierno del estado de Montana, EE. UU.)",
+      "titulo": "2.1 How Seat Belts Work (currículo de educación vial)",
+      "url": "https://opifiles.mt.gov/portals/182/Page%20Files/Driver%20Education/Curriculum/Module%202%20all%20files/2.1-How-Seat-Belts-Work.pdf",
+      "ubicacion": "Documento completo",
+      "afirmaciones": [
+        "La inercia es la tendencia de un objeto a seguir moviéndose hasta que algo actúa contra ese movimiento",
+        "Si el auto choca con un poste y se detiene, la velocidad del pasajero sigue igual",
+        "El cinturón aplica la fuerza de detención a partes más resistentes del cuerpo durante más tiempo; bien puesto, la lleva sobre todo a la caja torácica y la pelvis",
+        "Se estira un poco, así la detención no es tan brusca; un cinturón seguro solo deja avanzar un poco",
+        "El retractor tiene un mecanismo que traba el carrete cuando el auto desacelera rápido o cuando el cinturón recibe un tirón"
+      ],
+      "respalda": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5",
+        "c6",
+        "c7"
+      ],
+      "consultadaEl": "2026-11-11"
+    },
+    {
+      "id": "nhtsa-2022",
+      "entidad": "NHTSA, Administración Nacional de Seguridad del Tráfico en las Carreteras (EE. UU.)",
+      "titulo": "NHTSA finaliza reglamento de recordatorio del cinturón de seguridad",
+      "url": "https://www.nhtsa.gov/es/comunicados-prensa/nhtsa-finaliza-reglamento-de-recordatorio-del-cinturon-de-seguridad-para",
+      "ubicacion": "Comunicado de prensa",
+      "afirmaciones": [
+        "Aproximadamente la mitad de todos los ocupantes de vehículos de pasajeros que murieron en choques en 2022 no llevaban puesto el cinturón"
+      ],
+      "respalda": [
+        "c8"
+      ],
+      "consultadaEl": "2026-11-11"
+    }
+  ],
+  "controlEditorial": {
+    "estado": "borrador",
+    "revisadoPor": null,
+    "fechaRevision": null
+  }
+}

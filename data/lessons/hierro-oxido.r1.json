@@ -1,0 +1,180 @@
+{
+  "schemaVersion": "2.0",
+  "id": "hierro-oxido",
+  "revision": 1,
+  "idioma": "es-CL",
+  "disciplina": "Química cotidiana",
+  "familia": "quimica",
+  "titulo": "¿Por qué se oxida el hierro?",
+  "subtitulo": "Hierro, agua y oxígeno: la receta del óxido.",
+  "minutosEstimados": 5,
+  "tarjetas": [
+    {
+      "id": "c1",
+      "tipo": "portada",
+      "titulo": "¿Por qué se oxida el hierro?",
+      "texto": "Una reja, un clavo, una herramienta olvidada en el patio: con el tiempo se cubren de una capa rojiza. ¿Qué pasó?",
+      "fuenteIds": [
+        "brit-oxido"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Una reja y un clavo con manchas de óxido rojizo</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><rect x=\"40\" y=\"30\" width=\"10\" height=\"110\" rx=\"2\" class=\"as-svg__soft\"/><rect x=\"40\" y=\"30\" width=\"10\" height=\"110\" rx=\"2\" class=\"as-svg__ink\"/><rect x=\"74\" y=\"30\" width=\"10\" height=\"110\" rx=\"2\" class=\"as-svg__soft\"/><rect x=\"74\" y=\"30\" width=\"10\" height=\"110\" rx=\"2\" class=\"as-svg__ink\"/><rect x=\"108\" y=\"30\" width=\"10\" height=\"110\" rx=\"2\" class=\"as-svg__soft\"/><rect x=\"108\" y=\"30\" width=\"10\" height=\"110\" rx=\"2\" class=\"as-svg__ink\"/><rect x=\"142\" y=\"30\" width=\"10\" height=\"110\" rx=\"2\" class=\"as-svg__soft\"/><rect x=\"142\" y=\"30\" width=\"10\" height=\"110\" rx=\"2\" class=\"as-svg__ink\"/><rect x=\"176\" y=\"30\" width=\"10\" height=\"110\" rx=\"2\" class=\"as-svg__soft\"/><rect x=\"176\" y=\"30\" width=\"10\" height=\"110\" rx=\"2\" class=\"as-svg__ink\"/><line x1=\"30\" y1=\"50\" x2=\"200\" y2=\"50\" class=\"as-svg__ink\" stroke-width=\"3\"/><line x1=\"30\" y1=\"120\" x2=\"200\" y2=\"120\" class=\"as-svg__ink\" stroke-width=\"3\"/><ellipse cx=\"45\" cy=\"70\" rx=\"6\" ry=\"4.199999999999999\" class=\"as-svg__fill\"/><ellipse cx=\"113\" cy=\"96\" rx=\"7\" ry=\"4.8999999999999995\" class=\"as-svg__fill\"/><ellipse cx=\"147\" cy=\"60\" rx=\"5\" ry=\"3.5\" class=\"as-svg__fill\"/><ellipse cx=\"180\" cy=\"128\" rx=\"6\" ry=\"4.199999999999999\" class=\"as-svg__fill\"/><path d=\"M214 144 L284 146 L300 150 L284 154 L214 156 Z\" class=\"as-svg__soft\"/><path d=\"M214 144 L284 146 L300 150 L284 154 L214 156 Z\" class=\"as-svg__ink\"/><rect x=\"206\" y=\"134\" width=\"10\" height=\"32\" rx=\"2\" class=\"as-svg__soft\"/><rect x=\"206\" y=\"134\" width=\"10\" height=\"32\" rx=\"2\" class=\"as-svg__ink\"/><ellipse cx=\"240\" cy=\"150\" rx=\"6\" ry=\"4.199999999999999\" class=\"as-svg__fill\"/><ellipse cx=\"262\" cy=\"150\" rx=\"4\" ry=\"2.8\" class=\"as-svg__fill\"/><text x=\"160\" y=\"186\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">¿qué pasó?</text></svg>"
+    },
+    {
+      "id": "c2",
+      "tipo": "idea",
+      "titulo": "Hierro, agua y oxígeno",
+      "texto": "El óxido se forma cuando el hierro está en contacto con agua y oxígeno. Sin humedad, se oxida mucho más lento, o incluso no se oxida.",
+      "fuenteIds": [
+        "brit-oxido"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Hierro, agua y oxígeno juntos forman óxido</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"hierro-oxido-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><rect x=\"16\" y=\"66\" width=\"76\" height=\"40\" rx=\"8\" class=\"as-svg__soft\"/><rect x=\"16\" y=\"66\" width=\"76\" height=\"40\" rx=\"8\" class=\"as-svg__ink\"/><text x=\"54\" y=\"91\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">hierro</text><text x=\"104\" y=\"92\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"18\">+</text><rect x=\"116\" y=\"66\" width=\"70\" height=\"40\" rx=\"8\" class=\"as-svg__cool\"/><rect x=\"116\" y=\"66\" width=\"70\" height=\"40\" rx=\"8\" class=\"as-svg__ink\"/><text x=\"151\" y=\"91\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">agua</text><text x=\"198\" y=\"92\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"18\">+</text><rect x=\"210\" y=\"66\" width=\"94\" height=\"40\" rx=\"8\" class=\"as-svg__soft\"/><rect x=\"210\" y=\"66\" width=\"94\" height=\"40\" rx=\"8\" class=\"as-svg__ink\"/><text x=\"257\" y=\"91\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">oxígeno</text><line x1=\"160\" y1=\"116\" x2=\"160\" y2=\"142\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"3\" marker-end=\"url(#hierro-oxido-ah)\"/><rect x=\"110\" y=\"148\" width=\"100\" height=\"36\" rx=\"8\" class=\"as-svg__fill\"/><rect x=\"110\" y=\"148\" width=\"100\" height=\"36\" rx=\"8\" class=\"as-svg__ink\"/><text x=\"160\" y=\"172\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">óxido</text><text x=\"160\" y=\"40\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">sin humedad, mucho más lento</text></svg>"
+    },
+    {
+      "id": "c3",
+      "tipo": "pregunta",
+      "pregunta": "¿Dónde se oxidaría más lento un clavo de hierro?",
+      "correctaId": "a",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "En un lugar muy seco",
+          "retro": "¡Exacto! Sin humedad, la oxidación es mucho más lenta."
+        },
+        {
+          "id": "b",
+          "texto": "A la intemperie, con lluvia",
+          "retro": "No: el agua y el oxígeno juntos favorecen el óxido."
+        },
+        {
+          "id": "c",
+          "texto": "En agua con sal",
+          "retro": "No: la sal acelera la oxidación."
+        }
+      ],
+      "fuenteIds": [
+        "brit-oxido"
+      ]
+    },
+    {
+      "id": "c4",
+      "tipo": "idea",
+      "titulo": "¿Qué es el óxido?",
+      "texto": "El óxido es óxido de hierro: una capa café rojiza que se forma cuando el hierro reacciona con el aire y la humedad.",
+      "fuenteIds": [
+        "brit-oxido"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Un clavo cubierto por una capa café rojiza de óxido de hierro</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><path d=\"M50 94 L240 96 L256 100 L240 104 L50 106 Z\" class=\"as-svg__soft\"/><path d=\"M50 94 L240 96 L256 100 L240 104 L50 106 Z\" class=\"as-svg__ink\"/><rect x=\"42\" y=\"84\" width=\"10\" height=\"32\" rx=\"2\" class=\"as-svg__soft\"/><rect x=\"42\" y=\"84\" width=\"10\" height=\"32\" rx=\"2\" class=\"as-svg__ink\"/><path d=\"M52 92 L240 94 L256 100 L240 106 L52 108\" class=\"as-svg__fill\" stroke-width=\"0\"/><path d=\"M50 94 L240 96 L256 100 L240 104 L50 106 Z\" class=\"as-svg__surface\"/><path d=\"M50 94 L240 96 L256 100 L240 104 L50 106 Z\" class=\"as-svg__ink\"/><rect x=\"42\" y=\"84\" width=\"10\" height=\"32\" rx=\"2\" class=\"as-svg__surface\"/><rect x=\"42\" y=\"84\" width=\"10\" height=\"32\" rx=\"2\" class=\"as-svg__ink\"/><ellipse cx=\"80\" cy=\"100\" rx=\"8\" ry=\"5.6\" class=\"as-svg__fill\"/><ellipse cx=\"130\" cy=\"98\" rx=\"9\" ry=\"6.3\" class=\"as-svg__fill\"/><ellipse cx=\"180\" cy=\"102\" rx=\"8\" ry=\"5.6\" class=\"as-svg__fill\"/><ellipse cx=\"224\" cy=\"100\" rx=\"7\" ry=\"4.8999999999999995\" class=\"as-svg__fill\"/><text x=\"160\" y=\"50\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">óxido de hierro</text><text x=\"160\" y=\"150\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">capa café rojiza</text><line x1=\"150\" y1=\"58\" x2=\"132\" y2=\"88\" class=\"as-svg__ink\" /></svg>"
+    },
+    {
+      "id": "c5",
+      "tipo": "idea",
+      "titulo": "La sal lo acelera",
+      "texto": "Las sales y los ácidos aceleran la oxidación y dejan al metal más expuesto.",
+      "fuenteIds": [
+        "brit-oxido"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Granos de sal junto a una flecha de rapidez: la sal y los ácidos aceleran la oxidación</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"hierro-oxido-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><path d=\"M30 104 L140 106 L156 110 L140 114 L30 116 Z\" class=\"as-svg__soft\"/><path d=\"M30 104 L140 106 L156 110 L140 114 L30 116 Z\" class=\"as-svg__ink\"/><rect x=\"22\" y=\"94\" width=\"10\" height=\"32\" rx=\"2\" class=\"as-svg__soft\"/><rect x=\"22\" y=\"94\" width=\"10\" height=\"32\" rx=\"2\" class=\"as-svg__ink\"/><ellipse cx=\"60\" cy=\"110\" rx=\"8\" ry=\"5.6\" class=\"as-svg__fill\"/><ellipse cx=\"96\" cy=\"110\" rx=\"9\" ry=\"6.3\" class=\"as-svg__fill\"/><ellipse cx=\"124\" cy=\"110\" rx=\"7\" ry=\"4.8999999999999995\" class=\"as-svg__fill\"/><rect x=\"50\" y=\"80\" width=\"7\" height=\"7\" class=\"as-svg__label\" transform=\"rotate(20 50 80)\"/><rect x=\"80\" y=\"70\" width=\"7\" height=\"7\" class=\"as-svg__label\" transform=\"rotate(20 80 70)\"/><rect x=\"112\" y=\"84\" width=\"7\" height=\"7\" class=\"as-svg__label\" transform=\"rotate(20 112 84)\"/><rect x=\"140\" y=\"76\" width=\"7\" height=\"7\" class=\"as-svg__label\" transform=\"rotate(20 140 76)\"/><line x1=\"196\" y1=\"100\" x2=\"290\" y2=\"100\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"4\" marker-end=\"url(#hierro-oxido-ah)\"/><line x1=\"196\" y1=\"120\" x2=\"270\" y2=\"120\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"4\" marker-end=\"url(#hierro-oxido-ah)\"/><text x=\"90\" y=\"50\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">sal</text><text x=\"242\" y=\"76\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">más rápido</text><text x=\"160\" y=\"176\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">la sal y los ácidos lo aceleran</text></svg>"
+    },
+    {
+      "id": "c6",
+      "tipo": "pregunta",
+      "pregunta": "Si se raspa o se daña la capa de óxido, ¿qué pasa con el hierro de abajo?",
+      "correctaId": "b",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Queda protegido para siempre",
+          "retro": "No: sin esa capa, el metal queda expuesto otra vez."
+        },
+        {
+          "id": "b",
+          "texto": "Queda expuesto y la oxidación continúa",
+          "retro": "¡Así es! El metal de abajo vuelve a estar en contacto con agua y oxígeno."
+        },
+        {
+          "id": "c",
+          "texto": "Vuelve a ser hierro brillante para siempre",
+          "retro": "No: el metal expuesto vuelve a oxidarse."
+        }
+      ],
+      "fuenteIds": [
+        "brit-oxido"
+      ]
+    },
+    {
+      "id": "c7",
+      "tipo": "revelar",
+      "titulo": "¿Cómo se protege?",
+      "texto": "¿Cómo se evita que una reja de hierro se oxide?",
+      "revelado": "Cubriéndola: con pintura, con otros recubrimientos o galvanizándola. Así el agua y el oxígeno no llegan al metal.",
+      "fuenteIds": [
+        "brit-oxido"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Una barra de reja cubierta de pintura: el agua y el oxígeno no llegan al metal</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"hierro-oxido-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><rect x=\"120\" y=\"30\" width=\"60\" height=\"150\" rx=\"6\" class=\"as-svg__fill\"/><rect x=\"120\" y=\"30\" width=\"60\" height=\"150\" rx=\"6\" class=\"as-svg__ink\"/><rect x=\"130\" y=\"30\" width=\"40\" height=\"150\" rx=\"3\" class=\"as-svg__soft\"/><rect x=\"130\" y=\"30\" width=\"40\" height=\"150\" rx=\"3\" class=\"as-svg__ink\"/><line x1=\"40\" y1=\"70\" x2=\"112\" y2=\"70\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"3\" marker-end=\"url(#hierro-oxido-ah)\"/><line x1=\"40\" y1=\"130\" x2=\"112\" y2=\"130\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"3\" marker-end=\"url(#hierro-oxido-ah)\"/><text x=\"56\" y=\"56\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">agua</text><text x=\"60\" y=\"154\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">oxígeno</text><text x=\"244\" y=\"90\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">pintura</text><line x1=\"206\" y1=\"90\" x2=\"176\" y2=\"90\" class=\"as-svg__ink\" /><text x=\"244\" y=\"130\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">no llegan</text><text x=\"244\" y=\"150\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">al metal</text></svg>"
+    },
+    {
+      "id": "c8",
+      "tipo": "dato",
+      "texto": "El acero inoxidable se protege solo: en su superficie se forma una película de óxido rica en cromo, tan delgada que no se ve. Si se raya, el cromo reacciona de inmediato con el oxígeno del aire.",
+      "fuenteIds": [
+        "cam-inox"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Una pieza de acero inoxidable con una película de óxido de cromo invisible; si se raya, el cromo reacciona con el oxígeno del aire</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"hierro-oxido-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><ellipse cx=\"96\" cy=\"88\" rx=\"34\" ry=\"46\" class=\"as-svg__soft\"/><ellipse cx=\"96\" cy=\"88\" rx=\"38\" ry=\"50\" class=\"as-svg__ink\" stroke-dasharray=\"3 4\"/><ellipse cx=\"96\" cy=\"88\" rx=\"34\" ry=\"46\" class=\"as-svg__ink\"/><rect x=\"91\" y=\"134\" width=\"10\" height=\"56\" rx=\"4\" class=\"as-svg__soft\"/><rect x=\"91\" y=\"134\" width=\"10\" height=\"56\" rx=\"4\" class=\"as-svg__ink\"/><line x1=\"84\" y1=\"70\" x2=\"108\" y2=\"96\" class=\"as-svg__ink\" stroke-width=\"3\"/><text x=\"232\" y=\"50\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">película de cromo</text><text x=\"232\" y=\"70\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">invisible</text><line x1=\"166\" y1=\"130\" x2=\"116\" y2=\"88\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"3\" marker-end=\"url(#hierro-oxido-ah)\"/><text x=\"240\" y=\"116\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">si se raya, el cromo</text><text x=\"240\" y=\"136\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">reacciona con</text><text x=\"240\" y=\"156\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">el oxígeno del aire</text><text x=\"240\" y=\"190\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">acero inoxidable</text></svg>"
+    }
+  ],
+  "resumen": {
+    "titulo": "El hierro oxidado",
+    "puntos": [
+      "El óxido se forma cuando el hierro está en contacto con agua y oxígeno.",
+      "Las sales y los ácidos aceleran la oxidación; sin humedad es mucho más lenta.",
+      "La pintura y otros recubrimientos protegen el metal porque impiden que lleguen el agua y el oxígeno."
+    ]
+  },
+  "fuentes": [
+    {
+      "id": "brit-oxido",
+      "entidad": "Encyclopaedia Britannica",
+      "titulo": "How Does Metal Rust?",
+      "url": "https://www.britannica.com/science/How-Does-Metal-Rust",
+      "ubicacion": "Texto principal",
+      "afirmaciones": [
+        "La presencia de agua y oxígeno es crucial para que se forme óxido; sin humedad, la oxidación es mucho más lenta o puede no ocurrir",
+        "El óxido es óxido de hierro, de color café rojizo",
+        "El proceso se acelera con sales y ácidos, que vuelven al metal más vulnerable",
+        "Si la capa de óxido se retira o se daña, el metal de abajo queda expuesto otra vez y la corrosión continúa",
+        "Recubrimientos, pintura o galvanizado protegen los metales porque bloquean la humedad y el oxígeno"
+      ],
+      "respalda": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5",
+        "c6",
+        "c7"
+      ],
+      "consultadaEl": "2026-11-11"
+    },
+    {
+      "id": "cam-inox",
+      "entidad": "University of Cambridge, Phase Transformations and Complex Properties Research Group",
+      "titulo": "Stainless steel (2025)",
+      "url": "https://www.phase-trans.msm.cam.ac.uk/2025/stainless.html",
+      "ubicacion": "Texto principal",
+      "afirmaciones": [
+        "El acero inoxidable tiene en la superficie una película pasiva de óxido rica en cromo, demasiado delgada para verse",
+        "La película mide de 1 a 5 nanómetros",
+        "Si se raya, el cromo del acero reacciona de inmediato con el oxígeno del aire"
+      ],
+      "respalda": [
+        "c8"
+      ],
+      "consultadaEl": "2026-11-11"
+    }
+  ],
+  "controlEditorial": {
+    "estado": "borrador",
+    "revisadoPor": null,
+    "fechaRevision": null
+  }
+}

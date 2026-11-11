@@ -28,13 +28,13 @@ Una lección por día. Al publicar un tema, márcalo como [x] y anota id y fecha
 - [x] 15-11 ¿Qué hace la levadura dentro del pan? — levadura-pan r1 (lote 5)
 - [x] 16-11 ¿Por qué hay estaciones del año? — estaciones-ano r1 (lote 5)
 - [x] 17-11 ¿Por qué una rebaja seguida de un alza igual no devuelve el precio inicial? — rebaja-alza r1 (lote 5)
-- [ ] ¿Qué hace que un documento sea fácil de leer?
-- [ ] ¿Por qué desconfiar de las "proporciones perfectas" en todas partes?
-- [ ] ¿Qué nos puede contar una pieza de cerámica diaguita?
-- [ ] ¿Por qué un cinturón de seguridad nos protege al frenar?
-- [ ] ¿Cómo reconoce un código QR el celular?
-- [ ] ¿Por qué el agua hierve a distinta temperatura en la montaña?
-- [ ] ¿Por qué se oxida el hierro?
+- [x] 18-11 ¿Qué hace que un documento sea fácil de leer? — documento-claro r1 (lote 6)
+- [x] 19-11 ¿Por qué desconfiar de las "proporciones perfectas" en todas partes? — proporciones-perfectas r1 (lote 6)
+- [x] 20-11 ¿Qué nos puede contar una pieza de cerámica diaguita? — ceramica-diaguita r1 (lote 6)
+- [x] 21-11 ¿Por qué un cinturón de seguridad nos protege al frenar? — cinturon-seguridad r1 (lote 6)
+- [x] 22-11 ¿Cómo reconoce un código QR el celular? — codigo-qr r1 (lote 6)
+- [x] 23-11 ¿Por qué el agua hierve a distinta temperatura en la montaña? — hervir-altura r1 (lote 6)
+- [x] 24-11 ¿Por qué se oxida el hierro? — hierro-oxido r1 (lote 6)
 - [ ] ¿Cómo funciona un imán?
 - [ ] ¿Qué es el interés compuesto?
 - [ ] ¿Por qué el arcoíris tiene esos colores?
@@ -43,7 +43,17 @@ Una lección por día. Al publicar un tema, márcalo como [x] y anota id y fecha
 - [ ] ¿Qué hacen las plantas con la luz del Sol?
 - [ ] ¿Por qué las hojas cambian de color en otoño?
 - [ ] ¿Cómo funciona un termo?
+- [ ] ¿Qué es un tsunami y por qué se evacúa hacia zonas altas?
+- [ ] ¿Por qué florece a veces el desierto de Atacama?
+- [ ] ¿Cómo calienta la comida un horno microondas?
+- [ ] ¿Por qué el pan tostado se pone café?
+- [ ] ¿Por qué se produce el eco?
+- [ ] ¿Qué distingue la obra de Violeta Parra?
+- [ ] ¿Cómo se calcula el IVA de una boleta?
+- [ ] ¿Cómo ayuda la Cruz del Sur a encontrar el sur?
 
 Cuando queden menos de 14 temas pendientes, la producción agrega nuevos temas cotidianos de cualquier disciplina, sin repetir los ya publicados, y los anota aquí.
 
 Depurado el 28-10-2026: se quitaron "¿Cómo sostiene peso un arco de piedra?" (ya publicado como arco-panteon) y "¿Por qué las montañas lejanas se ven azuladas?" (ya tratado en perspectiva-lineal).
+
+Ampliado el 11-11-2026 (lote 6): se agregaron ocho temas nuevos porque quedaban menos de 14 pendientes.

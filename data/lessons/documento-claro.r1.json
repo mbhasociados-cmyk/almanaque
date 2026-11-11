@@ -1,0 +1,194 @@
+{
+  "schemaVersion": "2.0",
+  "id": "documento-claro",
+  "revision": 1,
+  "idioma": "es-CL",
+  "disciplina": "Lenguaje y escritura",
+  "familia": "literatura",
+  "titulo": "¿Qué hace que un documento sea fácil de leer?",
+  "subtitulo": "Frases cortas, lo importante primero y palabras de todos los días.",
+  "minutosEstimados": 5,
+  "tarjetas": [
+    {
+      "id": "c1",
+      "tipo": "portada",
+      "titulo": "¿Qué hace que un documento sea fácil de leer?",
+      "texto": "Un contrato, una carta del banco, un instructivo: algunos se entienden a la primera y otros no. ¿Qué los diferencia?",
+      "fuenteIds": [
+        "dg-lenguaje-claro"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Dos documentos: uno se entiende a la primera y el otro no</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><rect x=\"40\" y=\"30\" width=\"100\" height=\"124\" rx=\"4\" class=\"as-svg__warm\"/><rect x=\"40\" y=\"30\" width=\"100\" height=\"124\" rx=\"4\" class=\"as-svg__ink\"/><line x1=\"52\" y1=\"46\" x2=\"128\" y2=\"46\" class=\"as-svg__ink\" /><line x1=\"52\" y1=\"57\" x2=\"128\" y2=\"57\" class=\"as-svg__ink\" /><line x1=\"52\" y1=\"68\" x2=\"128\" y2=\"68\" class=\"as-svg__ink\" /><line x1=\"52\" y1=\"79\" x2=\"128\" y2=\"79\" class=\"as-svg__ink\" /><line x1=\"52\" y1=\"90\" x2=\"128\" y2=\"90\" class=\"as-svg__ink\" /><line x1=\"52\" y1=\"101\" x2=\"128\" y2=\"101\" class=\"as-svg__ink\" /><line x1=\"52\" y1=\"112\" x2=\"128\" y2=\"112\" class=\"as-svg__ink\" /><line x1=\"52\" y1=\"123\" x2=\"128\" y2=\"123\" class=\"as-svg__ink\" /><line x1=\"52\" y1=\"134\" x2=\"105.19999999999999\" y2=\"134\" class=\"as-svg__ink\" /><rect x=\"180\" y=\"30\" width=\"100\" height=\"124\" rx=\"4\" class=\"as-svg__soft\"/><rect x=\"180\" y=\"30\" width=\"100\" height=\"124\" rx=\"4\" class=\"as-svg__ink\"/><rect x=\"192\" y=\"42\" width=\"76\" height=\"16\" rx=\"3\" class=\"as-svg__fill\"/><rect x=\"192\" y=\"42\" width=\"76\" height=\"16\" rx=\"3\" class=\"as-svg__ink\"/><line x1=\"192\" y1=\"74\" x2=\"262\" y2=\"74\" class=\"as-svg__ink\" /><line x1=\"192\" y1=\"86\" x2=\"262\" y2=\"86\" class=\"as-svg__ink\" /><line x1=\"192\" y1=\"98\" x2=\"234.0\" y2=\"98\" class=\"as-svg__ink\" /><line x1=\"192\" y1=\"118\" x2=\"248\" y2=\"118\" class=\"as-svg__ink\" /><line x1=\"192\" y1=\"130\" x2=\"220.0\" y2=\"130\" class=\"as-svg__ink\" /><text x=\"90\" y=\"176\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">no se entiende</text><text x=\"230\" y=\"176\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">se entiende</text><text x=\"160\" y=\"196\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">¿qué los diferencia?</text></svg>"
+    },
+    {
+      "id": "c2",
+      "tipo": "idea",
+      "titulo": "Una idea por oración",
+      "texto": "Las guías de lenguaje claro recomiendan expresar una sola idea en cada oración. Las frases largas, llenas de excepciones, hacen perder el punto principal.",
+      "fuenteIds": [
+        "dg-claro-corto"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Una frase larga se divide en tres frases cortas, cada una con una sola idea</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"documento-claro-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><rect x=\"30\" y=\"30\" width=\"260\" height=\"26\" rx=\"4\" class=\"as-svg__warm\"/><rect x=\"30\" y=\"30\" width=\"260\" height=\"26\" rx=\"4\" class=\"as-svg__ink\"/><text x=\"160\" y=\"49\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">frase larga, llena de excepciones</text><line x1=\"160\" y1=\"62\" x2=\"160\" y2=\"92\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"3\" marker-end=\"url(#documento-claro-ah)\"/><rect x=\"24\" y=\"100\" width=\"82\" height=\"26\" rx=\"4\" class=\"as-svg__fill\"/><rect x=\"24\" y=\"100\" width=\"82\" height=\"26\" rx=\"4\" class=\"as-svg__ink\"/><rect x=\"119\" y=\"100\" width=\"82\" height=\"26\" rx=\"4\" class=\"as-svg__fill\"/><rect x=\"119\" y=\"100\" width=\"82\" height=\"26\" rx=\"4\" class=\"as-svg__ink\"/><rect x=\"214\" y=\"100\" width=\"82\" height=\"26\" rx=\"4\" class=\"as-svg__fill\"/><rect x=\"214\" y=\"100\" width=\"82\" height=\"26\" rx=\"4\" class=\"as-svg__ink\"/><text x=\"65\" y=\"119\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">1 idea</text><text x=\"160\" y=\"119\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">1 idea</text><text x=\"255\" y=\"119\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">1 idea</text><text x=\"160\" y=\"170\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">una idea en cada oración</text></svg>"
+    },
+    {
+      "id": "c3",
+      "tipo": "pregunta",
+      "pregunta": "Según el manual de estilo del gobierno de Australia, ¿cuántas palabras debería tener una oración, en promedio?",
+      "correctaId": "a",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Unas 15",
+          "retro": "¡Exacto! Y recomienda que ninguna pase de 25 palabras."
+        },
+        {
+          "id": "b",
+          "texto": "Unas 40",
+          "retro": "No: recomienda un promedio de 15 y un máximo de 25."
+        },
+        {
+          "id": "c",
+          "texto": "No importa el largo",
+          "retro": "Sí importa: recomienda un promedio de 15 palabras y un máximo de 25."
+        }
+      ],
+      "fuenteIds": [
+        "au-estilo"
+      ]
+    },
+    {
+      "id": "c4",
+      "tipo": "idea",
+      "titulo": "Lo importante, primero",
+      "texto": "Mucha gente no lee hasta el final. Por eso conviene poner el mensaje más importante al comienzo.",
+      "fuenteIds": [
+        "au-estilo"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Un documento con el mensaje más importante destacado al comienzo</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"documento-claro-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><rect x=\"110\" y=\"26\" width=\"110\" height=\"150\" rx=\"4\" class=\"as-svg__soft\"/><rect x=\"110\" y=\"26\" width=\"110\" height=\"150\" rx=\"4\" class=\"as-svg__ink\"/><rect x=\"120\" y=\"38\" width=\"90\" height=\"22\" rx=\"3\" class=\"as-svg__fill\"/><rect x=\"120\" y=\"38\" width=\"90\" height=\"22\" rx=\"3\" class=\"as-svg__ink\"/><line x1=\"122\" y1=\"78\" x2=\"206\" y2=\"78\" class=\"as-svg__ink\" /><line x1=\"122\" y1=\"90\" x2=\"206\" y2=\"90\" class=\"as-svg__ink\" /><line x1=\"122\" y1=\"102\" x2=\"206\" y2=\"102\" class=\"as-svg__ink\" /><line x1=\"122\" y1=\"114\" x2=\"206\" y2=\"114\" class=\"as-svg__ink\" /><line x1=\"122\" y1=\"126\" x2=\"206\" y2=\"126\" class=\"as-svg__ink\" /><line x1=\"122\" y1=\"138\" x2=\"206\" y2=\"138\" class=\"as-svg__ink\" /><line x1=\"122\" y1=\"150\" x2=\"172.4\" y2=\"150\" class=\"as-svg__ink\" /><line x1=\"72\" y1=\"50\" x2=\"112\" y2=\"50\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"3\" marker-end=\"url(#documento-claro-ah)\"/><text x=\"60\" y=\"40\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">lo más</text><text x=\"60\" y=\"76\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">importante</text><text x=\"266\" y=\"98\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">al</text><text x=\"266\" y=\"118\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">comienzo</text><text x=\"160\" y=\"194\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">mucha gente no lee hasta el final</text></svg>"
+    },
+    {
+      "id": "c5",
+      "tipo": "idea",
+      "titulo": "Títulos y listas",
+      "texto": "Los títulos cortos y claros y las listas ayudan a recorrer el texto con la vista. Las listas numeradas sirven para mostrar pasos en orden.",
+      "fuenteIds": [
+        "au-estilo"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Un documento con título corto, una lista de puntos y una lista numerada de pasos</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><rect x=\"90\" y=\"20\" width=\"140\" height=\"164\" rx=\"4\" class=\"as-svg__soft\"/><rect x=\"90\" y=\"20\" width=\"140\" height=\"164\" rx=\"4\" class=\"as-svg__ink\"/><rect x=\"102\" y=\"32\" width=\"116\" height=\"18\" rx=\"3\" class=\"as-svg__fill\"/><rect x=\"102\" y=\"32\" width=\"116\" height=\"18\" rx=\"3\" class=\"as-svg__ink\"/><circle cx=\"108\" cy=\"70\" r=\"3\" class=\"as-svg__label\"/><circle cx=\"108\" cy=\"86\" r=\"3\" class=\"as-svg__label\"/><circle cx=\"108\" cy=\"102\" r=\"3\" class=\"as-svg__label\"/><line x1=\"118\" y1=\"70\" x2=\"208\" y2=\"70\" class=\"as-svg__ink\" /><line x1=\"118\" y1=\"86\" x2=\"208\" y2=\"86\" class=\"as-svg__ink\" /><line x1=\"118\" y1=\"102\" x2=\"181.0\" y2=\"102\" class=\"as-svg__ink\" /><text x=\"110\" y=\"136\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">1</text><text x=\"110\" y=\"156\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">2</text><text x=\"110\" y=\"176\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">3</text><line x1=\"122\" y1=\"131\" x2=\"202\" y2=\"131\" class=\"as-svg__ink\" /><line x1=\"122\" y1=\"151\" x2=\"202\" y2=\"151\" class=\"as-svg__ink\" /><line x1=\"122\" y1=\"171\" x2=\"186.0\" y2=\"171\" class=\"as-svg__ink\" /><text x=\"46\" y=\"46\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">título</text><text x=\"46\" y=\"90\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">lista</text><text x=\"274\" y=\"156\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">pasos</text><text x=\"274\" y=\"176\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">en orden</text></svg>"
+    },
+    {
+      "id": "c6",
+      "tipo": "pregunta",
+      "pregunta": "¿Qué tipo de palabras recomiendan las guías de lenguaje claro?",
+      "correctaId": "b",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Palabras técnicas, para sonar más serio",
+          "retro": "No: recomiendan evitar la jerga y elegir alternativas más simples."
+        },
+        {
+          "id": "b",
+          "texto": "Palabras cotidianas, que la mayoría entiende",
+          "retro": "¡Así es! Y evitar la jerga cuando hay una palabra más simple."
+        },
+        {
+          "id": "c",
+          "texto": "Muchas siglas, para ahorrar espacio",
+          "retro": "No: lo que buscan es que la mayoría entienda a la primera."
+        }
+      ],
+      "fuenteIds": [
+        "au-estilo"
+      ]
+    },
+    {
+      "id": "c7",
+      "tipo": "revelar",
+      "titulo": "¿Cuánto debe medir un párrafo?",
+      "texto": "Un párrafo muy largo cansa antes de empezar. ¿Qué largo recomiendan los expertos?",
+      "revelado": "Según la guía de lenguaje claro del gobierno de Estados Unidos, no más de 150 palabras, en tres a ocho oraciones, y nunca más de 250.",
+      "fuenteIds": [
+        "dg-claro-corto"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Un párrafo de tres a ocho oraciones y no más de 150 palabras; nunca más de 250</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><rect x=\"40\" y=\"30\" width=\"150\" height=\"110\" rx=\"6\" class=\"as-svg__warm\"/><rect x=\"40\" y=\"30\" width=\"150\" height=\"110\" rx=\"6\" class=\"as-svg__ink\"/><line x1=\"52\" y1=\"50\" x2=\"178\" y2=\"50\" class=\"as-svg__ink\" /><line x1=\"52\" y1=\"63\" x2=\"178\" y2=\"63\" class=\"as-svg__ink\" /><line x1=\"52\" y1=\"76\" x2=\"178\" y2=\"76\" class=\"as-svg__ink\" /><line x1=\"52\" y1=\"89\" x2=\"178\" y2=\"89\" class=\"as-svg__ink\" /><line x1=\"52\" y1=\"102\" x2=\"178\" y2=\"102\" class=\"as-svg__ink\" /><line x1=\"52\" y1=\"115\" x2=\"178\" y2=\"115\" class=\"as-svg__ink\" /><line x1=\"52\" y1=\"128\" x2=\"115.0\" y2=\"128\" class=\"as-svg__ink\" /><text x=\"254\" y=\"56\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">máximo</text><text x=\"254\" y=\"78\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">150 palabras</text><text x=\"254\" y=\"112\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">3 a 8</text><text x=\"254\" y=\"132\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">oraciones</text><text x=\"160\" y=\"178\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">nunca más de 250</text></svg>"
+    },
+    {
+      "id": "c8",
+      "tipo": "dato",
+      "texto": "Los párrafos cortos dejan espacio en blanco en la página, y eso hace que el texto se vea más amable para leer.",
+      "fuenteIds": [
+        "dg-claro-corto"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Una página llena de texto junto a otra con párrafos cortos y espacios en blanco</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><rect x=\"40\" y=\"24\" width=\"100\" height=\"140\" rx=\"4\" class=\"as-svg__warm\"/><rect x=\"40\" y=\"24\" width=\"100\" height=\"140\" rx=\"4\" class=\"as-svg__ink\"/><line x1=\"52\" y1=\"40.0\" x2=\"128\" y2=\"40.0\" class=\"as-svg__ink\" /><line x1=\"52\" y1=\"51.5\" x2=\"128\" y2=\"51.5\" class=\"as-svg__ink\" /><line x1=\"52\" y1=\"63.0\" x2=\"128\" y2=\"63.0\" class=\"as-svg__ink\" /><line x1=\"52\" y1=\"74.5\" x2=\"128\" y2=\"74.5\" class=\"as-svg__ink\" /><line x1=\"52\" y1=\"86.0\" x2=\"128\" y2=\"86.0\" class=\"as-svg__ink\" /><line x1=\"52\" y1=\"97.5\" x2=\"128\" y2=\"97.5\" class=\"as-svg__ink\" /><line x1=\"52\" y1=\"109.0\" x2=\"128\" y2=\"109.0\" class=\"as-svg__ink\" /><line x1=\"52\" y1=\"120.5\" x2=\"128\" y2=\"120.5\" class=\"as-svg__ink\" /><line x1=\"52\" y1=\"132.0\" x2=\"128\" y2=\"132.0\" class=\"as-svg__ink\" /><line x1=\"52\" y1=\"143.5\" x2=\"128\" y2=\"143.5\" class=\"as-svg__ink\" /><rect x=\"180\" y=\"24\" width=\"100\" height=\"140\" rx=\"4\" class=\"as-svg__soft\"/><rect x=\"180\" y=\"24\" width=\"100\" height=\"140\" rx=\"4\" class=\"as-svg__ink\"/><line x1=\"192\" y1=\"40\" x2=\"268\" y2=\"40\" class=\"as-svg__ink\" /><line x1=\"192\" y1=\"51\" x2=\"268\" y2=\"51\" class=\"as-svg__ink\" /><line x1=\"192\" y1=\"62\" x2=\"237.6\" y2=\"62\" class=\"as-svg__ink\" /><line x1=\"192\" y1=\"90\" x2=\"268\" y2=\"90\" class=\"as-svg__ink\" /><line x1=\"192\" y1=\"101\" x2=\"230.0\" y2=\"101\" class=\"as-svg__ink\" /><line x1=\"192\" y1=\"130\" x2=\"268\" y2=\"130\" class=\"as-svg__ink\" /><line x1=\"192\" y1=\"141\" x2=\"245.2\" y2=\"141\" class=\"as-svg__ink\" /><text x=\"230\" y=\"82\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">espacio</text><text x=\"90\" y=\"186\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">todo junto</text><text x=\"230\" y=\"186\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">más amable</text></svg>"
+    }
+  ],
+  "resumen": {
+    "titulo": "Un documento claro",
+    "puntos": [
+      "Una idea por oración: en promedio, unas 15 palabras.",
+      "Lo más importante va al comienzo, con títulos cortos y listas.",
+      "Palabras cotidianas y párrafos cortos hacen el texto más fácil de leer."
+    ]
+  },
+  "fuentes": [
+    {
+      "id": "dg-lenguaje-claro",
+      "entidad": "Digital.gov (gobierno de Estados Unidos)",
+      "titulo": "Plain language guide series",
+      "url": "https://digital.gov/guides/plain-language",
+      "ubicacion": "Presentación de la guía",
+      "afirmaciones": [
+        "El lenguaje claro es contenido claro y fácil de entender",
+        "La Ley de Escritura Clara de 2010 pide escribir para el público específico"
+      ],
+      "respalda": [
+        "c1"
+      ],
+      "consultadaEl": "2026-11-11"
+    },
+    {
+      "id": "dg-claro-corto",
+      "entidad": "Digital.gov (gobierno de Estados Unidos)",
+      "titulo": "Plain language guide series: Write clear and short",
+      "url": "https://digital.gov/guides/plain-language/writing/clear-short",
+      "ubicacion": "Secciones sobre oraciones y párrafos cortos",
+      "afirmaciones": [
+        "Expresar una sola idea en cada oración",
+        "Las oraciones con muchas cláusulas y excepciones confunden y hacen perder el punto principal",
+        "Los expertos recomiendan párrafos de no más de 150 palabras en tres a ocho oraciones; nunca más de 250",
+        "Los párrafos cortos crean espacio en blanco y hacen la escritura más atractiva"
+      ],
+      "respalda": [
+        "c2",
+        "c7",
+        "c8"
+      ],
+      "consultadaEl": "2026-11-11"
+    },
+    {
+      "id": "au-estilo",
+      "entidad": "Gobierno de Australia, Style Manual",
+      "titulo": "Quick guide: plain language",
+      "url": "https://www.stylemanual.gov.au/style-manual-resources/quick-guides/quick-guide-plain-language",
+      "ubicacion": "Guía rápida completa",
+      "afirmaciones": [
+        "Apuntar a un promedio de 15 palabras por oración; no más de 25",
+        "Los usuarios pueden no leer hasta el final: poner el mensaje más importante al comienzo",
+        "Títulos claros y cortos; listas con viñetas para recorrer el contenido; listas numeradas para pasos en orden",
+        "Usar palabras cotidianas que la mayoría entiende y evitar la jerga"
+      ],
+      "respalda": [
+        "c3",
+        "c4",
+        "c5",
+        "c6"
+      ],
+      "consultadaEl": "2026-11-11"
+    }
+  ],
+  "controlEditorial": {
+    "estado": "borrador",
+    "revisadoPor": null,
+    "fechaRevision": null
+  }
+}

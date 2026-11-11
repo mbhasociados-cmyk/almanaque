@@ -206,6 +206,48 @@
       "id": "rebaja-alza",
       "revision": 1,
       "fecha": "2026-11-17"
+    },
+    {
+      "carpeta": "borradores/lote6",
+      "id": "documento-claro",
+      "revision": 1,
+      "fecha": "2026-11-18"
+    },
+    {
+      "carpeta": "borradores/lote6",
+      "id": "proporciones-perfectas",
+      "revision": 1,
+      "fecha": "2026-11-19"
+    },
+    {
+      "carpeta": "borradores/lote6",
+      "id": "ceramica-diaguita",
+      "revision": 1,
+      "fecha": "2026-11-20"
+    },
+    {
+      "carpeta": "borradores/lote6",
+      "id": "cinturon-seguridad",
+      "revision": 1,
+      "fecha": "2026-11-21"
+    },
+    {
+      "carpeta": "borradores/lote6",
+      "id": "codigo-qr",
+      "revision": 1,
+      "fecha": "2026-11-22"
+    },
+    {
+      "carpeta": "borradores/lote6",
+      "id": "hervir-altura",
+      "revision": 1,
+      "fecha": "2026-11-23"
+    },
+    {
+      "carpeta": "borradores/lote6",
+      "id": "hierro-oxido",
+      "revision": 1,
+      "fecha": "2026-11-24"
     }
   ]
 }

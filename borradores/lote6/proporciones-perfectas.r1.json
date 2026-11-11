@@ -1,0 +1,201 @@
+{
+  "schemaVersion": "2.0",
+  "id": "proporciones-perfectas",
+  "revision": 1,
+  "idioma": "es-CL",
+  "disciplina": "Matemática",
+  "familia": "matematica",
+  "titulo": "¿Por qué desconfiar de las \"proporciones perfectas\" en todas partes?",
+  "subtitulo": "La razón áurea es un número fascinante, pero no está en todas partes.",
+  "minutosEstimados": 5,
+  "tarjetas": [
+    {
+      "id": "c1",
+      "tipo": "portada",
+      "titulo": "¿Por qué desconfiar de las \"proporciones perfectas\" en todas partes?",
+      "texto": "Se dice que una proporción especial, la razón áurea, está en templos, pinturas y hasta en el cuerpo humano. ¿Es tan así?",
+      "fuenteIds": [
+        "nautilus-mito",
+        "stanford-devlin"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Un rectángulo con un signo de pregunta, rodeado de las palabras templos, pinturas y cuerpo humano</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><rect x=\"110\" y=\"60\" width=\"100\" height=\"62\" rx=\"2\" class=\"as-svg__fill\"/><rect x=\"110\" y=\"60\" width=\"100\" height=\"62\" rx=\"2\" class=\"as-svg__ink\"/><text x=\"160\" y=\"100\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"18\">?</text><text x=\"60\" y=\"40\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">templos</text><text x=\"260\" y=\"40\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">pinturas</text><text x=\"160\" y=\"152\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">cuerpo humano</text><text x=\"160\" y=\"186\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">¿está en todas partes?</text></svg>"
+    },
+    {
+      "id": "c2",
+      "tipo": "idea",
+      "titulo": "Un número especial",
+      "texto": "La razón áurea aparece al dividir una línea de modo que el todo es a la parte mayor como la mayor es a la menor. Vale aproximadamente 1,618.",
+      "fuenteIds": [
+        "brit-aurea"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Una línea dividida en una parte mayor y una menor: el todo es a la mayor como la mayor es a la menor, cerca de 1,618</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><line x1=\"30\" y1=\"92\" x2=\"290\" y2=\"92\" class=\"as-svg__ink\" stroke-width=\"4\"/><line x1=\"30\" y1=\"80\" x2=\"30\" y2=\"104\" class=\"as-svg__ink\" /><line x1=\"191\" y1=\"80\" x2=\"191\" y2=\"104\" class=\"as-svg__ink\" /><line x1=\"290\" y1=\"80\" x2=\"290\" y2=\"104\" class=\"as-svg__ink\" /><rect x=\"30\" y=\"86\" width=\"161\" height=\"12\" class=\"as-svg__fill\"/><rect x=\"191\" y=\"86\" width=\"99\" height=\"12\" class=\"as-svg__warm\"/><text x=\"110\" y=\"72\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">parte mayor</text><text x=\"240\" y=\"72\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">menor</text><text x=\"160\" y=\"126\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">todo</text><line x1=\"30\" y1=\"112\" x2=\"120\" y2=\"112\" class=\"as-svg__ink\" /><line x1=\"200\" y1=\"112\" x2=\"290\" y2=\"112\" class=\"as-svg__ink\" /><text x=\"160\" y=\"176\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">aproximadamente 1,618</text></svg>"
+    },
+    {
+      "id": "c3",
+      "tipo": "pregunta",
+      "pregunta": "Los decimales de la razón áurea nunca terminan. ¿Puede un objeto real medir exactamente eso?",
+      "correctaId": "b",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Sí, si está muy bien hecho",
+          "retro": "No: como sus decimales nunca terminan, ningún objeto real puede calzar exacto."
+        },
+        {
+          "id": "b",
+          "texto": "No, solo puede acercarse",
+          "retro": "¡Exacto! Igual que con el número pi, solo se puede aproximar."
+        },
+        {
+          "id": "c",
+          "texto": "Solo si es un objeto de la naturaleza",
+          "retro": "No: ningún objeto real, natural o hecho por personas, calza exacto."
+        }
+      ],
+      "fuenteIds": [
+        "stanford-devlin"
+      ]
+    },
+    {
+      "id": "c4",
+      "tipo": "idea",
+      "titulo": "Cerca no es igual",
+      "texto": "Una pantalla 3:2 es 1,5 veces más ancha que alta, y una 16:9, cerca de 1,78 veces. Ambas andan cerca de la razón áurea, pero no lo son.",
+      "fuenteIds": [
+        "stanford-devlin"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Una recta numérica con 1,5 para la pantalla 3:2, la razón áurea en 1,618 y 1,78 para la pantalla 16:9: cerca, pero distintas</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><line x1=\"20\" y1=\"110\" x2=\"300\" y2=\"110\" class=\"as-svg__ink\" stroke-width=\"2\"/><line x1=\"40\" y1=\"102\" x2=\"40\" y2=\"118\" class=\"as-svg__ink\" /><line x1=\"280\" y1=\"102\" x2=\"280\" y2=\"118\" class=\"as-svg__ink\" /><text x=\"40\" y=\"138\" text-anchor=\"middle\" class=\"as-svg__muted\" font-size=\"15\">1,4</text><text x=\"280\" y=\"138\" text-anchor=\"middle\" class=\"as-svg__muted\" font-size=\"15\">1,9</text><circle cx=\"112\" cy=\"110\" r=\"7\" class=\"as-svg__warm\"/><circle cx=\"112\" cy=\"110\" r=\"7\" class=\"as-svg__ink\"/><circle cx=\"170.8\" cy=\"110\" r=\"8\" class=\"as-svg__fill\"/><circle cx=\"170.8\" cy=\"110\" r=\"8\" class=\"as-svg__ink\"/><circle cx=\"246.7\" cy=\"110\" r=\"7\" class=\"as-svg__warm\"/><circle cx=\"246.7\" cy=\"110\" r=\"7\" class=\"as-svg__ink\"/><text x=\"112\" y=\"88\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">3:2</text><text x=\"112\" y=\"138\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">1,5</text><text x=\"171\" y=\"70\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">razón áurea</text><text x=\"171\" y=\"88\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">1,618</text><text x=\"247\" y=\"88\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">16:9</text><text x=\"247\" y=\"138\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">1,78</text><text x=\"160\" y=\"182\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">cerca no es igual</text></svg>"
+    },
+    {
+      "id": "c5",
+      "tipo": "idea",
+      "titulo": "Afirmaciones que no resistieron",
+      "texto": "Se ha dicho que la razón áurea está en el Partenón, la Mona Lisa y el cuerpo humano. Según el divulgador Samuel Arbesman, esas afirmaciones no han resistido una revisión escéptica.",
+      "fuenteIds": [
+        "nautilus-mito",
+        "stanford-devlin"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Tres afirmaciones, Partenón, Mona Lisa y cuerpo humano, revisadas con una lupa: no resistieron la revisión</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><rect x=\"24\" y=\"26\" width=\"150\" height=\"32\" rx=\"6\" class=\"as-svg__warm\"/><rect x=\"24\" y=\"26\" width=\"150\" height=\"32\" rx=\"6\" class=\"as-svg__ink\"/><text x=\"99\" y=\"48\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">Partenón</text><rect x=\"24\" y=\"68\" width=\"150\" height=\"32\" rx=\"6\" class=\"as-svg__warm\"/><rect x=\"24\" y=\"68\" width=\"150\" height=\"32\" rx=\"6\" class=\"as-svg__ink\"/><text x=\"99\" y=\"90\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">Mona Lisa</text><rect x=\"24\" y=\"110\" width=\"150\" height=\"32\" rx=\"6\" class=\"as-svg__warm\"/><rect x=\"24\" y=\"110\" width=\"150\" height=\"32\" rx=\"6\" class=\"as-svg__ink\"/><text x=\"99\" y=\"132\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">cuerpo humano</text><circle cx=\"234\" cy=\"80\" r=\"34\" class=\"as-svg__soft\"/><circle cx=\"234\" cy=\"80\" r=\"34\" class=\"as-svg__ink\"/><line x1=\"258\" y1=\"104\" x2=\"290\" y2=\"136\" class=\"as-svg__ink\" stroke-width=\"6\"/><text x=\"234\" y=\"89\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"18\">?</text><text x=\"160\" y=\"182\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">no resistieron una revisión escéptica</text></svg>"
+    },
+    {
+      "id": "c6",
+      "tipo": "pregunta",
+      "pregunta": "En el siglo XIX, Gustav Fechner intentó mostrar que la gente prefiere los rectángulos áureos. ¿Qué pasó después?",
+      "correctaId": "c",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Se confirmó que todos los preferimos",
+          "retro": "No: las investigaciones posteriores no lo confirmaron."
+        },
+        {
+          "id": "b",
+          "texto": "Se confirmó solo para las pinturas",
+          "retro": "No: las investigaciones posteriores no lo confirmaron."
+        },
+        {
+          "id": "c",
+          "texto": "Las investigaciones posteriores no lo confirmaron",
+          "retro": "¡Así es! Esa preferencia no se ha sostenido."
+        }
+      ],
+      "fuenteIds": [
+        "nautilus-mito"
+      ]
+    },
+    {
+      "id": "c7",
+      "tipo": "revelar",
+      "titulo": "La concha del nautilo",
+      "texto": "La concha del nautilo crece en espiral y mantiene su forma. ¿Sigue la razón áurea?",
+      "revelado": "En general, no. Es una espiral que conserva sus proporciones al crecer, pero esa proporción, por lo general, no es la razón áurea.",
+      "fuenteIds": [
+        "nautilus-mito"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Una espiral que mantiene su forma al crecer; en general su proporción no es la razón áurea</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><path d=\"M112.2 96 L112.2 95.8 L112.3 95.5 L112.2 95.3 L112.2 95 L112.1 94.8 L112 94.5 L111.9 94.3 L111.8 94 L111.6 93.8 L111.4 93.6 L111.2 93.4 L110.9 93.2 L110.6 93.1 L110.3 93 L110 92.9 L109.7 92.8 L109.3 92.8 L109 92.8 L108.6 92.9 L108.3 93 L107.9 93.1 L107.6 93.3 L107.2 93.5 L106.9 93.8 L106.6 94 L106.3 94.4 L106.1 94.7 L105.9 95.1 L105.7 95.6 L105.6 96 L105.5 96.5 L105.5 97 L105.5 97.5 L105.6 98 L105.7 98.5 L105.9 99 L106.2 99.5 L106.5 99.9 L106.8 100.4 L107.2 100.8 L107.7 101.2 L108.2 101.5 L108.8 101.8 L109.4 102 L110 102.2 L110.7 102.3 L111.4 102.4 L112.1 102.3 L112.8 102.2 L113.5 102 L114.2 101.8 L114.9 101.4 L115.5 101 L116.2 100.5 L116.8 99.9 L117.3 99.3 L117.8 98.5 L118.2 97.7 L118.5 96.9 L118.8 96 L118.9 95.1 L119 94.1 L118.9 93.1 L118.8 92.1 L118.5 91.1 L118.1 90.1 L117.7 89.1 L117.1 88.2 L116.3 87.3 L115.5 86.4 L114.6 85.7 L113.6 85 L112.5 84.4 L111.3 84 L110 83.6 L108.7 83.4 L107.3 83.3 L105.9 83.4 L104.5 83.6 L103.1 84 L101.6 84.5 L100.3 85.2 L98.9 86 L97.7 87 L96.5 88.2 L95.4 89.5 L94.5 91 L93.7 92.5 L93 94.2 L92.5 96 L92.2 97.9 L92.1 99.8 L92.2 101.8 L92.5 103.8 L93 105.8 L93.7 107.8 L94.7 109.8 L95.9 111.6 L97.3 113.4 L99 115.1 L100.8 116.6 L102.9 117.9 L105.1 119.1 L107.5 120 L110 120.7 L112.6 121.2 L115.4 121.3 L118.2 121.2 L121 120.8 L123.9 120 L126.7 119 L129.4 117.6 L132.1 115.9 L134.6 113.9 L137 111.6 L139.1 109 L141 106.1 L142.6 102.9 L143.9 99.6 L144.9 96 L145.5 92.3 L145.8 88.4 L145.6 84.4 L145 80.4 L143.9 76.4 L142.4 72.4 L140.5 68.5 L138.1 64.8 L135.3 61.2 L132 57.9 L128.3 54.9 L124.2 52.2 L119.8 49.9 L115 48.1 L110 46.7 L104.7 45.8 L99.3 45.5 L93.7 45.7 L88 46.6 L82.3 48.1 L76.7 50.2 L71.2 52.9 L65.9 56.3 L60.9 60.3 L56.2 64.9 L51.9 70.1 L48.1 75.9 L44.9 82.2 L42.3 88.9 L40.3 96 L39.1 103.5 L38.6 111.2 L39 119.1 L40.2 127.1 L42.3 135.1 L45.3 143 L49.1 150.8 L53.9 158.3 L59.6 165.4 L66.1 172 L73.5 178 L81.6 183.4 L90.4 188 L99.9 191.7 L110 194.5 L120.5 196.2 L131.4 196.9 L142.6 196.4 L153.9 194.6 L165.2 191.7 L176.5 187.5 L187.4 182 L198 175.2 L208 167.2 L217.4 158 L225.9 147.6 L233.5 136.1 L240 123.6 L245.2 110.2 L249.1 96 L251.6 81.1 L252.5 65.7 L251.8 49.9 L249.4 34 L245.2 17.9 L239.2 2.1 L231.5 -13.4 L221.9 -28.3 L210.6 -42.5 L197.6 -55.7 L182.9 -67.8 L166.7 -78.4\" class=\"as-svg__ink\" stroke-width=\"3\"/><text x=\"232\" y=\"70\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">mantiene su forma</text><text x=\"232\" y=\"90\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">al crecer</text><text x=\"232\" y=\"130\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">en general, no es</text><text x=\"232\" y=\"150\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">la razón áurea</text></svg>"
+    },
+    {
+      "id": "c8",
+      "tipo": "dato",
+      "texto": "En la serie 1, 1, 2, 3, 5, 8, 13…, cada número es la suma de los dos anteriores. Al dividir uno por el anterior (8 ÷ 5 = 1,6; 13 ÷ 8 = 1,625) se llega cada vez más cerca de la razón áurea, pero nunca exacto.",
+      "fuenteIds": [
+        "brit-aurea",
+        "stanford-devlin"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>La serie 1, 1, 2, 3, 5, 8, 13: 8 dividido por 5 da 1,6 y 13 dividido por 8 da 1,625, cada vez más cerca de la razón áurea</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><rect x=\"18\" y=\"28\" width=\"36\" height=\"32\" rx=\"6\" class=\"as-svg__warm\"/><rect x=\"18\" y=\"28\" width=\"36\" height=\"32\" rx=\"6\" class=\"as-svg__ink\"/><text x=\"36\" y=\"50\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">1</text><rect x=\"59\" y=\"28\" width=\"36\" height=\"32\" rx=\"6\" class=\"as-svg__warm\"/><rect x=\"59\" y=\"28\" width=\"36\" height=\"32\" rx=\"6\" class=\"as-svg__ink\"/><text x=\"77\" y=\"50\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">1</text><rect x=\"100\" y=\"28\" width=\"36\" height=\"32\" rx=\"6\" class=\"as-svg__warm\"/><rect x=\"100\" y=\"28\" width=\"36\" height=\"32\" rx=\"6\" class=\"as-svg__ink\"/><text x=\"118\" y=\"50\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">2</text><rect x=\"141\" y=\"28\" width=\"36\" height=\"32\" rx=\"6\" class=\"as-svg__warm\"/><rect x=\"141\" y=\"28\" width=\"36\" height=\"32\" rx=\"6\" class=\"as-svg__ink\"/><text x=\"159\" y=\"50\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">3</text><rect x=\"182\" y=\"28\" width=\"36\" height=\"32\" rx=\"6\" class=\"as-svg__warm\"/><rect x=\"182\" y=\"28\" width=\"36\" height=\"32\" rx=\"6\" class=\"as-svg__ink\"/><text x=\"200\" y=\"50\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">5</text><rect x=\"223\" y=\"28\" width=\"36\" height=\"32\" rx=\"6\" class=\"as-svg__fill\"/><rect x=\"223\" y=\"28\" width=\"36\" height=\"32\" rx=\"6\" class=\"as-svg__ink\"/><text x=\"241\" y=\"50\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">8</text><rect x=\"264\" y=\"28\" width=\"36\" height=\"32\" rx=\"6\" class=\"as-svg__fill\"/><rect x=\"264\" y=\"28\" width=\"36\" height=\"32\" rx=\"6\" class=\"as-svg__ink\"/><text x=\"282\" y=\"50\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">13</text><text x=\"160\" y=\"100\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">8 ÷ 5 = 1,6</text><text x=\"160\" y=\"126\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">13 ÷ 8 = 1,625</text><text x=\"160\" y=\"168\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">cada vez más cerca de la</text><text x=\"160\" y=\"188\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">razón áurea, sin llegar a ella</text></svg>"
+    }
+  ],
+  "resumen": {
+    "titulo": "Proporciones perfectas",
+    "puntos": [
+      "La razón áurea vale cerca de 1,618 y sus decimales no terminan: un objeto real solo puede acercarse.",
+      "Muchas afirmaciones sobre templos, pinturas y el cuerpo humano no han resistido una revisión cuidadosa.",
+      "Ni la preferencia por el rectángulo áureo ni la concha del nautilo la confirman."
+    ]
+  },
+  "fuentes": [
+    {
+      "id": "brit-aurea",
+      "entidad": "Encyclopaedia Britannica",
+      "titulo": "Golden ratio",
+      "url": "https://www.britannica.com/topic/golden-ratio",
+      "ubicacion": "Definición",
+      "afirmaciones": [
+        "La razón áurea divide una línea de modo que la razón entre el todo y la parte mayor es igual a la razón entre la parte mayor y la menor",
+        "Es aproximadamente 1,618",
+        "Es el límite de los cocientes entre términos consecutivos de la sucesión de Fibonacci",
+        "Cálculos propios: en la sucesión 1, 1, 2, 3, 5, 8, 13 cada término es la suma de los dos anteriores; 8 ÷ 5 = 1,6; 13 ÷ 8 = 1,625"
+      ],
+      "respalda": [
+        "c2",
+        "c8"
+      ],
+      "consultadaEl": "2026-11-11"
+    },
+    {
+      "id": "stanford-devlin",
+      "entidad": "Stanford Graduate School of Education",
+      "titulo": "Keith Devlin sobre el mito de la razón áurea",
+      "url": "https://ed.stanford.edu/node/4929",
+      "ubicacion": "Texto principal",
+      "afirmaciones": [
+        "La razón áurea es un número irracional (1,6180339887…): ningún objeto real puede calzar exacto, solo aproximarse, como ocurre con pi",
+        "Las pantallas 3:2 y 16:9 rondan la razón áurea",
+        "Del Partenón y la Mona Lisa se dice que la incorporan",
+        "Cálculos propios: 3 ÷ 2 = 1,5; 16 ÷ 9 = 1,777…, cerca de 1,78"
+      ],
+      "respalda": [
+        "c1",
+        "c3",
+        "c4",
+        "c5",
+        "c8"
+      ],
+      "consultadaEl": "2026-11-11"
+    },
+    {
+      "id": "nautilus-mito",
+      "entidad": "Nautilus (revista de ciencia), Samuel Arbesman",
+      "titulo": "Math as Myth",
+      "url": "https://nautil.us/math-as-myth-234301",
+      "ubicacion": "Texto principal",
+      "afirmaciones": [
+        "Se afirma que la razón áurea aparece en el cuerpo humano, el Partenón y la Mona Lisa; ninguna de esas afirmaciones ha resistido un examen escéptico",
+        "La concha del nautilo es una espiral logarítmica que mantiene sus proporciones al crecer, pero esa proporción en general no es la razón áurea",
+        "El intento de Gustav Fechner, en el siglo XIX, de mostrar que se prefieren los rectángulos áureos no ha sido confirmado por investigaciones posteriores"
+      ],
+      "respalda": [
+        "c1",
+        "c5",
+        "c6",
+        "c7"
+      ],
+      "consultadaEl": "2026-11-11"
+    }
+  ],
+  "controlEditorial": {
+    "estado": "borrador",
+    "revisadoPor": null,
+    "fechaRevision": null
+  }
+}
