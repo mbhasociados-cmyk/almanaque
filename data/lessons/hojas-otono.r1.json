@@ -1,0 +1,226 @@
+{
+  "schemaVersion": "2.0",
+  "id": "hojas-otono",
+  "revision": 1,
+  "idioma": "es-CL",
+  "disciplina": "Biología",
+  "familia": "biologia",
+  "titulo": "¿Por qué las hojas cambian de color en otoño?",
+  "subtitulo": "El amarillo estaba ahí desde antes; el rojo se fabrica en otoño.",
+  "minutosEstimados": 5,
+  "tarjetas": [
+    {
+      "id": "c1",
+      "tipo": "portada",
+      "titulo": "¿Por qué las hojas cambian de color en otoño?",
+      "texto": "En otoño, las hojas de muchos árboles pasan del verde al amarillo, naranjo o rojo. ¿De dónde salen esos colores?",
+      "fuenteIds": [
+        "psu-otono",
+        "usda-otono"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Tres hojas: una verde, una amarilla y una roja; en otoño muchas hojas cambian de color</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><g transform=\"translate(80,92) rotate(0)\"><path d=\"M0 -40.0 C30.0 -25.0 30.0 20.0 0 40.0 C-30.0 20.0 -30.0 -25.0 0 -40.0 Z\" class=\"as-svg__fill\"/><path d=\"M0 -40.0 C30.0 -25.0 30.0 20.0 0 40.0 C-30.0 20.0 -30.0 -25.0 0 -40.0 Z\" class=\"as-svg__ink\"/><line x1=\"0\" y1=\"-36.0\" x2=\"0\" y2=\"52.0\" class=\"as-svg__ink\" /></g><g transform=\"translate(160,92) rotate(0)\"><path d=\"M0 -40.0 C30.0 -25.0 30.0 20.0 0 40.0 C-30.0 20.0 -30.0 -25.0 0 -40.0 Z\" class=\"as-svg__sun\"/><path d=\"M0 -40.0 C30.0 -25.0 30.0 20.0 0 40.0 C-30.0 20.0 -30.0 -25.0 0 -40.0 Z\" class=\"as-svg__ink\"/><line x1=\"0\" y1=\"-36.0\" x2=\"0\" y2=\"52.0\" class=\"as-svg__ink\" /></g><g transform=\"translate(240,92) rotate(0)\"><path d=\"M0 -40.0 C30.0 -25.0 30.0 20.0 0 40.0 C-30.0 20.0 -30.0 -25.0 0 -40.0 Z\" class=\"as-svg__soft\"/><path d=\"M0 -40.0 C30.0 -25.0 30.0 20.0 0 40.0 C-30.0 20.0 -30.0 -25.0 0 -40.0 Z\" class=\"as-svg__ink\"/><line x1=\"0\" y1=\"-36.0\" x2=\"0\" y2=\"52.0\" class=\"as-svg__ink\" /></g><text x=\"80\" y=\"172\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">verde</text><text x=\"160\" y=\"172\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">amarillo</text><text x=\"240\" y=\"172\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">rojo</text><text x=\"160\" y=\"194\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">¿de dónde salen los colores?</text></svg>"
+    },
+    {
+      "id": "c2",
+      "tipo": "idea",
+      "titulo": "El verde de la clorofila",
+      "texto": "Durante la temporada de crecimiento, la hoja fabrica clorofila sin parar. Ese pigmento, que convierte la luz del Sol en azúcares, la hace verde.",
+      "fuenteIds": [
+        "psu-otono",
+        "clemson-otono"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Durante la temporada de crecimiento, la hoja fabrica clorofila sin parar, y la clorofila la hace verde</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"hojas-otono-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><g transform=\"translate(110,96) rotate(0)\"><path d=\"M0 -56.0 C42.0 -35.0 42.0 28.0 0 56.0 C-42.0 28.0 -42.0 -35.0 0 -56.0 Z\" class=\"as-svg__fill\"/><path d=\"M0 -56.0 C42.0 -35.0 42.0 28.0 0 56.0 C-42.0 28.0 -42.0 -35.0 0 -56.0 Z\" class=\"as-svg__ink\"/><line x1=\"0\" y1=\"-50.4\" x2=\"0\" y2=\"72.8\" class=\"as-svg__ink\" /></g><text x=\"228\" y=\"70\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">clorofila</text><line x1=\"196\" y1=\"80\" x2=\"150\" y2=\"92\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"2\" marker-end=\"url(#hojas-otono-ah)\"/><text x=\"228\" y=\"110\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">se fabrica</text><text x=\"228\" y=\"130\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">sin parar</text><text x=\"160\" y=\"190\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">por eso la hoja es verde</text></svg>"
+    },
+    {
+      "id": "c3",
+      "tipo": "idea",
+      "titulo": "Las noches largas avisan",
+      "texto": "A fines del verano, las noches cada vez más largas le indican al árbol que la temporada de crecimiento se acaba.",
+      "fuenteIds": [
+        "psu-otono"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>A fines del verano, las noches cada vez más largas avisan al árbol que el crecimiento se acaba</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><rect x=\"30\" y=\"70\" width=\"56\" height=\"40\" rx=\"6\" class=\"as-svg__sun\"/><rect x=\"30\" y=\"70\" width=\"10\" height=\"40\" rx=\"6\" class=\"as-svg__fill\"/><rect x=\"30\" y=\"70\" width=\"56\" height=\"40\" rx=\"6\" class=\"as-svg__ink\"/><rect x=\"96\" y=\"70\" width=\"56\" height=\"40\" rx=\"6\" class=\"as-svg__sun\"/><rect x=\"96\" y=\"70\" width=\"22\" height=\"40\" rx=\"6\" class=\"as-svg__fill\"/><rect x=\"96\" y=\"70\" width=\"56\" height=\"40\" rx=\"6\" class=\"as-svg__ink\"/><rect x=\"162\" y=\"70\" width=\"56\" height=\"40\" rx=\"6\" class=\"as-svg__sun\"/><rect x=\"162\" y=\"70\" width=\"34\" height=\"40\" rx=\"6\" class=\"as-svg__fill\"/><rect x=\"162\" y=\"70\" width=\"56\" height=\"40\" rx=\"6\" class=\"as-svg__ink\"/><rect x=\"228\" y=\"70\" width=\"56\" height=\"40\" rx=\"6\" class=\"as-svg__sun\"/><rect x=\"228\" y=\"70\" width=\"46\" height=\"40\" rx=\"6\" class=\"as-svg__fill\"/><rect x=\"228\" y=\"70\" width=\"56\" height=\"40\" rx=\"6\" class=\"as-svg__ink\"/><text x=\"160\" y=\"50\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">noches cada vez más largas</text><rect x=\"96\" y=\"124\" width=\"14\" height=\"14\" class=\"as-svg__fill\"/><text x=\"116\" y=\"136\" text-anchor=\"start\" class=\"as-svg__label\" font-size=\"15\">noche</text><rect x=\"184\" y=\"124\" width=\"14\" height=\"14\" class=\"as-svg__sun\"/><text x=\"204\" y=\"136\" text-anchor=\"start\" class=\"as-svg__label\" font-size=\"15\">día</text><text x=\"160\" y=\"166\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">aviso para el árbol:</text><text x=\"160\" y=\"186\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">el crecimiento se acaba</text></svg>"
+    },
+    {
+      "id": "c4",
+      "tipo": "pregunta",
+      "pregunta": "Cuando la clorofila se degrada, aparecen el amarillo y el naranjo. ¿De dónde vienen?",
+      "correctaId": "a",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Estaban en la hoja desde antes, tapados por el verde",
+          "retro": "¡Exacto! Son pigmentos llamados carotenoides, que estaban ahí todo el tiempo."
+        },
+        {
+          "id": "b",
+          "texto": "Los pinta el frío",
+          "retro": "No: ya estaban en la hoja; se ven cuando la clorofila se degrada."
+        },
+        {
+          "id": "c",
+          "texto": "Suben desde la tierra",
+          "retro": "No: ya estaban en la hoja, tapados por el verde."
+        }
+      ],
+      "fuenteIds": [
+        "psu-otono",
+        "illinois-otono"
+      ]
+    },
+    {
+      "id": "c5",
+      "tipo": "idea",
+      "titulo": "El rojo se fabrica en otoño",
+      "texto": "Los rojos y morados vienen de otros pigmentos, las antocianinas. La mayoría se fabrica en la hoja durante el otoño, a partir de azúcares que quedan atrapados en ella.",
+      "fuenteIds": [
+        "psu-otono",
+        "clemson-otono"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Los rojos y morados vienen de las antocianinas, que se fabrican en otoño a partir de azúcares atrapados en la hoja</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"hojas-otono-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><g transform=\"translate(220,96) rotate(0)\"><path d=\"M0 -52.0 C39.0 -32.5 39.0 26.0 0 52.0 C-39.0 26.0 -39.0 -32.5 0 -52.0 Z\" class=\"as-svg__soft\"/><path d=\"M0 -52.0 C39.0 -32.5 39.0 26.0 0 52.0 C-39.0 26.0 -39.0 -32.5 0 -52.0 Z\" class=\"as-svg__ink\"/><line x1=\"0\" y1=\"-46.800000000000004\" x2=\"0\" y2=\"67.60000000000001\" class=\"as-svg__ink\" /></g><circle cx=\"206\" cy=\"80\" r=\"4\" class=\"as-svg__label\"/><circle cx=\"232\" cy=\"90\" r=\"4\" class=\"as-svg__label\"/><circle cx=\"212\" cy=\"110\" r=\"4\" class=\"as-svg__label\"/><circle cx=\"234\" cy=\"118\" r=\"4\" class=\"as-svg__label\"/><rect x=\"30\" y=\"56\" width=\"110\" height=\"36\" rx=\"6\" class=\"as-svg__soft\"/><rect x=\"30\" y=\"56\" width=\"110\" height=\"36\" rx=\"6\" class=\"as-svg__ink\"/><text x=\"85\" y=\"79\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">azúcares</text><line x1=\"144\" y1=\"74\" x2=\"188\" y2=\"90\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"2\" marker-end=\"url(#hojas-otono-ah)\"/><text x=\"85\" y=\"130\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">antocianinas:</text><text x=\"85\" y=\"150\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">rojos y morados</text><text x=\"160\" y=\"190\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">se fabrican en otoño</text></svg>"
+    },
+    {
+      "id": "c6",
+      "tipo": "pregunta",
+      "pregunta": "¿Qué clima favorece colores de otoño más intensos?",
+      "correctaId": "b",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Días nublados y noches cálidas",
+          "retro": "No: los días soleados y las noches frescas favorecen mejores colores."
+        },
+        {
+          "id": "b",
+          "texto": "Días soleados y noches frescas",
+          "retro": "¡Así es! Junto con suficiente humedad en el suelo."
+        },
+        {
+          "id": "c",
+          "texto": "Mucho viento y lluvia",
+          "retro": "No: el viento y la lluvia no ayudan. Lo mejor son días soleados y noches frescas."
+        }
+      ],
+      "fuenteIds": [
+        "psu-otono",
+        "clemson-otono",
+        "illinois-otono"
+      ]
+    },
+    {
+      "id": "c7",
+      "tipo": "revelar",
+      "titulo": "¿Por qué se cae la hoja?",
+      "texto": "Después de cambiar de color, la hoja se suelta del árbol. ¿Qué pasa?",
+      "revelado": "En la base del tallo de la hoja se forma una capa que corta el paso de materiales entre la hoja y el árbol, y que finalmente deja caer la hoja.",
+      "fuenteIds": [
+        "illinois-otono",
+        "clemson-otono"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>En la base del tallo de la hoja se forma una capa que corta el paso entre la hoja y el árbol, y la hoja cae</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"hojas-otono-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><line x1=\"30\" y1=\"40\" x2=\"290\" y2=\"40\" class=\"as-svg__ink\" stroke-width=\"7\"/><text x=\"60\" y=\"30\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">árbol</text><line x1=\"110\" y1=\"40\" x2=\"110\" y2=\"64\" class=\"as-svg__ink\" stroke-width=\"3\"/><rect x=\"100\" y=\"44\" width=\"20\" height=\"7\" class=\"as-svg__fill\"/><g transform=\"translate(110,104) rotate(0)\"><path d=\"M0 -32.0 C24.0 -20.0 24.0 16.0 0 32.0 C-24.0 16.0 -24.0 -20.0 0 -32.0 Z\" class=\"as-svg__fill\"/><path d=\"M0 -32.0 C24.0 -20.0 24.0 16.0 0 32.0 C-24.0 16.0 -24.0 -20.0 0 -32.0 Z\" class=\"as-svg__ink\"/><line x1=\"0\" y1=\"-28.8\" x2=\"0\" y2=\"41.6\" class=\"as-svg__ink\" /></g><line x1=\"126\" y1=\"48\" x2=\"168\" y2=\"70\" class=\"as-svg__ink\" /><text x=\"220\" y=\"76\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">capa en la base</text><text x=\"220\" y=\"94\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">del tallo</text><line x1=\"150\" y1=\"126\" x2=\"196\" y2=\"140\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"2\" marker-end=\"url(#hojas-otono-ah)\"/><g transform=\"translate(232,136) rotate(-60)\"><path d=\"M0 -24.0 C18.0 -15.0 18.0 12.0 0 24.0 C-18.0 12.0 -18.0 -15.0 0 -24.0 Z\" class=\"as-svg__soft\"/><path d=\"M0 -24.0 C18.0 -15.0 18.0 12.0 0 24.0 C-18.0 12.0 -18.0 -15.0 0 -24.0 Z\" class=\"as-svg__ink\"/><line x1=\"0\" y1=\"-21.599999999999998\" x2=\"0\" y2=\"31.2\" class=\"as-svg__ink\" /></g><text x=\"160\" y=\"186\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">corta el paso y la hoja cae</text></svg>"
+    },
+    {
+      "id": "c8",
+      "tipo": "dato",
+      "texto": "Las hojas contienen más de 80 pigmentos distintos de tonos amarillos y naranjos.",
+      "fuenteIds": [
+        "clemson-otono"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Una hoja con muchas manchas de tonos amarillos y naranjos: más de 80 pigmentos distintos</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><g transform=\"translate(110,96) rotate(0)\"><path d=\"M0 -56.0 C42.0 -35.0 42.0 28.0 0 56.0 C-42.0 28.0 -42.0 -35.0 0 -56.0 Z\" class=\"as-svg__sun\"/><path d=\"M0 -56.0 C42.0 -35.0 42.0 28.0 0 56.0 C-42.0 28.0 -42.0 -35.0 0 -56.0 Z\" class=\"as-svg__ink\"/><line x1=\"0\" y1=\"-50.4\" x2=\"0\" y2=\"72.8\" class=\"as-svg__ink\" /></g><circle cx=\"96\" cy=\"70\" r=\"5\" class=\"as-svg__warm\"/><circle cx=\"122\" cy=\"80\" r=\"5\" class=\"as-svg__fill\"/><circle cx=\"100\" cy=\"102\" r=\"5\" class=\"as-svg__warm\"/><circle cx=\"124\" cy=\"118\" r=\"5\" class=\"as-svg__fill\"/><circle cx=\"106\" cy=\"132\" r=\"5\" class=\"as-svg__warm\"/><circle cx=\"92\" cy=\"88\" r=\"5\" class=\"as-svg__fill\"/><text x=\"236\" y=\"90\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"18\">más de 80</text><text x=\"236\" y=\"114\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">pigmentos</text><text x=\"236\" y=\"136\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">amarillos y naranjos</text></svg>"
+    }
+  ],
+  "resumen": {
+    "titulo": "Las hojas en otoño",
+    "puntos": [
+      "Las noches más largas avisan al árbol, y la clorofila verde se degrada.",
+      "El amarillo y el naranjo estaban desde antes; el rojo se fabrica en otoño.",
+      "Días soleados y noches frescas favorecen colores más intensos."
+    ]
+  },
+  "fuentes": [
+    {
+      "id": "psu-otono",
+      "entidad": "Penn State Extension (Pennsylvania State University)",
+      "titulo": "The Science Behind Autumn Leaf Color",
+      "url": "https://extension.psu.edu/the-science-behind-autumn-leaf-color",
+      "ubicacion": "Texto principal",
+      "afirmaciones": [
+        "Durante la temporada de crecimiento, la clorofila se produce y se degrada continuamente",
+        "A fines del verano y comienzos del otoño, las noches cada vez más largas indican a los árboles que la temporada de crecimiento termina",
+        "Los amarillos y naranjos que estaban ahí todo el tiempo se vuelven visibles",
+        "La mayoría de las antocianinas del color de otoño se producen en la hoja durante el otoño",
+        "Los días soleados favorecen la producción de azúcar y las noches frescas frenan su salida de la hoja"
+      ],
+      "respalda": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5",
+        "c6"
+      ],
+      "consultadaEl": "2026-11-18"
+    },
+    {
+      "id": "usda-otono",
+      "entidad": "Departamento de Agricultura de Estados Unidos (USDA)",
+      "titulo": "The Biology of Fall Leaves: It's all about Chemistry",
+      "url": "https://www.usda.gov/node/19309",
+      "ubicacion": "Texto principal",
+      "afirmaciones": [
+        "Los días más cortos y las temperaturas más frías del otoño son menos favorables para el crecimiento",
+        "Los carotenoides dan el color amarillo",
+        "Algunas especies tienen pigmentos rojos y morados llamados antocianinas"
+      ],
+      "respalda": [
+        "c1"
+      ],
+      "consultadaEl": "2026-11-18"
+    },
+    {
+      "id": "illinois-otono",
+      "entidad": "Illinois Extension (University of Illinois)",
+      "titulo": "Why do tree leaves change color in autumn?",
+      "url": "https://extension.illinois.edu/blogs/good-growing/2019-10-08-why-do-tree-leaves-change-color-autumn",
+      "ubicacion": "Texto principal",
+      "afirmaciones": [
+        "En otoño la clorofila se degrada más rápido y deja ver el amarillo y el naranjo de los carotenoides",
+        "La capa de abscisión es una barrera que se forma en la base del pecíolo y corta el flujo de materiales entre la hoja y el árbol",
+        "El clima ventoso y lluvioso no favorece los colores"
+      ],
+      "respalda": [
+        "c4",
+        "c6",
+        "c7"
+      ],
+      "consultadaEl": "2026-11-18"
+    },
+    {
+      "id": "clemson-otono",
+      "entidad": "Clemson Cooperative Extension, Home & Garden Information Center",
+      "titulo": "Color Changes in Autumn Leaves (HGIC 1029)",
+      "url": "https://hgic.clemson.edu/factsheet/color-changes-in-autumn-leaves/",
+      "ubicacion": "Texto completo",
+      "afirmaciones": [
+        "La clorofila es el pigmento principal para convertir la luz solar en azúcares",
+        "Las antocianinas se producen a partir de glucosa acumulada y atrapada en las hojas; dan colores rojos y morados",
+        "Para el mejor color se necesita humedad suficiente en el suelo, días cálidos con sol brillante y noches frescas",
+        "Las hojas tienen una capa de abscisión (separación) en el pecíolo que finalmente permite que caigan",
+        "Las hojas contienen más de 80 pigmentos carotenoides y xantofilas distintos"
+      ],
+      "respalda": [
+        "c2",
+        "c5",
+        "c6",
+        "c7",
+        "c8"
+      ],
+      "consultadaEl": "2026-11-18"
+    }
+  ],
+  "controlEditorial": {
+    "estado": "borrador",
+    "revisadoPor": null,
+    "fechaRevision": null
+  }
+}

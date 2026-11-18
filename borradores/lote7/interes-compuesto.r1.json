@@ -1,0 +1,201 @@
+{
+  "schemaVersion": "2.0",
+  "id": "interes-compuesto",
+  "revision": 1,
+  "idioma": "es-CL",
+  "disciplina": "Economía cotidiana",
+  "familia": "economia",
+  "titulo": "¿Qué es el interés compuesto?",
+  "subtitulo": "Cuando el interés también gana interés, el tiempo hace una gran diferencia.",
+  "minutosEstimados": 5,
+  "tarjetas": [
+    {
+      "id": "c1",
+      "tipo": "portada",
+      "titulo": "¿Qué es el interés compuesto?",
+      "texto": "Al ahorrar o al endeudarse se pagan intereses. Hay dos formas de calcularlos, y con el tiempo la diferencia puede ser grande.",
+      "fuenteIds": [
+        "cmf-simple",
+        "cmf-compuesto",
+        "stl-compuesto"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Dos montones de monedas que crecen con el tiempo, uno más que otro: hay dos formas de calcular el interés</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"interes-compuesto-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><rect x=\"50\" y=\"151\" width=\"34\" height=\"8\" rx=\"3\" class=\"as-svg__warm\"/><rect x=\"50\" y=\"151\" width=\"34\" height=\"8\" rx=\"3\" class=\"as-svg__ink\"/><rect x=\"50\" y=\"142\" width=\"34\" height=\"8\" rx=\"3\" class=\"as-svg__warm\"/><rect x=\"50\" y=\"142\" width=\"34\" height=\"8\" rx=\"3\" class=\"as-svg__ink\"/><rect x=\"50\" y=\"133\" width=\"34\" height=\"8\" rx=\"3\" class=\"as-svg__warm\"/><rect x=\"50\" y=\"133\" width=\"34\" height=\"8\" rx=\"3\" class=\"as-svg__ink\"/><rect x=\"50\" y=\"124\" width=\"34\" height=\"8\" rx=\"3\" class=\"as-svg__warm\"/><rect x=\"50\" y=\"124\" width=\"34\" height=\"8\" rx=\"3\" class=\"as-svg__ink\"/><rect x=\"100\" y=\"151\" width=\"34\" height=\"8\" rx=\"3\" class=\"as-svg__warm\"/><rect x=\"100\" y=\"151\" width=\"34\" height=\"8\" rx=\"3\" class=\"as-svg__ink\"/><rect x=\"100\" y=\"142\" width=\"34\" height=\"8\" rx=\"3\" class=\"as-svg__warm\"/><rect x=\"100\" y=\"142\" width=\"34\" height=\"8\" rx=\"3\" class=\"as-svg__ink\"/><rect x=\"100\" y=\"133\" width=\"34\" height=\"8\" rx=\"3\" class=\"as-svg__warm\"/><rect x=\"100\" y=\"133\" width=\"34\" height=\"8\" rx=\"3\" class=\"as-svg__ink\"/><rect x=\"100\" y=\"124\" width=\"34\" height=\"8\" rx=\"3\" class=\"as-svg__warm\"/><rect x=\"100\" y=\"124\" width=\"34\" height=\"8\" rx=\"3\" class=\"as-svg__ink\"/><rect x=\"100\" y=\"115\" width=\"34\" height=\"8\" rx=\"3\" class=\"as-svg__warm\"/><rect x=\"100\" y=\"115\" width=\"34\" height=\"8\" rx=\"3\" class=\"as-svg__ink\"/><rect x=\"150\" y=\"151\" width=\"34\" height=\"8\" rx=\"3\" class=\"as-svg__warm\"/><rect x=\"150\" y=\"151\" width=\"34\" height=\"8\" rx=\"3\" class=\"as-svg__ink\"/><rect x=\"150\" y=\"142\" width=\"34\" height=\"8\" rx=\"3\" class=\"as-svg__warm\"/><rect x=\"150\" y=\"142\" width=\"34\" height=\"8\" rx=\"3\" class=\"as-svg__ink\"/><rect x=\"150\" y=\"133\" width=\"34\" height=\"8\" rx=\"3\" class=\"as-svg__warm\"/><rect x=\"150\" y=\"133\" width=\"34\" height=\"8\" rx=\"3\" class=\"as-svg__ink\"/><rect x=\"150\" y=\"124\" width=\"34\" height=\"8\" rx=\"3\" class=\"as-svg__warm\"/><rect x=\"150\" y=\"124\" width=\"34\" height=\"8\" rx=\"3\" class=\"as-svg__ink\"/><rect x=\"150\" y=\"115\" width=\"34\" height=\"8\" rx=\"3\" class=\"as-svg__warm\"/><rect x=\"150\" y=\"115\" width=\"34\" height=\"8\" rx=\"3\" class=\"as-svg__ink\"/><rect x=\"150\" y=\"106\" width=\"34\" height=\"8\" rx=\"3\" class=\"as-svg__warm\"/><rect x=\"150\" y=\"106\" width=\"34\" height=\"8\" rx=\"3\" class=\"as-svg__ink\"/><rect x=\"200\" y=\"151\" width=\"34\" height=\"8\" rx=\"3\" class=\"as-svg__fill\"/><rect x=\"200\" y=\"151\" width=\"34\" height=\"8\" rx=\"3\" class=\"as-svg__ink\"/><rect x=\"200\" y=\"142\" width=\"34\" height=\"8\" rx=\"3\" class=\"as-svg__fill\"/><rect x=\"200\" y=\"142\" width=\"34\" height=\"8\" rx=\"3\" class=\"as-svg__ink\"/><rect x=\"200\" y=\"133\" width=\"34\" height=\"8\" rx=\"3\" class=\"as-svg__fill\"/><rect x=\"200\" y=\"133\" width=\"34\" height=\"8\" rx=\"3\" class=\"as-svg__ink\"/><rect x=\"200\" y=\"124\" width=\"34\" height=\"8\" rx=\"3\" class=\"as-svg__fill\"/><rect x=\"200\" y=\"124\" width=\"34\" height=\"8\" rx=\"3\" class=\"as-svg__ink\"/><rect x=\"240\" y=\"151\" width=\"34\" height=\"8\" rx=\"3\" class=\"as-svg__fill\"/><rect x=\"240\" y=\"151\" width=\"34\" height=\"8\" rx=\"3\" class=\"as-svg__ink\"/><rect x=\"240\" y=\"142\" width=\"34\" height=\"8\" rx=\"3\" class=\"as-svg__fill\"/><rect x=\"240\" y=\"142\" width=\"34\" height=\"8\" rx=\"3\" class=\"as-svg__ink\"/><rect x=\"240\" y=\"133\" width=\"34\" height=\"8\" rx=\"3\" class=\"as-svg__fill\"/><rect x=\"240\" y=\"133\" width=\"34\" height=\"8\" rx=\"3\" class=\"as-svg__ink\"/><rect x=\"240\" y=\"124\" width=\"34\" height=\"8\" rx=\"3\" class=\"as-svg__fill\"/><rect x=\"240\" y=\"124\" width=\"34\" height=\"8\" rx=\"3\" class=\"as-svg__ink\"/><rect x=\"240\" y=\"115\" width=\"34\" height=\"8\" rx=\"3\" class=\"as-svg__fill\"/><rect x=\"240\" y=\"115\" width=\"34\" height=\"8\" rx=\"3\" class=\"as-svg__ink\"/><rect x=\"240\" y=\"106\" width=\"34\" height=\"8\" rx=\"3\" class=\"as-svg__fill\"/><rect x=\"240\" y=\"106\" width=\"34\" height=\"8\" rx=\"3\" class=\"as-svg__ink\"/><rect x=\"280\" y=\"151\" width=\"34\" height=\"8\" rx=\"3\" class=\"as-svg__fill\"/><rect x=\"280\" y=\"151\" width=\"34\" height=\"8\" rx=\"3\" class=\"as-svg__ink\"/><rect x=\"280\" y=\"142\" width=\"34\" height=\"8\" rx=\"3\" class=\"as-svg__fill\"/><rect x=\"280\" y=\"142\" width=\"34\" height=\"8\" rx=\"3\" class=\"as-svg__ink\"/><rect x=\"280\" y=\"133\" width=\"34\" height=\"8\" rx=\"3\" class=\"as-svg__fill\"/><rect x=\"280\" y=\"133\" width=\"34\" height=\"8\" rx=\"3\" class=\"as-svg__ink\"/><rect x=\"280\" y=\"124\" width=\"34\" height=\"8\" rx=\"3\" class=\"as-svg__fill\"/><rect x=\"280\" y=\"124\" width=\"34\" height=\"8\" rx=\"3\" class=\"as-svg__ink\"/><rect x=\"280\" y=\"115\" width=\"34\" height=\"8\" rx=\"3\" class=\"as-svg__fill\"/><rect x=\"280\" y=\"115\" width=\"34\" height=\"8\" rx=\"3\" class=\"as-svg__ink\"/><rect x=\"280\" y=\"106\" width=\"34\" height=\"8\" rx=\"3\" class=\"as-svg__fill\"/><rect x=\"280\" y=\"106\" width=\"34\" height=\"8\" rx=\"3\" class=\"as-svg__ink\"/><rect x=\"280\" y=\"97\" width=\"34\" height=\"8\" rx=\"3\" class=\"as-svg__fill\"/><rect x=\"280\" y=\"97\" width=\"34\" height=\"8\" rx=\"3\" class=\"as-svg__ink\"/><rect x=\"280\" y=\"88\" width=\"34\" height=\"8\" rx=\"3\" class=\"as-svg__fill\"/><rect x=\"280\" y=\"88\" width=\"34\" height=\"8\" rx=\"3\" class=\"as-svg__ink\"/><rect x=\"280\" y=\"79\" width=\"34\" height=\"8\" rx=\"3\" class=\"as-svg__fill\"/><rect x=\"280\" y=\"79\" width=\"34\" height=\"8\" rx=\"3\" class=\"as-svg__ink\"/><line x1=\"40\" y1=\"182\" x2=\"300\" y2=\"182\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"2\" marker-end=\"url(#interes-compuesto-ah)\"/><text x=\"160\" y=\"32\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">dos formas de calcular el interés</text><text x=\"116\" y=\"196\" text-anchor=\"middle\" class=\"as-svg__muted\" font-size=\"15\">tiempo</text></svg>"
+    },
+    {
+      "id": "c2",
+      "tipo": "idea",
+      "titulo": "Interés simple",
+      "texto": "El interés simple se calcula solo sobre el monto inicial. Con $100.000 al 10% anual, ganas $10.000 cada año.",
+      "fuenteIds": [
+        "cmf-simple"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Interés simple: con 100.000 pesos al 10% anual, cada año se ganan los mismos 10.000 pesos</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><rect x=\"30\" y=\"34\" width=\"90\" height=\"120\" rx=\"6\" class=\"as-svg__warm\"/><rect x=\"30\" y=\"34\" width=\"90\" height=\"120\" rx=\"6\" class=\"as-svg__ink\"/><text x=\"75\" y=\"88\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">$100.000</text><text x=\"75\" y=\"110\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">inicial</text><rect x=\"140\" y=\"74\" width=\"46\" height=\"40\" rx=\"6\" class=\"as-svg__fill\"/><rect x=\"140\" y=\"74\" width=\"46\" height=\"40\" rx=\"6\" class=\"as-svg__ink\"/><text x=\"163\" y=\"100\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">+10</text><text x=\"163\" y=\"134\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">año 1</text><rect x=\"196\" y=\"74\" width=\"46\" height=\"40\" rx=\"6\" class=\"as-svg__fill\"/><rect x=\"196\" y=\"74\" width=\"46\" height=\"40\" rx=\"6\" class=\"as-svg__ink\"/><text x=\"219\" y=\"100\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">+10</text><text x=\"219\" y=\"134\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">año 2</text><rect x=\"252\" y=\"74\" width=\"46\" height=\"40\" rx=\"6\" class=\"as-svg__fill\"/><rect x=\"252\" y=\"74\" width=\"46\" height=\"40\" rx=\"6\" class=\"as-svg__ink\"/><text x=\"275\" y=\"100\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">+10</text><text x=\"275\" y=\"134\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">año 3</text><text x=\"222\" y=\"54\" text-anchor=\"middle\" class=\"as-svg__muted\" font-size=\"15\">en miles de pesos</text><text x=\"160\" y=\"184\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">siempre sobre el monto inicial</text></svg>"
+    },
+    {
+      "id": "c3",
+      "tipo": "idea",
+      "titulo": "Interés sobre interés",
+      "texto": "En el interés compuesto, el interés de cada período se suma al capital. Ese nuevo total es la base para calcular el interés siguiente.",
+      "fuenteIds": [
+        "cmf-compuesto",
+        "stl-compuesto"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Interés compuesto: el interés de cada período se suma al capital y ese total es la base del período siguiente</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"interes-compuesto-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><rect x=\"20\" y=\"70\" width=\"80\" height=\"50\" rx=\"6\" class=\"as-svg__warm\"/><rect x=\"20\" y=\"70\" width=\"80\" height=\"50\" rx=\"6\" class=\"as-svg__ink\"/><text x=\"60\" y=\"100\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">capital</text><rect x=\"100\" y=\"70\" width=\"30\" height=\"50\" rx=\"0\" class=\"as-svg__fill\"/><rect x=\"100\" y=\"70\" width=\"30\" height=\"50\" rx=\"0\" class=\"as-svg__ink\"/><line x1=\"140\" y1=\"95\" x2=\"170\" y2=\"95\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"3\" marker-end=\"url(#interes-compuesto-ah)\"/><rect x=\"180\" y=\"64\" width=\"110\" height=\"62\" rx=\"6\" class=\"as-svg__warm\"/><rect x=\"180\" y=\"64\" width=\"110\" height=\"62\" rx=\"6\" class=\"as-svg__ink\"/><text x=\"235\" y=\"92\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">nueva base</text><text x=\"235\" y=\"112\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">con interés</text><text x=\"160\" y=\"40\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">el interés se suma al capital</text><text x=\"160\" y=\"170\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">y gana interés después</text></svg>"
+    },
+    {
+      "id": "c4",
+      "tipo": "pregunta",
+      "pregunta": "Depositas $100.000 al 10% anual con interés compuesto. ¿Cuánto tienes después de 2 años?",
+      "correctaId": "b",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "$120.000",
+          "retro": "Eso sería con interés simple. Con interés compuesto, el segundo año ganas el 10% de $110.000."
+        },
+        {
+          "id": "b",
+          "texto": "$121.000",
+          "retro": "¡Exacto! Primer año: $110.000. Segundo año: $110.000 más el 10% de $110.000 ($11.000)."
+        },
+        {
+          "id": "c",
+          "texto": "$200.000",
+          "retro": "No: eso sería duplicar el dinero en dos años. Al 10% anual se llega a $121.000."
+        }
+      ],
+      "fuenteIds": [
+        "cmf-compuesto"
+      ]
+    },
+    {
+      "id": "c5",
+      "tipo": "idea",
+      "titulo": "También en las deudas",
+      "texto": "El interés compuesto también corre en contra: en una deuda, se cobra interés sobre el saldo impago y sobre los intereses anteriores no pagados. Así puede crecer una deuda de tarjeta de crédito.",
+      "fuenteIds": [
+        "stl-compuesto"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>En una deuda impaga, se cobra interés sobre el saldo y sobre los intereses anteriores no pagados: la deuda crece</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"interes-compuesto-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><rect x=\"30\" y=\"40\" width=\"160\" height=\"36\" rx=\"6\" class=\"as-svg__warm\"/><rect x=\"30\" y=\"40\" width=\"160\" height=\"36\" rx=\"6\" class=\"as-svg__ink\"/><text x=\"110\" y=\"64\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">saldo impago</text><rect x=\"30\" y=\"84\" width=\"160\" height=\"30\" rx=\"6\" class=\"as-svg__fill\"/><rect x=\"30\" y=\"84\" width=\"160\" height=\"30\" rx=\"6\" class=\"as-svg__ink\"/><text x=\"110\" y=\"104\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">intereses no pagados</text><line x1=\"204\" y1=\"78\" x2=\"236\" y2=\"78\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"3\" marker-end=\"url(#interes-compuesto-ah)\"/><rect x=\"250\" y=\"70\" width=\"18\" height=\"56\" rx=\"3\" class=\"as-svg__fill\"/><rect x=\"250\" y=\"70\" width=\"18\" height=\"56\" rx=\"3\" class=\"as-svg__ink\"/><rect x=\"274\" y=\"30\" width=\"18\" height=\"96\" rx=\"3\" class=\"as-svg__fill\"/><rect x=\"274\" y=\"30\" width=\"18\" height=\"96\" rx=\"3\" class=\"as-svg__ink\"/><text x=\"270\" y=\"20\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">deuda</text><text x=\"160\" y=\"156\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">se cobra interés sobre ambos</text><text x=\"160\" y=\"180\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">y la deuda crece</text></svg>"
+    },
+    {
+      "id": "c6",
+      "tipo": "pregunta",
+      "pregunta": "Según la CMF, ¿qué hace que el interés compuesto rinda más para quien ahorra?",
+      "correctaId": "a",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Que el interés se calcule y se sume con más frecuencia",
+          "retro": "¡Así es! Mientras más frecuente es el cálculo, mayor es el interés efectivo."
+        },
+        {
+          "id": "b",
+          "texto": "Que el depósito se haga en billetes nuevos",
+          "retro": "No: lo que importa es cada cuánto se calcula y se suma el interés."
+        },
+        {
+          "id": "c",
+          "texto": "Nada: rinde siempre igual que el interés simple",
+          "retro": "No: al sumar el interés al capital, rinde más; y más aún si se calcula con más frecuencia."
+        }
+      ],
+      "fuenteIds": [
+        "cmf-compuesto"
+      ]
+    },
+    {
+      "id": "c7",
+      "tipo": "revelar",
+      "titulo": "La regla del 72",
+      "texto": "¿Hay una forma rápida de saber cuánto demora en duplicarse un ahorro?",
+      "revelado": "Sí, aproximada: divide 72 por la tasa de interés anual. Al 12%, el dinero se duplica en unos 6 años; al 2%, en unos 36.",
+      "fuenteIds": [
+        "stl-compuesto"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>La regla del 72: 72 dividido por la tasa anual da los años aproximados para duplicar; al 12%, unos 6 años</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><rect x=\"40\" y=\"40\" width=\"240\" height=\"50\" rx=\"8\" class=\"as-svg__warm\"/><rect x=\"40\" y=\"40\" width=\"240\" height=\"50\" rx=\"8\" class=\"as-svg__ink\"/><text x=\"160\" y=\"72\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"18\">72 ÷ tasa anual ≈ años</text><text x=\"160\" y=\"130\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">al 12%: unos 6 años</text><text x=\"160\" y=\"156\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">al 2%: unos 36 años</text><text x=\"160\" y=\"186\" text-anchor=\"middle\" class=\"as-svg__muted\" font-size=\"15\">es una aproximación</text></svg>"
+    },
+    {
+      "id": "c8",
+      "tipo": "dato",
+      "texto": "Al 8% anual, el dinero se duplica cerca de cada 9 años. En 36 años se duplica cuatro veces.",
+      "fuenteIds": [
+        "stl-compuesto"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Al 8% anual el dinero se duplica cerca de cada 9 años: en 36 años, cuatro veces</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><rect x=\"38\" y=\"153\" width=\"38\" height=\"7\" class=\"as-svg__fill\"/><rect x=\"38\" y=\"153\" width=\"38\" height=\"7\" class=\"as-svg__ink\"/><text x=\"57\" y=\"182\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">0</text><rect x=\"90\" y=\"146\" width=\"38\" height=\"14\" class=\"as-svg__fill\"/><rect x=\"90\" y=\"146\" width=\"38\" height=\"14\" class=\"as-svg__ink\"/><text x=\"109\" y=\"182\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">9</text><rect x=\"142\" y=\"132\" width=\"38\" height=\"28\" class=\"as-svg__fill\"/><rect x=\"142\" y=\"132\" width=\"38\" height=\"28\" class=\"as-svg__ink\"/><text x=\"161\" y=\"182\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">18</text><rect x=\"194\" y=\"104\" width=\"38\" height=\"56\" class=\"as-svg__fill\"/><rect x=\"194\" y=\"104\" width=\"38\" height=\"56\" class=\"as-svg__ink\"/><text x=\"213\" y=\"182\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">27</text><rect x=\"246\" y=\"48\" width=\"38\" height=\"112\" class=\"as-svg__fill\"/><rect x=\"246\" y=\"48\" width=\"38\" height=\"112\" class=\"as-svg__ink\"/><text x=\"265\" y=\"182\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">36</text><text x=\"160\" y=\"196\" text-anchor=\"middle\" class=\"as-svg__muted\" font-size=\"15\">años</text><text x=\"100\" y=\"34\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">al 8% anual:</text><text x=\"100\" y=\"54\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">se duplica 4 veces</text></svg>"
+    }
+  ],
+  "resumen": {
+    "titulo": "El interés compuesto",
+    "puntos": [
+      "El interés simple se calcula solo sobre el monto inicial.",
+      "El compuesto suma cada interés al capital, así que el interés también gana interés.",
+      "Funciona a favor al ahorrar y en contra en las deudas impagas, y su efecto crece con el tiempo."
+    ]
+  },
+  "fuentes": [
+    {
+      "id": "cmf-simple",
+      "entidad": "Comisión para el Mercado Financiero (CMF Educa)",
+      "titulo": "Interés simple",
+      "url": "https://www.cmfchile.cl/educa/621/w3-propertyvalue-1649.html",
+      "ubicacion": "Glosario",
+      "afirmaciones": [
+        "El interés simple es aquel que se calcula únicamente sobre la inversión inicial",
+        "Cálculo propio: el 10% de $100.000 es $10.000"
+      ],
+      "respalda": [
+        "c1",
+        "c2"
+      ],
+      "consultadaEl": "2026-11-18"
+    },
+    {
+      "id": "cmf-compuesto",
+      "entidad": "Comisión para el Mercado Financiero (CMF Educa)",
+      "titulo": "Interés compuesto",
+      "url": "https://www.cmfchile.cl/educa/621/w3-propertyvalue-1208.html",
+      "ubicacion": "Glosario",
+      "afirmaciones": [
+        "En cada período de cálculo el interés se acumula al capital",
+        "Esa cifra sirve de base para calcular los intereses del período siguiente",
+        "El interés efectivo para el acreedor es tanto mayor cuanto más frecuentemente se haga el cálculo",
+        "Cálculos propios: $100.000 × 1,10 = $110.000; $110.000 × 1,10 = $121.000; con interés simple serían $100.000 + 2 × $10.000 = $120.000"
+      ],
+      "respalda": [
+        "c1",
+        "c3",
+        "c4",
+        "c6"
+      ],
+      "consultadaEl": "2026-11-18"
+    },
+    {
+      "id": "stl-compuesto",
+      "entidad": "Federal Reserve Bank of St. Louis (Open Vault)",
+      "titulo": "How Does Compound Interest Work?",
+      "url": "https://www.stlouisfed.org/open-vault/2018/september/how-compound-interest-works",
+      "ubicacion": "Texto principal",
+      "afirmaciones": [
+        "Para quien ahorra, el interés compuesto es ganar interés sobre el capital original y sobre el interés generado",
+        "En una deuda, el interés se calcula sobre el saldo impago y sobre los intereses anteriores no pagados; así puede crecer una deuda de tarjeta de crédito",
+        "Regla del 72: dividir 72 por la tasa de interés; al 2% se duplica en unos 36 años y al 12% en unos 6",
+        "Al 8%, el dinero se duplica cerca de cada 9 años; en 36 años se duplica cuatro veces",
+        "Mientras antes se empieza a invertir, más tiempo tiene el dinero para crecer"
+      ],
+      "respalda": [
+        "c1",
+        "c3",
+        "c5",
+        "c7",
+        "c8"
+      ],
+      "consultadaEl": "2026-11-18"
+    }
+  ],
+  "controlEditorial": {
+    "estado": "borrador",
+    "revisadoPor": null,
+    "fechaRevision": null
+  }
+}

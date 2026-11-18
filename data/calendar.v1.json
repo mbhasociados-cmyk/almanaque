@@ -186,6 +186,41 @@
       "fecha": "2026-11-24",
       "id": "hierro-oxido",
       "revision": 1
+    },
+    {
+      "fecha": "2026-11-25",
+      "id": "iman-funciona",
+      "revision": 1
+    },
+    {
+      "fecha": "2026-11-26",
+      "id": "vacuna-protege",
+      "revision": 1
+    },
+    {
+      "fecha": "2026-11-27",
+      "id": "interes-compuesto",
+      "revision": 1
+    },
+    {
+      "fecha": "2026-11-28",
+      "id": "arcoiris-colores",
+      "revision": 1
+    },
+    {
+      "fecha": "2026-11-29",
+      "id": "plantas-luz",
+      "revision": 1
+    },
+    {
+      "fecha": "2026-11-30",
+      "id": "avion-vuela",
+      "revision": 1
+    },
+    {
+      "fecha": "2026-12-01",
+      "id": "hojas-otono",
+      "revision": 1
     }
   ]
 }

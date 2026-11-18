@@ -35,13 +35,13 @@ Una lección por día. Al publicar un tema, márcalo como [x] y anota id y fecha
 - [x] 22-11 ¿Cómo reconoce un código QR el celular? — codigo-qr r1 (lote 6)
 - [x] 23-11 ¿Por qué el agua hierve a distinta temperatura en la montaña? — hervir-altura r1 (lote 6)
 - [x] 24-11 ¿Por qué se oxida el hierro? — hierro-oxido r1 (lote 6)
-- [ ] ¿Cómo funciona un imán?
-- [ ] ¿Qué es el interés compuesto?
-- [ ] ¿Por qué el arcoíris tiene esos colores?
-- [ ] ¿Cómo protege una vacuna?
-- [ ] ¿Cómo se mantiene un avión en el aire?
-- [ ] ¿Qué hacen las plantas con la luz del Sol?
-- [ ] ¿Por qué las hojas cambian de color en otoño?
+- [x] 25-11 ¿Cómo funciona un imán? — iman-funciona r1 (lote 7)
+- [x] 26-11 ¿Cómo protege una vacuna? — vacuna-protege r1 (lote 7)
+- [x] 27-11 ¿Qué es el interés compuesto? — interes-compuesto r1 (lote 7)
+- [x] 28-11 ¿Por qué el arcoíris tiene esos colores? — arcoiris-colores r1 (lote 7)
+- [x] 29-11 ¿Qué hacen las plantas con la luz del Sol? — plantas-luz r1 (lote 7)
+- [x] 30-11 ¿Cómo se mantiene un avión en el aire? — avion-vuela r1 (lote 7)
+- [x] 01-12 ¿Por qué las hojas cambian de color en otoño? — hojas-otono r1 (lote 7)
 - [ ] ¿Cómo funciona un termo?
 - [ ] ¿Qué es un tsunami y por qué se evacúa hacia zonas altas?
 - [ ] ¿Por qué florece a veces el desierto de Atacama?
@@ -51,9 +51,19 @@ Una lección por día. Al publicar un tema, márcalo como [x] y anota id y fecha
 - [ ] ¿Qué distingue la obra de Violeta Parra?
 - [ ] ¿Cómo se calcula el IVA de una boleta?
 - [ ] ¿Cómo ayuda la Cruz del Sur a encontrar el sur?
+- [ ] ¿Cómo funciona una ampolleta LED?
+- [ ] ¿Qué es la Vía Láctea?
+- [ ] ¿Por qué la cebolla nos hace llorar?
+- [ ] ¿Qué hace un banco central?
+- [ ] ¿Cómo se forma un volcán?
+- [ ] ¿Cómo funcionan los audífonos con cancelación de ruido?
+- [ ] ¿Qué distingue la poesía de Pablo Neruda?
+- [ ] ¿Por qué los copos de nieve tienen seis puntas?
 
 Cuando queden menos de 14 temas pendientes, la producción agrega nuevos temas cotidianos de cualquier disciplina, sin repetir los ya publicados, y los anota aquí.
 
 Depurado el 28-10-2026: se quitaron "¿Cómo sostiene peso un arco de piedra?" (ya publicado como arco-panteon) y "¿Por qué las montañas lejanas se ven azuladas?" (ya tratado en perspectiva-lineal).
 
 Ampliado el 11-11-2026 (lote 6): se agregaron ocho temas nuevos porque quedaban menos de 14 pendientes.
+
+Ampliado el 18-11-2026 (lote 7): se agregaron ocho temas nuevos porque quedaban menos de 14 pendientes.

@@ -1,0 +1,209 @@
+{
+  "schemaVersion": "2.0",
+  "id": "arcoiris-colores",
+  "revision": 1,
+  "idioma": "es-CL",
+  "disciplina": "Física cotidiana",
+  "familia": "fisica",
+  "titulo": "¿Por qué el arcoíris tiene esos colores?",
+  "subtitulo": "La luz blanca del Sol se separa dentro de las gotas de lluvia.",
+  "minutosEstimados": 5,
+  "tarjetas": [
+    {
+      "id": "c1",
+      "tipo": "portada",
+      "titulo": "¿Por qué el arcoíris tiene esos colores?",
+      "texto": "La luz del Sol se ve blanca, pero con lluvia a veces aparece un arco de colores. ¿De dónde salen?",
+      "fuenteIds": [
+        "nesdis-arcoiris"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Un arcoíris después de la lluvia: la luz del Sol se ve blanca, pero el arco es de colores</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><path d=\"M50 170 A120 120 0 0 1 290 170 L281 170 A111 111 0 0 0 59 170 Z\" class=\"as-svg__sun\"/><path d=\"M50 170 A120 120 0 0 1 290 170 L281 170 A111 111 0 0 0 59 170 Z\" class=\"as-svg__ink\"/><path d=\"M59 170 A111 111 0 0 1 281 170 L272 170 A102 102 0 0 0 68 170 Z\" class=\"as-svg__soft\"/><path d=\"M59 170 A111 111 0 0 1 281 170 L272 170 A102 102 0 0 0 68 170 Z\" class=\"as-svg__ink\"/><path d=\"M68 170 A102 102 0 0 1 272 170 L263 170 A93 93 0 0 0 77 170 Z\" class=\"as-svg__sun\"/><path d=\"M68 170 A102 102 0 0 1 272 170 L263 170 A93 93 0 0 0 77 170 Z\" class=\"as-svg__ink\"/><path d=\"M77 170 A93 93 0 0 1 263 170 L254 170 A84 84 0 0 0 86 170 Z\" class=\"as-svg__soft\"/><path d=\"M77 170 A93 93 0 0 1 263 170 L254 170 A84 84 0 0 0 86 170 Z\" class=\"as-svg__ink\"/><circle cx=\"48\" cy=\"46\" r=\"14\" class=\"as-svg__sun\"/><circle cx=\"48\" cy=\"46\" r=\"14\" class=\"as-svg__ink\"/><line x1=\"66.0\" y1=\"46.0\" x2=\"73.0\" y2=\"46.0\" class=\"as-svg__ink\" /><line x1=\"60.72792206135786\" y1=\"58.72792206135786\" x2=\"65.67766952966369\" y2=\"63.67766952966369\" class=\"as-svg__ink\" /><line x1=\"48.0\" y1=\"64.0\" x2=\"48.0\" y2=\"71.0\" class=\"as-svg__ink\" /><line x1=\"35.27207793864214\" y1=\"58.72792206135786\" x2=\"30.322330470336315\" y2=\"63.67766952966369\" class=\"as-svg__ink\" /><line x1=\"30.0\" y1=\"46.0\" x2=\"23.0\" y2=\"46.0\" class=\"as-svg__ink\" /><line x1=\"35.27207793864214\" y1=\"33.27207793864214\" x2=\"30.322330470336308\" y2=\"28.322330470336315\" class=\"as-svg__ink\" /><line x1=\"48.0\" y1=\"28.0\" x2=\"47.99999999999999\" y2=\"21.0\" class=\"as-svg__ink\" /><line x1=\"60.72792206135785\" y1=\"33.27207793864214\" x2=\"65.67766952966369\" y2=\"28.322330470336308\" class=\"as-svg__ink\" /><path d=\"M270 39.0 C272.0 45.0 278.0 50 278.0 55.0 A8.0 8.0 0 0 1 262.0 55.0 C262.0 50 268.0 45.0 270 39.0 Z\" class=\"as-svg__cool\"/><path d=\"M270 39.0 C272.0 45.0 278.0 50 278.0 55.0 A8.0 8.0 0 0 1 262.0 55.0 C262.0 50 268.0 45.0 270 39.0 Z\" class=\"as-svg__ink\"/><path d=\"M292 63.0 C294.0 69.0 300.0 74 300.0 79.0 A8.0 8.0 0 0 1 284.0 79.0 C284.0 74 290.0 69.0 292 63.0 Z\" class=\"as-svg__cool\"/><path d=\"M292 63.0 C294.0 69.0 300.0 74 300.0 79.0 A8.0 8.0 0 0 1 284.0 79.0 C284.0 74 290.0 69.0 292 63.0 Z\" class=\"as-svg__ink\"/><path d=\"M250 71.0 C252.0 77.0 258.0 82 258.0 87.0 A8.0 8.0 0 0 1 242.0 87.0 C242.0 82 248.0 77.0 250 71.0 Z\" class=\"as-svg__cool\"/><path d=\"M250 71.0 C252.0 77.0 258.0 82 258.0 87.0 A8.0 8.0 0 0 1 242.0 87.0 C242.0 82 248.0 77.0 250 71.0 Z\" class=\"as-svg__ink\"/><text x=\"160\" y=\"194\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">¿de dónde salen los colores?</text></svg>"
+    },
+    {
+      "id": "c2",
+      "tipo": "idea",
+      "titulo": "La luz blanca es una mezcla",
+      "texto": "La luz del Sol está formada por muchos colores. Juntos, los vemos blancos.",
+      "fuenteIds": [
+        "nesdis-arcoiris",
+        "nws-arcoiris"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>La luz blanca del Sol es una mezcla de muchos colores</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"arcoiris-colores-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><circle cx=\"56\" cy=\"96\" r=\"22\" class=\"as-svg__sun\"/><circle cx=\"56\" cy=\"96\" r=\"22\" class=\"as-svg__ink\"/><line x1=\"82.0\" y1=\"96.0\" x2=\"89.0\" y2=\"96.0\" class=\"as-svg__ink\" /><line x1=\"74.38477631085024\" y1=\"114.38477631085024\" x2=\"79.33452377915607\" y2=\"119.33452377915606\" class=\"as-svg__ink\" /><line x1=\"56.0\" y1=\"122.0\" x2=\"56.0\" y2=\"129.0\" class=\"as-svg__ink\" /><line x1=\"37.615223689149765\" y1=\"114.38477631085024\" x2=\"32.665476220843935\" y2=\"119.33452377915607\" class=\"as-svg__ink\" /><line x1=\"30.0\" y1=\"96.0\" x2=\"23.0\" y2=\"96.0\" class=\"as-svg__ink\" /><line x1=\"37.61522368914976\" y1=\"77.61522368914976\" x2=\"32.66547622084393\" y2=\"72.66547622084394\" class=\"as-svg__ink\" /><line x1=\"55.99999999999999\" y1=\"70.0\" x2=\"55.99999999999999\" y2=\"63.0\" class=\"as-svg__ink\" /><line x1=\"74.38477631085023\" y1=\"77.61522368914976\" x2=\"79.33452377915606\" y2=\"72.66547622084393\" class=\"as-svg__ink\" /><line x1=\"92\" y1=\"96\" x2=\"150\" y2=\"96\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"3\" marker-end=\"url(#arcoiris-colores-ah)\"/><text x=\"120\" y=\"84\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">blanca</text><line x1=\"170\" y1=\"96\" x2=\"290\" y2=\"50\" class=\"as-svg__ink\" stroke-width=\"5\"/><line x1=\"170\" y1=\"96\" x2=\"290\" y2=\"73\" class=\"as-svg__ink\" stroke-width=\"5\"/><line x1=\"170\" y1=\"96\" x2=\"290\" y2=\"96\" class=\"as-svg__ink\" stroke-width=\"5\"/><line x1=\"170\" y1=\"96\" x2=\"290\" y2=\"119\" class=\"as-svg__ink\" stroke-width=\"5\"/><line x1=\"170\" y1=\"96\" x2=\"290\" y2=\"142\" class=\"as-svg__ink\" stroke-width=\"5\"/><line x1=\"170\" y1=\"96\" x2=\"290\" y2=\"50\" class=\"as-svg__warmline\"/><line x1=\"170\" y1=\"96\" x2=\"290\" y2=\"73\" class=\"as-svg__coolline\"/><line x1=\"170\" y1=\"96\" x2=\"290\" y2=\"96\" class=\"as-svg__warmline\"/><line x1=\"170\" y1=\"96\" x2=\"290\" y2=\"119\" class=\"as-svg__coolline\"/><line x1=\"170\" y1=\"96\" x2=\"290\" y2=\"142\" class=\"as-svg__warmline\"/><text x=\"160\" y=\"176\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">una mezcla de muchos colores</text></svg>"
+    },
+    {
+      "id": "c3",
+      "tipo": "idea",
+      "titulo": "Dentro de cada gota",
+      "texto": "Al entrar en una gota de agua, la luz se desvía un poco, rebota en el fondo de la gota y vuelve a salir. Cada color se desvía distinto, así que los colores se separan.",
+      "fuenteIds": [
+        "nesdis-arcoiris",
+        "nws-arcoiris"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>La luz entra en una gota, se desvía, rebota en el fondo y vuelve a salir; cada color se desvía distinto y se separan</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"arcoiris-colores-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><circle cx=\"170\" cy=\"96\" r=\"62\" class=\"as-svg__soft\"/><circle cx=\"170\" cy=\"96\" r=\"62\" class=\"as-svg__ink\"/><line x1=\"30\" y1=\"70\" x2=\"116\" y2=\"70\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"3\" marker-end=\"url(#arcoiris-colores-ah)\"/><line x1=\"116\" y1=\"70\" x2=\"226\" y2=\"120\" class=\"as-svg__ink\" stroke-width=\"2\"/><line x1=\"226\" y1=\"120\" x2=\"140\" y2=\"148\" class=\"as-svg__ink\" stroke-width=\"2\"/><line x1=\"140\" y1=\"148\" x2=\"60\" y2=\"172\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"2\" marker-end=\"url(#arcoiris-colores-ah)\"/><line x1=\"136\" y1=\"144\" x2=\"70\" y2=\"150\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"2\" marker-end=\"url(#arcoiris-colores-ah)\"/><text x=\"64\" y=\"58\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">entra</text><text x=\"268\" y=\"128\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">rebota</text><text x=\"100\" y=\"192\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">salen separados</text><text x=\"160\" y=\"28\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">dentro de una gota</text></svg>"
+    },
+    {
+      "id": "c4",
+      "tipo": "pregunta",
+      "pregunta": "Para ver un arcoíris, ¿dónde debe estar el Sol?",
+      "correctaId": "a",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Detrás de ti, con la lluvia al frente",
+          "retro": "¡Exacto! El Sol a la espalda y las gotas delante."
+        },
+        {
+          "id": "b",
+          "texto": "Frente a ti, detrás de la lluvia",
+          "retro": "No: el Sol debe quedar a tu espalda y la lluvia delante."
+        },
+        {
+          "id": "c",
+          "texto": "Justo encima de tu cabeza",
+          "retro": "No: si el Sol está muy alto no se ve arcoíris. Debe estar a tu espalda."
+        }
+      ],
+      "fuenteIds": [
+        "met-arcoiris",
+        "nws-arcoiris"
+      ]
+    },
+    {
+      "id": "c5",
+      "tipo": "idea",
+      "titulo": "Un orden fijo",
+      "texto": "En el arcoíris principal, el rojo queda arriba, por fuera del arco, y el violeta abajo, por dentro.",
+      "fuenteIds": [
+        "nesdis-arcoiris"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>En el arcoíris principal el rojo queda arriba, por fuera, y el violeta abajo, por dentro</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"arcoiris-colores-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><path d=\"M30 176 A130 130 0 0 1 290 176 L278 176 A118 118 0 0 0 42 176 Z\" class=\"as-svg__sun\"/><path d=\"M30 176 A130 130 0 0 1 290 176 L278 176 A118 118 0 0 0 42 176 Z\" class=\"as-svg__ink\"/><path d=\"M42 176 A118 118 0 0 1 278 176 L266 176 A106 106 0 0 0 54 176 Z\" class=\"as-svg__soft\"/><path d=\"M42 176 A118 118 0 0 1 278 176 L266 176 A106 106 0 0 0 54 176 Z\" class=\"as-svg__ink\"/><path d=\"M54 176 A106 106 0 0 1 266 176 L254 176 A94 94 0 0 0 66 176 Z\" class=\"as-svg__sun\"/><path d=\"M54 176 A106 106 0 0 1 266 176 L254 176 A94 94 0 0 0 66 176 Z\" class=\"as-svg__ink\"/><path d=\"M66 176 A94 94 0 0 1 254 176 L242 176 A82 82 0 0 0 78 176 Z\" class=\"as-svg__soft\"/><path d=\"M66 176 A94 94 0 0 1 254 176 L242 176 A82 82 0 0 0 78 176 Z\" class=\"as-svg__ink\"/><line x1=\"40\" y1=\"32\" x2=\"64\" y2=\"60\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"2\" marker-end=\"url(#arcoiris-colores-ah)\"/><text x=\"40\" y=\"24\" text-anchor=\"start\" class=\"as-svg__label\" font-size=\"15\">rojo: arriba</text><line x1=\"160\" y1=\"134\" x2=\"160\" y2=\"100\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"2\" marker-end=\"url(#arcoiris-colores-ah)\"/><text x=\"160\" y=\"152\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">violeta: abajo,</text><text x=\"160\" y=\"170\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">por dentro</text></svg>"
+    },
+    {
+      "id": "c6",
+      "tipo": "pregunta",
+      "pregunta": "¿Qué pasa si el Sol está a más de 42 grados sobre el horizonte?",
+      "correctaId": "b",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "El arcoíris se ve más grande",
+          "retro": "No: con el Sol tan alto, no se ve arcoíris."
+        },
+        {
+          "id": "b",
+          "texto": "No se ve arcoíris",
+          "retro": "¡Así es! El Sol debe estar bajo, a menos de 42 grados sobre el horizonte."
+        },
+        {
+          "id": "c",
+          "texto": "Se ve solo el color rojo",
+          "retro": "No: con el Sol tan alto, no se ve arcoíris."
+        }
+      ],
+      "fuenteIds": [
+        "nws-arcoiris",
+        "met-arcoiris"
+      ]
+    },
+    {
+      "id": "c7",
+      "tipo": "revelar",
+      "titulo": "Arcoíris doble",
+      "texto": "A veces aparece un segundo arco. ¿Qué tiene de especial?",
+      "revelado": "Sus colores van en orden inverso: el rojo abajo y el violeta arriba.",
+      "fuenteIds": [
+        "nesdis-arcoiris",
+        "nws-arcoiris"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Un segundo arco con los colores en orden inverso: rojo abajo y violeta arriba</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><path d=\"M10 190 A150 150 0 0 1 310 190 L301 190 A141 141 0 0 0 19 190 Z\" class=\"as-svg__sun\"/><path d=\"M10 190 A150 150 0 0 1 310 190 L301 190 A141 141 0 0 0 19 190 Z\" class=\"as-svg__ink\"/><path d=\"M19 190 A141 141 0 0 1 301 190 L292 190 A132 132 0 0 0 28 190 Z\" class=\"as-svg__soft\"/><path d=\"M19 190 A141 141 0 0 1 301 190 L292 190 A132 132 0 0 0 28 190 Z\" class=\"as-svg__ink\"/><path d=\"M28 190 A132 132 0 0 1 292 190 L283 190 A123 123 0 0 0 37 190 Z\" class=\"as-svg__sun\"/><path d=\"M28 190 A132 132 0 0 1 292 190 L283 190 A123 123 0 0 0 37 190 Z\" class=\"as-svg__ink\"/><path d=\"M37 190 A123 123 0 0 1 283 190 L274 190 A114 114 0 0 0 46 190 Z\" class=\"as-svg__soft\"/><path d=\"M37 190 A123 123 0 0 1 283 190 L274 190 A114 114 0 0 0 46 190 Z\" class=\"as-svg__ink\"/><path d=\"M56 190 A104 104 0 0 1 264 190 L255 190 A95 95 0 0 0 65 190 Z\" class=\"as-svg__sun\"/><path d=\"M56 190 A104 104 0 0 1 264 190 L255 190 A95 95 0 0 0 65 190 Z\" class=\"as-svg__ink\"/><path d=\"M65 190 A95 95 0 0 1 255 190 L246 190 A86 86 0 0 0 74 190 Z\" class=\"as-svg__soft\"/><path d=\"M65 190 A95 95 0 0 1 255 190 L246 190 A86 86 0 0 0 74 190 Z\" class=\"as-svg__ink\"/><path d=\"M74 190 A86 86 0 0 1 246 190 L237 190 A77 77 0 0 0 83 190 Z\" class=\"as-svg__sun\"/><path d=\"M74 190 A86 86 0 0 1 246 190 L237 190 A77 77 0 0 0 83 190 Z\" class=\"as-svg__ink\"/><path d=\"M83 190 A77 77 0 0 1 237 190 L228 190 A68 68 0 0 0 92 190 Z\" class=\"as-svg__soft\"/><path d=\"M83 190 A77 77 0 0 1 237 190 L228 190 A68 68 0 0 0 92 190 Z\" class=\"as-svg__ink\"/><text x=\"160\" y=\"162\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">afuera:</text><text x=\"160\" y=\"182\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">orden inverso</text></svg>"
+    },
+    {
+      "id": "c8",
+      "tipo": "dato",
+      "texto": "Un arcoíris completo es en realidad un círculo. Desde el suelo vemos solo una parte, pero desde un avión, en las condiciones adecuadas, se puede ver entero.",
+      "fuenteIds": [
+        "nesdis-arcoiris"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Un arcoíris completo es un círculo: desde el suelo se ve una parte y desde un avión se puede ver entero</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><circle cx=\"80\" cy=\"100\" r=\"50\" class=\"as-svg__coolline\"/><circle cx=\"80\" cy=\"100\" r=\"42\" class=\"as-svg__warmline\"/><text x=\"80\" y=\"106\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">círculo</text><text x=\"80\" y=\"180\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">desde un avión</text><path d=\"M190 140 A50 50 0 0 1 290 140\" class=\"as-svg__coolline\"/><path d=\"M198 140 A42 42 0 0 1 282 140\" class=\"as-svg__warmline\"/><line x1=\"180\" y1=\"140\" x2=\"300\" y2=\"140\" class=\"as-svg__ink\" stroke-width=\"2\"/><text x=\"240\" y=\"180\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">desde el suelo</text></svg>"
+    }
+  ],
+  "resumen": {
+    "titulo": "El arcoíris",
+    "puntos": [
+      "La luz blanca del Sol es una mezcla de muchos colores.",
+      "En cada gota, la luz se desvía, rebota y sale; cada color se desvía distinto y se separan.",
+      "Para verlo, el Sol debe estar bajo y a tu espalda, con la lluvia al frente."
+    ]
+  },
+  "fuentes": [
+    {
+      "id": "nesdis-arcoiris",
+      "entidad": "NOAA, National Environmental Satellite, Data, and Information Service (NESDIS)",
+      "titulo": "What Causes a Rainbow?",
+      "url": "https://www.nesdis.noaa.gov/about/k-12-education/optical-phenomena/what-causes-rainbow",
+      "ubicacion": "Texto completo",
+      "afirmaciones": [
+        "La luz del Sol está formada por muchas longitudes de onda o colores",
+        "Al entrar en la gota la luz se desvía (se refracta), rebota en el fondo de la gota y sale",
+        "Algunas longitudes de onda se desvían más que otras",
+        "El violeta queda abajo y el rojo arriba",
+        "En el arco secundario el orden se invierte: rojo abajo y violeta arriba",
+        "Un arcoíris completo es un círculo; desde el suelo vemos solo una parte",
+        "Desde un avión, en las condiciones adecuadas, se puede ver el círculo completo"
+      ],
+      "respalda": [
+        "c1",
+        "c2",
+        "c3",
+        "c5",
+        "c7",
+        "c8"
+      ],
+      "consultadaEl": "2026-11-18"
+    },
+    {
+      "id": "nws-arcoiris",
+      "entidad": "NOAA, National Weather Service",
+      "titulo": "How Do Rainbows Form?",
+      "url": "https://www.weather.gov/fgz/Rainbow",
+      "ubicacion": "Secciones What is a rainbow?, What makes the bow? y What makes a double rainbow?",
+      "afirmaciones": [
+        "Los colores que forman la luz blanca tienen longitudes de onda algo distintas",
+        "Cada color se separa un poco de los demás al refractarse y reflejarse en la gota",
+        "Hay que estar con el Sol a la espalda y la lluvia al frente",
+        "Si el Sol está a más de 42° sobre el horizonte, no se ve arcoíris",
+        "En el arcoíris doble los colores están invertidos respecto del principal"
+      ],
+      "respalda": [
+        "c2",
+        "c3",
+        "c4",
+        "c6",
+        "c7"
+      ],
+      "consultadaEl": "2026-11-18"
+    },
+    {
+      "id": "met-arcoiris",
+      "entidad": "Met Office (servicio meteorológico del Reino Unido)",
+      "titulo": "How are rainbows formed?",
+      "url": "https://www.metoffice.gov.uk/learning/optics/rainbows/how-are-rainbows-formed",
+      "ubicacion": "Secciones The effect of light hitting a raindrop y Seeing the rainbow",
+      "afirmaciones": [
+        "El Sol debe estar detrás del observador",
+        "La lluvia u otra fuente de gotas debe estar delante del observador",
+        "El Sol debe estar bajo, a menos de 42° sobre el horizonte"
+      ],
+      "respalda": [
+        "c4",
+        "c6"
+      ],
+      "consultadaEl": "2026-11-18"
+    }
+  ],
+  "controlEditorial": {
+    "estado": "borrador",
+    "revisadoPor": null,
+    "fechaRevision": null
+  }
+}

@@ -1,0 +1,195 @@
+{
+  "schemaVersion": "2.0",
+  "id": "plantas-luz",
+  "revision": 1,
+  "idioma": "es-CL",
+  "disciplina": "Biología",
+  "familia": "biologia",
+  "titulo": "¿Qué hacen las plantas con la luz del Sol?",
+  "subtitulo": "Con luz, aire y agua, fabrican su propio alimento y liberan oxígeno.",
+  "minutosEstimados": 5,
+  "tarjetas": [
+    {
+      "id": "c1",
+      "tipo": "portada",
+      "titulo": "¿Qué hacen las plantas con la luz del Sol?",
+      "texto": "Las plantas fabrican su propio alimento, y para eso usan la energía del Sol.",
+      "fuenteIds": [
+        "osu-crecimiento"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Una planta bajo el Sol: fabrica su propio alimento usando la luz</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"plantas-luz-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><circle cx=\"60\" cy=\"50\" r=\"18\" class=\"as-svg__sun\"/><circle cx=\"60\" cy=\"50\" r=\"18\" class=\"as-svg__ink\"/><line x1=\"82.0\" y1=\"50.0\" x2=\"89.0\" y2=\"50.0\" class=\"as-svg__ink\" /><line x1=\"75.55634918610404\" y1=\"65.55634918610404\" x2=\"80.50609665440987\" y2=\"70.50609665440987\" class=\"as-svg__ink\" /><line x1=\"60.0\" y1=\"72.0\" x2=\"60.0\" y2=\"79.0\" class=\"as-svg__ink\" /><line x1=\"44.44365081389596\" y1=\"65.55634918610404\" x2=\"39.49390334559013\" y2=\"70.50609665440987\" class=\"as-svg__ink\" /><line x1=\"38.0\" y1=\"50.0\" x2=\"31.0\" y2=\"50.0\" class=\"as-svg__ink\" /><line x1=\"44.44365081389595\" y1=\"34.44365081389596\" x2=\"39.49390334559011\" y2=\"29.493903345590123\" class=\"as-svg__ink\" /><line x1=\"59.99999999999999\" y1=\"28.0\" x2=\"59.99999999999999\" y2=\"21.0\" class=\"as-svg__ink\" /><line x1=\"75.55634918610404\" y1=\"34.44365081389595\" x2=\"80.50609665440987\" y2=\"29.493903345590116\" class=\"as-svg__ink\" /><line x1=\"86\" y1=\"70\" x2=\"140\" y2=\"104\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"3\" marker-end=\"url(#plantas-luz-ah)\"/><line x1=\"190\" y1=\"170\" x2=\"190\" y2=\"90\" class=\"as-svg__ink\" stroke-width=\"3\"/><g transform=\"translate(172,126.0) rotate(-50)\"><path d=\"M0 -18.0 C13.5 -11.25 13.5 9.0 0 18.0 C-13.5 9.0 -13.5 -11.25 0 -18.0 Z\" class=\"as-svg__fill\"/><path d=\"M0 -18.0 C13.5 -11.25 13.5 9.0 0 18.0 C-13.5 9.0 -13.5 -11.25 0 -18.0 Z\" class=\"as-svg__ink\"/><line x1=\"0\" y1=\"-16.2\" x2=\"0\" y2=\"23.400000000000002\" class=\"as-svg__ink\" /></g><g transform=\"translate(208,106.0) rotate(50)\"><path d=\"M0 -18.0 C13.5 -11.25 13.5 9.0 0 18.0 C-13.5 9.0 -13.5 -11.25 0 -18.0 Z\" class=\"as-svg__fill\"/><path d=\"M0 -18.0 C13.5 -11.25 13.5 9.0 0 18.0 C-13.5 9.0 -13.5 -11.25 0 -18.0 Z\" class=\"as-svg__ink\"/><line x1=\"0\" y1=\"-16.2\" x2=\"0\" y2=\"23.400000000000002\" class=\"as-svg__ink\" /></g><g transform=\"translate(190,76) rotate(0)\"><path d=\"M0 -16.0 C12.0 -10.0 12.0 8.0 0 16.0 C-12.0 8.0 -12.0 -10.0 0 -16.0 Z\" class=\"as-svg__fill\"/><path d=\"M0 -16.0 C12.0 -10.0 12.0 8.0 0 16.0 C-12.0 8.0 -12.0 -10.0 0 -16.0 Z\" class=\"as-svg__ink\"/><line x1=\"0\" y1=\"-14.4\" x2=\"0\" y2=\"20.8\" class=\"as-svg__ink\" /></g><line x1=\"140\" y1=\"170\" x2=\"240\" y2=\"170\" class=\"as-svg__ink\" stroke-width=\"2\"/><text x=\"160\" y=\"194\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">fabrica su propio alimento</text></svg>"
+    },
+    {
+      "id": "c2",
+      "tipo": "idea",
+      "titulo": "La receta",
+      "texto": "Con energía del Sol, dióxido de carbono del aire y agua del suelo, la planta fabrica azúcar. El oxígeno queda como subproducto.",
+      "fuenteIds": [
+        "osu-crecimiento"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Energía del Sol, dióxido de carbono del aire y agua del suelo entran; salen azúcar y oxígeno</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"plantas-luz-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><rect x=\"110\" y=\"70\" width=\"100\" height=\"60\" rx=\"10\" class=\"as-svg__fill\"/><rect x=\"110\" y=\"70\" width=\"100\" height=\"60\" rx=\"10\" class=\"as-svg__ink\"/><text x=\"160\" y=\"98\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">planta</text><text x=\"160\" y=\"118\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">fabrica</text><text x=\"52\" y=\"46\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">luz del Sol</text><text x=\"52\" y=\"106\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">dióxido de</text><text x=\"52\" y=\"124\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">carbono</text><text x=\"52\" y=\"170\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">agua</text><line x1=\"82\" y1=\"54\" x2=\"112\" y2=\"76\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"2\" marker-end=\"url(#plantas-luz-ah)\"/><line x1=\"92\" y1=\"110\" x2=\"108\" y2=\"104\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"2\" marker-end=\"url(#plantas-luz-ah)\"/><line x1=\"78\" y1=\"164\" x2=\"112\" y2=\"124\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"2\" marker-end=\"url(#plantas-luz-ah)\"/><line x1=\"212\" y1=\"86\" x2=\"244\" y2=\"70\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"2\" marker-end=\"url(#plantas-luz-ah)\"/><line x1=\"212\" y1=\"116\" x2=\"244\" y2=\"134\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"2\" marker-end=\"url(#plantas-luz-ah)\"/><text x=\"272\" y=\"66\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">azúcar</text><text x=\"272\" y=\"146\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">oxígeno</text></svg>"
+    },
+    {
+      "id": "c3",
+      "tipo": "idea",
+      "titulo": "Por dónde entra",
+      "texto": "El agua entra por las raíces y sube por la planta. El dióxido de carbono entra por pequeños poros llamados estomas.",
+      "fuenteIds": [
+        "osu-crecimiento"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>El agua entra por las raíces y sube; el dióxido de carbono entra por pequeños poros, los estomas</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"plantas-luz-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><line x1=\"20\" y1=\"130\" x2=\"300\" y2=\"130\" class=\"as-svg__ink\" stroke-width=\"2\"/><line x1=\"100\" y1=\"130\" x2=\"100\" y2=\"54\" class=\"as-svg__ink\" stroke-width=\"3\"/><g transform=\"translate(82,88.19999999999999) rotate(-50)\"><path d=\"M0 -18.0 C13.5 -11.25 13.5 9.0 0 18.0 C-13.5 9.0 -13.5 -11.25 0 -18.0 Z\" class=\"as-svg__fill\"/><path d=\"M0 -18.0 C13.5 -11.25 13.5 9.0 0 18.0 C-13.5 9.0 -13.5 -11.25 0 -18.0 Z\" class=\"as-svg__ink\"/><line x1=\"0\" y1=\"-16.2\" x2=\"0\" y2=\"23.400000000000002\" class=\"as-svg__ink\" /></g><g transform=\"translate(118,69.19999999999999) rotate(50)\"><path d=\"M0 -18.0 C13.5 -11.25 13.5 9.0 0 18.0 C-13.5 9.0 -13.5 -11.25 0 -18.0 Z\" class=\"as-svg__fill\"/><path d=\"M0 -18.0 C13.5 -11.25 13.5 9.0 0 18.0 C-13.5 9.0 -13.5 -11.25 0 -18.0 Z\" class=\"as-svg__ink\"/><line x1=\"0\" y1=\"-16.2\" x2=\"0\" y2=\"23.400000000000002\" class=\"as-svg__ink\" /></g><g transform=\"translate(100,40) rotate(0)\"><path d=\"M0 -16.0 C12.0 -10.0 12.0 8.0 0 16.0 C-12.0 8.0 -12.0 -10.0 0 -16.0 Z\" class=\"as-svg__fill\"/><path d=\"M0 -16.0 C12.0 -10.0 12.0 8.0 0 16.0 C-12.0 8.0 -12.0 -10.0 0 -16.0 Z\" class=\"as-svg__ink\"/><line x1=\"0\" y1=\"-14.4\" x2=\"0\" y2=\"20.8\" class=\"as-svg__ink\" /></g><path d=\"M100 130 q-11.0 10 -22 26\" class=\"as-svg__ink\"/><path d=\"M100 130 q0.0 10 0 30\" class=\"as-svg__ink\"/><path d=\"M100 130 q10.0 10 20 24\" class=\"as-svg__ink\"/><path d=\"M100 130 q-5.0 10 -10 18\" class=\"as-svg__ink\"/><line x1=\"100\" y1=\"180\" x2=\"100\" y2=\"140\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"2\" marker-end=\"url(#plantas-luz-ah)\"/><text x=\"48\" y=\"176\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">agua</text><text x=\"48\" y=\"194\" text-anchor=\"start\" class=\"as-svg__label\" font-size=\"15\">por las raíces</text><circle cx=\"236\" cy=\"70\" r=\"30\" class=\"as-svg__soft\"/><circle cx=\"236\" cy=\"70\" r=\"30\" class=\"as-svg__ink\"/><ellipse cx=\"236\" cy=\"70\" rx=\"12\" ry=\"6\" class=\"as-svg__ink\"/><text x=\"236\" y=\"120\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">estoma</text><line x1=\"270\" y1=\"34\" x2=\"250\" y2=\"54\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"2\" marker-end=\"url(#plantas-luz-ah)\"/><text x=\"220\" y=\"24\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">dióxido de carbono</text><line x1=\"124\" y1=\"70\" x2=\"204\" y2=\"70\" class=\"as-svg__ink\" stroke-dasharray=\"3 4\"/></svg>"
+    },
+    {
+      "id": "c4",
+      "tipo": "pregunta",
+      "pregunta": "¿Qué hace verdes a las hojas?",
+      "correctaId": "a",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "La clorofila",
+          "retro": "¡Exacto! La clorofila es el pigmento que hace verdes a las hojas."
+        },
+        {
+          "id": "b",
+          "texto": "El agua",
+          "retro": "No: el verde viene de un pigmento, la clorofila."
+        },
+        {
+          "id": "c",
+          "texto": "El oxígeno",
+          "retro": "No: el oxígeno es lo que la planta libera. El verde viene de la clorofila."
+        }
+      ],
+      "fuenteIds": [
+        "osu-crecimiento"
+      ]
+    },
+    {
+      "id": "c5",
+      "tipo": "idea",
+      "titulo": "De luz a alimento",
+      "texto": "La fotosíntesis transforma la energía de la luz en energía química. Esa energía queda guardada en azúcares y en almidón.",
+      "fuenteIds": [
+        "brit-fotosintesis"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>La luz se transforma en energía química, guardada en azúcares y almidón</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"plantas-luz-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><circle cx=\"56\" cy=\"96\" r=\"22\" class=\"as-svg__sun\"/><circle cx=\"56\" cy=\"96\" r=\"22\" class=\"as-svg__ink\"/><line x1=\"82.0\" y1=\"96.0\" x2=\"89.0\" y2=\"96.0\" class=\"as-svg__ink\" /><line x1=\"74.38477631085024\" y1=\"114.38477631085024\" x2=\"79.33452377915607\" y2=\"119.33452377915606\" class=\"as-svg__ink\" /><line x1=\"56.0\" y1=\"122.0\" x2=\"56.0\" y2=\"129.0\" class=\"as-svg__ink\" /><line x1=\"37.615223689149765\" y1=\"114.38477631085024\" x2=\"32.665476220843935\" y2=\"119.33452377915607\" class=\"as-svg__ink\" /><line x1=\"30.0\" y1=\"96.0\" x2=\"23.0\" y2=\"96.0\" class=\"as-svg__ink\" /><line x1=\"37.61522368914976\" y1=\"77.61522368914976\" x2=\"32.66547622084393\" y2=\"72.66547622084394\" class=\"as-svg__ink\" /><line x1=\"55.99999999999999\" y1=\"70.0\" x2=\"55.99999999999999\" y2=\"63.0\" class=\"as-svg__ink\" /><line x1=\"74.38477631085023\" y1=\"77.61522368914976\" x2=\"79.33452377915606\" y2=\"72.66547622084393\" class=\"as-svg__ink\" /><line x1=\"92\" y1=\"96\" x2=\"140\" y2=\"96\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"3\" marker-end=\"url(#plantas-luz-ah)\"/><rect x=\"150\" y=\"60\" width=\"130\" height=\"72\" rx=\"10\" class=\"as-svg__warm\"/><rect x=\"150\" y=\"60\" width=\"130\" height=\"72\" rx=\"10\" class=\"as-svg__ink\"/><text x=\"215\" y=\"90\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">energía química</text><text x=\"215\" y=\"112\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">azúcar y almidón</text><text x=\"56\" y=\"150\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">luz</text><text x=\"160\" y=\"180\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">de luz a alimento</text></svg>"
+    },
+    {
+      "id": "c6",
+      "tipo": "pregunta",
+      "pregunta": "¿Qué pasaría con el aire de la Tierra sin fotosíntesis?",
+      "correctaId": "a",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Quedaría casi sin oxígeno",
+          "retro": "¡Así es! Según la Enciclopedia Británica, la atmósfera quedaría casi sin oxígeno."
+        },
+        {
+          "id": "b",
+          "texto": "Tendría más oxígeno",
+          "retro": "No: la fotosíntesis es la que devuelve oxígeno al aire."
+        },
+        {
+          "id": "c",
+          "texto": "Nada cambiaría",
+          "retro": "Sí cambiaría: la atmósfera quedaría casi sin oxígeno."
+        }
+      ],
+      "fuenteIds": [
+        "brit-fotosintesis"
+      ]
+    },
+    {
+      "id": "c7",
+      "tipo": "revelar",
+      "titulo": "¿Solo en tierra firme?",
+      "texto": "¿El oxígeno de la Tierra sale solo de bosques y jardines?",
+      "revelado": "No. Se estima que cerca de la mitad del oxígeno que se produce en la Tierra viene del océano. Su superficie está llena de plancton que hace fotosíntesis.",
+      "fuenteIds": [
+        "noaa-oxigeno"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Cerca de la mitad del oxígeno que se produce en la Tierra viene del océano, cuya superficie está llena de plancton</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><rect x=\"30\" y=\"40\" width=\"260\" height=\"30\" rx=\"6\" class=\"as-svg__soft\"/><rect x=\"30\" y=\"40\" width=\"260\" height=\"30\" rx=\"6\" class=\"as-svg__ink\"/><rect x=\"30\" y=\"40\" width=\"130\" height=\"30\" rx=\"6\" class=\"as-svg__cool\"/><line x1=\"160\" y1=\"40\" x2=\"160\" y2=\"70\" class=\"as-svg__ink\" /><text x=\"95\" y=\"92\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">océano</text><text x=\"225\" y=\"92\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">resto</text><text x=\"160\" y=\"28\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">producción de oxígeno (aprox.)</text><path d=\"M30 130 q6.5 -6 13.0 0 t13.0 0 q6.5 -6 13.0 0 t13.0 0 q6.5 -6 13.0 0 t13.0 0 q6.5 -6 13.0 0 t13.0 0 q6.5 -6 13.0 0 t13.0 0 q6.5 -6 13.0 0 t13.0 0 q6.5 -6 13.0 0 t13.0 0 q6.5 -6 13.0 0 t13.0 0 q6.5 -6 13.0 0 t13.0 0 q6.5 -6 13.0 0 t13.0 0\" class=\"as-svg__coolline\"/><circle cx=\"60\" cy=\"146\" r=\"3\" class=\"as-svg__fill\"/><circle cx=\"100\" cy=\"152\" r=\"3\" class=\"as-svg__fill\"/><circle cx=\"140\" cy=\"144\" r=\"3\" class=\"as-svg__fill\"/><circle cx=\"190\" cy=\"150\" r=\"3\" class=\"as-svg__fill\"/><circle cx=\"230\" cy=\"146\" r=\"3\" class=\"as-svg__fill\"/><circle cx=\"270\" cy=\"152\" r=\"3\" class=\"as-svg__fill\"/><text x=\"160\" y=\"182\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">plancton que hace fotosíntesis</text></svg>"
+    },
+    {
+      "id": "c8",
+      "tipo": "dato",
+      "texto": "Ese plancton es invisible a simple vista, pero produce más oxígeno que las secuoyas más grandes.",
+      "fuenteIds": [
+        "noaa-oxigeno"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Una gota con plancton invisible a simple vista junto a un árbol enorme: el plancton produce más oxígeno</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><path d=\"M70 74.8 C76.4 94.0 95.6 110 95.6 126.0 A25.6 25.6 0 0 1 44.4 126.0 C44.4 110 63.6 94.0 70 74.8 Z\" class=\"as-svg__soft\"/><path d=\"M70 74.8 C76.4 94.0 95.6 110 95.6 126.0 A25.6 25.6 0 0 1 44.4 126.0 C44.4 110 63.6 94.0 70 74.8 Z\" class=\"as-svg__ink\"/><circle cx=\"60\" cy=\"116\" r=\"2\" class=\"as-svg__fill\"/><circle cx=\"74\" cy=\"108\" r=\"2\" class=\"as-svg__fill\"/><circle cx=\"82\" cy=\"122\" r=\"2\" class=\"as-svg__fill\"/><circle cx=\"66\" cy=\"130\" r=\"2\" class=\"as-svg__fill\"/><text x=\"70\" y=\"170\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">invisible</text><rect x=\"224\" y=\"118\" width=\"12\" height=\"50\" rx=\"2\" class=\"as-svg__warm\"/><rect x=\"224\" y=\"118\" width=\"12\" height=\"50\" rx=\"2\" class=\"as-svg__ink\"/><circle cx=\"230\" cy=\"98\" r=\"30\" class=\"as-svg__fill\"/><circle cx=\"230\" cy=\"98\" r=\"30\" class=\"as-svg__ink\"/><text x=\"230\" y=\"190\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">secuoya</text><text x=\"150\" y=\"40\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">más oxígeno que</text><text x=\"150\" y=\"60\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">las secuoyas más grandes</text></svg>"
+    }
+  ],
+  "resumen": {
+    "titulo": "La fotosíntesis",
+    "puntos": [
+      "Con luz del Sol, dióxido de carbono y agua, las plantas fabrican azúcar y liberan oxígeno.",
+      "La clorofila hace verdes a las hojas; el agua entra por las raíces y el aire por los estomas.",
+      "Sin fotosíntesis el aire quedaría casi sin oxígeno; cerca de la mitad se produce en el océano."
+    ]
+  },
+  "fuentes": [
+    {
+      "id": "osu-crecimiento",
+      "entidad": "Oregon State University Extension Service",
+      "titulo": "Plant growth and development",
+      "url": "https://extension.oregonstate.edu/gardening/vegetables/plant-growth-development",
+      "ubicacion": "Sección Photosynthesis",
+      "afirmaciones": [
+        "Para producir alimento, la planta necesita energía del Sol, dióxido de carbono del aire y agua del suelo",
+        "Dióxido de carbono + agua + luz solar = azúcar + oxígeno; el oxígeno es un subproducto",
+        "La clorofila, el pigmento que hace verdes a las hojas, está en los cloroplastos",
+        "El agua entra por las raíces y sube por el xilema",
+        "El dióxido de carbono entra a la planta por los estomas"
+      ],
+      "respalda": [
+        "c1",
+        "c2",
+        "c3",
+        "c4"
+      ],
+      "consultadaEl": "2026-11-18"
+    },
+    {
+      "id": "brit-fotosintesis",
+      "entidad": "Encyclopaedia Britannica",
+      "titulo": "Photosynthesis",
+      "url": "https://www.britannica.com/science/photosynthesis",
+      "ubicacion": "General characteristics; Overall reaction of photosynthesis",
+      "afirmaciones": [
+        "La fotosíntesis transforma la energía de la luz en energía química",
+        "Los carbohidratos, en especial el almidón y la sacarosa, son los principales productos orgánicos directos",
+        "Sin fotosíntesis, la atmósfera de la Tierra quedaría casi sin oxígeno"
+      ],
+      "respalda": [
+        "c5",
+        "c6"
+      ],
+      "consultadaEl": "2026-11-18"
+    },
+    {
+      "id": "noaa-oxigeno",
+      "entidad": "NOAA, National Ocean Service",
+      "titulo": "How much oxygen comes from the ocean?",
+      "url": "https://oceanservice.noaa.gov/facts/ocean-oxygen.html",
+      "ubicacion": "Texto completo",
+      "afirmaciones": [
+        "Se estima que cerca de la mitad de la producción de oxígeno de la Tierra viene del océano",
+        "La capa superficial del océano está llena de plancton fotosintético",
+        "Aunque es invisible a simple vista, produce más oxígeno que las secuoyas más grandes"
+      ],
+      "respalda": [
+        "c7",
+        "c8"
+      ],
+      "consultadaEl": "2026-11-18"
+    }
+  ],
+  "controlEditorial": {
+    "estado": "borrador",
+    "revisadoPor": null,
+    "fechaRevision": null
+  }
+}

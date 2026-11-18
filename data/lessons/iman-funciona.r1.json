@@ -1,0 +1,219 @@
+{
+  "schemaVersion": "2.0",
+  "id": "iman-funciona",
+  "revision": 1,
+  "idioma": "es-CL",
+  "disciplina": "Física cotidiana",
+  "familia": "fisica",
+  "titulo": "¿Cómo funciona un imán?",
+  "subtitulo": "Dos polos, unos pocos metales y una Tierra que también es un imán.",
+  "minutosEstimados": 5,
+  "tarjetas": [
+    {
+      "id": "c1",
+      "tipo": "portada",
+      "titulo": "¿Cómo funciona un imán?",
+      "texto": "Algunos objetos atraen el hierro sin tocarlo. Esa fuerza se llama magnetismo, y los objetos que la ejercen son imanes.",
+      "fuenteIds": [
+        "brit-iman"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Un imán de barra atrae clavos de hierro sin tocarlos: esa fuerza se llama magnetismo</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"iman-funciona-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><rect x=\"40\" y=\"70\" width=\"60.0\" height=\"34\" class=\"as-svg__fill\"/><rect x=\"100.0\" y=\"70\" width=\"60.0\" height=\"34\" class=\"as-svg__warm\"/><rect x=\"40\" y=\"70\" width=\"120\" height=\"34\" rx=\"3\" class=\"as-svg__ink\"/><line x1=\"100.0\" y1=\"70\" x2=\"100.0\" y2=\"104\" class=\"as-svg__ink\" /><text x=\"70.0\" y=\"93.0\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">N</text><text x=\"130.0\" y=\"93.0\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">S</text><line x1=\"230\" y1=\"87\" x2=\"172\" y2=\"87\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"3\" marker-end=\"url(#iman-funciona-ah)\"/><line x1=\"240\" y1=\"70\" x2=\"290\" y2=\"70\" class=\"as-svg__ink\" stroke-width=\"3\"/><line x1=\"240\" y1=\"87\" x2=\"290\" y2=\"87\" class=\"as-svg__ink\" stroke-width=\"3\"/><line x1=\"240\" y1=\"104\" x2=\"290\" y2=\"104\" class=\"as-svg__ink\" stroke-width=\"3\"/><text x=\"265\" y=\"130\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">hierro</text><text x=\"100\" y=\"40\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">imán</text><text x=\"160\" y=\"176\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">magnetismo: atrae sin tocar</text></svg>"
+    },
+    {
+      "id": "c2",
+      "tipo": "idea",
+      "titulo": "Dos polos",
+      "texto": "Un imán tiene dos polos, norte y sur, uno en cada extremo. Los polos distintos se atraen y los iguales se rechazan.",
+      "fuenteIds": [
+        "brit-iman",
+        "nrcan-campo"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Polos distintos, norte y sur, se atraen; polos iguales, norte y norte, se rechazan</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"iman-funciona-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><rect x=\"20\" y=\"34\" width=\"50.0\" height=\"28\" class=\"as-svg__fill\"/><rect x=\"70.0\" y=\"34\" width=\"50.0\" height=\"28\" class=\"as-svg__warm\"/><rect x=\"20\" y=\"34\" width=\"100\" height=\"28\" rx=\"3\" class=\"as-svg__ink\"/><line x1=\"70.0\" y1=\"34\" x2=\"70.0\" y2=\"62\" class=\"as-svg__ink\" /><text x=\"45.0\" y=\"54.0\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">N</text><text x=\"95.0\" y=\"54.0\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">S</text><rect x=\"180\" y=\"34\" width=\"50.0\" height=\"28\" class=\"as-svg__fill\"/><rect x=\"230.0\" y=\"34\" width=\"50.0\" height=\"28\" class=\"as-svg__warm\"/><rect x=\"180\" y=\"34\" width=\"100\" height=\"28\" rx=\"3\" class=\"as-svg__ink\"/><line x1=\"230.0\" y1=\"34\" x2=\"230.0\" y2=\"62\" class=\"as-svg__ink\" /><text x=\"205.0\" y=\"54.0\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">N</text><text x=\"255.0\" y=\"54.0\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">S</text><line x1=\"134\" y1=\"48\" x2=\"166\" y2=\"48\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"2\" marker-end=\"url(#iman-funciona-ah)\"/><text x=\"150\" y=\"82\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">se atraen</text><rect x=\"20\" y=\"118\" width=\"50.0\" height=\"28\" class=\"as-svg__fill\"/><rect x=\"70.0\" y=\"118\" width=\"50.0\" height=\"28\" class=\"as-svg__warm\"/><rect x=\"20\" y=\"118\" width=\"100\" height=\"28\" rx=\"3\" class=\"as-svg__ink\"/><line x1=\"70.0\" y1=\"118\" x2=\"70.0\" y2=\"146\" class=\"as-svg__ink\" /><text x=\"45.0\" y=\"138.0\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">S</text><text x=\"95.0\" y=\"138.0\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">N</text><rect x=\"180\" y=\"118\" width=\"50.0\" height=\"28\" class=\"as-svg__fill\"/><rect x=\"230.0\" y=\"118\" width=\"50.0\" height=\"28\" class=\"as-svg__warm\"/><rect x=\"180\" y=\"118\" width=\"100\" height=\"28\" rx=\"3\" class=\"as-svg__ink\"/><line x1=\"230.0\" y1=\"118\" x2=\"230.0\" y2=\"146\" class=\"as-svg__ink\" /><text x=\"205.0\" y=\"138.0\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">N</text><text x=\"255.0\" y=\"138.0\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">S</text><line x1=\"140\" y1=\"132\" x2=\"126\" y2=\"132\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"2\" marker-end=\"url(#iman-funciona-ah)\"/><line x1=\"160\" y1=\"132\" x2=\"174\" y2=\"132\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"2\" marker-end=\"url(#iman-funciona-ah)\"/><text x=\"150\" y=\"172\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">se rechazan</text></svg>"
+    },
+    {
+      "id": "c3",
+      "tipo": "pregunta",
+      "pregunta": "Si cortas un imán de barra por la mitad, ¿qué obtienes?",
+      "correctaId": "b",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Un trozo con solo polo norte y otro con solo polo sur",
+          "retro": "No: cada mitad queda con su propio norte y su propio sur."
+        },
+        {
+          "id": "b",
+          "texto": "Dos imanes completos, cada uno con norte y sur",
+          "retro": "¡Exacto! Cada mitad se convierte en un imán completo."
+        },
+        {
+          "id": "c",
+          "texto": "Dos trozos que ya no atraen nada",
+          "retro": "No: cada mitad sigue siendo un imán completo."
+        }
+      ],
+      "fuenteIds": [
+        "brit-iman",
+        "dupage-magnetismo"
+      ]
+    },
+    {
+      "id": "c4",
+      "tipo": "idea",
+      "titulo": "No todo se pega",
+      "texto": "El hierro, el cobalto y el níquel son atraídos con fuerza por un imán. La mayoría de los materiales, como la madera, el cobre o el agua, casi no responden.",
+      "fuenteIds": [
+        "brit-iman"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>El hierro, el cobalto y el níquel son atraídos por un imán; la madera, el cobre y el agua casi no responden</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"iman-funciona-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><rect x=\"110\" y=\"18\" width=\"50.0\" height=\"28\" class=\"as-svg__fill\"/><rect x=\"160.0\" y=\"18\" width=\"50.0\" height=\"28\" class=\"as-svg__warm\"/><rect x=\"110\" y=\"18\" width=\"100\" height=\"28\" rx=\"3\" class=\"as-svg__ink\"/><line x1=\"160.0\" y1=\"18\" x2=\"160.0\" y2=\"46\" class=\"as-svg__ink\" /><text x=\"135.0\" y=\"38.0\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">N</text><text x=\"185.0\" y=\"38.0\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">S</text><rect x=\"16\" y=\"66\" width=\"136\" height=\"110\" rx=\"8\" class=\"as-svg__warm\"/><rect x=\"16\" y=\"66\" width=\"136\" height=\"110\" rx=\"8\" class=\"as-svg__ink\"/><text x=\"84\" y=\"90\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">atraídos</text><text x=\"84\" y=\"116\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">hierro</text><text x=\"84\" y=\"138\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">cobalto</text><text x=\"84\" y=\"160\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">níquel</text><rect x=\"168\" y=\"66\" width=\"136\" height=\"110\" rx=\"8\" class=\"as-svg__soft\"/><rect x=\"168\" y=\"66\" width=\"136\" height=\"110\" rx=\"8\" class=\"as-svg__ink\"/><text x=\"236\" y=\"90\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">casi no responden</text><text x=\"236\" y=\"116\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">madera</text><text x=\"236\" y=\"138\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">cobre</text><text x=\"236\" y=\"160\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">agua</text><line x1=\"84\" y1=\"64\" x2=\"120\" y2=\"50\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"2\" marker-end=\"url(#iman-funciona-ah)\"/></svg>"
+    },
+    {
+      "id": "c5",
+      "tipo": "idea",
+      "titulo": "Pequeñas zonas por dentro",
+      "texto": "Dentro del hierro hay pequeñas zonas llamadas dominios. En un trozo de hierro común apuntan en direcciones al azar, y por eso el conjunto pierde su fuerza magnética.",
+      "fuenteIds": [
+        "dupage-magnetismo",
+        "boise-dominios"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Dentro de un trozo de hierro común hay pequeñas zonas, los dominios, que apuntan en direcciones al azar</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"iman-funciona-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><rect x=\"40\" y=\"28\" width=\"240\" height=\"120\" rx=\"8\" class=\"as-svg__warm\"/><rect x=\"40\" y=\"28\" width=\"240\" height=\"120\" rx=\"8\" class=\"as-svg__ink\"/><line x1=\"56.6\" y1=\"53.9\" x2=\"83.4\" y2=\"62.1\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"2\" marker-end=\"url(#iman-funciona-ah)\"/><line x1=\"138.2\" y1=\"46.7\" x2=\"121.8\" y2=\"69.3\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"2\" marker-end=\"url(#iman-funciona-ah)\"/><line x1=\"198\" y1=\"69.5\" x2=\"182\" y2=\"46.5\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"2\" marker-end=\"url(#iman-funciona-ah)\"/><line x1=\"242.4\" y1=\"46.2\" x2=\"257.6\" y2=\"69.8\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"2\" marker-end=\"url(#iman-funciona-ah)\"/><line x1=\"62.2\" y1=\"109.7\" x2=\"77.8\" y2=\"86.3\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"2\" marker-end=\"url(#iman-funciona-ah)\"/><line x1=\"143.9\" y1=\"96\" x2=\"116.1\" y2=\"100\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"2\" marker-end=\"url(#iman-funciona-ah)\"/><line x1=\"180.2\" y1=\"88\" x2=\"199.8\" y2=\"108\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"2\" marker-end=\"url(#iman-funciona-ah)\"/><line x1=\"251.6\" y1=\"111.9\" x2=\"248.4\" y2=\"84.1\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"2\" marker-end=\"url(#iman-funciona-ah)\"/><line x1=\"82\" y1=\"130.8\" x2=\"58\" y2=\"145.2\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"2\" marker-end=\"url(#iman-funciona-ah)\"/><line x1=\"117\" y1=\"143.2\" x2=\"143\" y2=\"132.8\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"2\" marker-end=\"url(#iman-funciona-ah)\"/><line x1=\"190.4\" y1=\"124\" x2=\"189.6\" y2=\"152\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"2\" marker-end=\"url(#iman-funciona-ah)\"/><line x1=\"261.9\" y1=\"145.4\" x2=\"238.1\" y2=\"130.6\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"2\" marker-end=\"url(#iman-funciona-ah)\"/><text x=\"160\" y=\"174\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">hierro común: dominios al azar</text></svg>"
+    },
+    {
+      "id": "c6",
+      "tipo": "pregunta",
+      "pregunta": "La aguja de una brújula es un imán. ¿Por qué se orienta siempre de la misma forma?",
+      "correctaId": "a",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Porque la Tierra se comporta como un imán gigante",
+          "retro": "¡Así es! La Tierra ejerce una fuerza sobre todos los imanes de su superficie."
+        },
+        {
+          "id": "b",
+          "texto": "Porque la empuja el viento",
+          "retro": "No: la brújula funciona igual sin viento. La orienta la Tierra, que se comporta como un imán gigante."
+        },
+        {
+          "id": "c",
+          "texto": "Porque la atrae la Luna",
+          "retro": "No: la orienta la Tierra, que se comporta como un imán gigante."
+        }
+      ],
+      "fuenteIds": [
+        "brit-iman",
+        "dupage-magnetismo"
+      ]
+    },
+    {
+      "id": "c7",
+      "tipo": "revelar",
+      "titulo": "La Tierra, un imán",
+      "texto": "¿A qué se parece el campo magnético de la Tierra?",
+      "revelado": "Se parece al de un imán de barra simple, como si hubiera uno dentro del planeta.",
+      "fuenteIds": [
+        "nrcan-campo"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>La Tierra con un imán de barra dibujado por dentro: su campo magnético se parece al de un imán simple</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><circle cx=\"160\" cy=\"96\" r=\"66\" class=\"as-svg__cool\"/><circle cx=\"160\" cy=\"96\" r=\"66\" class=\"as-svg__ink\"/><path d=\"M160 22 C60 40 60 152 160 170\" class=\"as-svg__ink\" stroke-dasharray=\"4 4\"/><path d=\"M160 22 C260 40 260 152 160 170\" class=\"as-svg__ink\" stroke-dasharray=\"4 4\"/><rect x=\"146\" y=\"54\" width=\"28\" height=\"42\" class=\"as-svg__fill\"/><rect x=\"146\" y=\"96\" width=\"28\" height=\"42\" class=\"as-svg__warm\"/><rect x=\"146\" y=\"54\" width=\"28\" height=\"84\" rx=\"3\" class=\"as-svg__ink\"/><line x1=\"146\" y1=\"96\" x2=\"174\" y2=\"96\" class=\"as-svg__ink\" /><text x=\"160\" y=\"81\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">N</text><text x=\"160\" y=\"123\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">S</text><text x=\"272\" y=\"24\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">imán</text><text x=\"272\" y=\"42\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">de barra</text><line x1=\"246\" y1=\"48\" x2=\"176\" y2=\"70\" class=\"as-svg__ink\" /><text x=\"160\" y=\"194\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">como un imán de barra por dentro</text></svg>"
+    },
+    {
+      "id": "c8",
+      "tipo": "dato",
+      "texto": "Hace siglos ya se conocían rocas que atraían el hierro por sí solas. Se las llamaba piedras imán.",
+      "fuenteIds": [
+        "brit-iman"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Una roca que atrae clavos de hierro: una piedra imán</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><path d=\"M60 120 L80 74 L130 62 L170 82 L180 124 L140 144 L84 142 Z\" class=\"as-svg__warm\"/><path d=\"M60 120 L80 74 L130 62 L170 82 L180 124 L140 144 L84 142 Z\" class=\"as-svg__ink\"/><line x1=\"196\" y1=\"90\" x2=\"250\" y2=\"70\" class=\"as-svg__ink\" stroke-width=\"3\"/><line x1=\"196\" y1=\"108\" x2=\"256\" y2=\"104\" class=\"as-svg__ink\" stroke-width=\"3\"/><line x1=\"190\" y1=\"126\" x2=\"246\" y2=\"140\" class=\"as-svg__ink\" stroke-width=\"3\"/><text x=\"120\" y=\"108\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">roca</text><text x=\"230\" y=\"50\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">hierro</text><text x=\"160\" y=\"182\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">piedra imán</text></svg>"
+    }
+  ],
+  "resumen": {
+    "titulo": "El imán",
+    "puntos": [
+      "Un imán tiene polo norte y polo sur: los distintos se atraen y los iguales se rechazan.",
+      "Atrae con fuerza al hierro, al cobalto y al níquel; la mayoría de los materiales casi no responde.",
+      "La Tierra se comporta como un imán gigante, y por eso se orienta la brújula."
+    ]
+  },
+  "fuentes": [
+    {
+      "id": "brit-iman",
+      "entidad": "Encyclopaedia Britannica (Britannica Kids)",
+      "titulo": "Magnet and Magnetism",
+      "url": "https://kids.britannica.com/students/article/magnet-and-magnetism/275612",
+      "ubicacion": "Introducción; secciones Magnetic Poles y Magnetism and Electricity",
+      "afirmaciones": [
+        "La fuerza se llama magnetismo y los objetos que la ejercen son imanes",
+        "Los polos iguales se rechazan y los distintos se atraen",
+        "Si una barra imantada se corta por la mitad, cada mitad se vuelve un imán completo",
+        "El hierro, el cobalto y el níquel son atraídos con fuerza en un campo magnético",
+        "La mayoría de los materiales, como madera, cobre, aire y agua, no parecen responder a los imanes permanentes",
+        "La Tierra es un imán gigante que ejerce una fuerza sobre todos los imanes de su superficie",
+        "Esas rocas se llamaban piedras imán (lodestones)"
+      ],
+      "respalda": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c6",
+        "c8"
+      ],
+      "consultadaEl": "2026-11-18"
+    },
+    {
+      "id": "dupage-magnetismo",
+      "entidad": "College of DuPage (Pressbooks), Conceptual Physics",
+      "titulo": "24. Magnetism",
+      "url": "https://cod.pressbooks.pub/physics1100/chapter/magnetism/",
+      "ubicacion": "Capítulo 24",
+      "afirmaciones": [
+        "Al partir un imán en dos, cada trozo tiene su propio polo norte y sur",
+        "La Tierra se comporta como un gran imán de barra",
+        "Una brújula es un imán equilibrado sobre un pivote",
+        "Las regiones se llaman dominios magnéticos; en una barra de hierro común están orientados al azar"
+      ],
+      "respalda": [
+        "c3",
+        "c5",
+        "c6"
+      ],
+      "consultadaEl": "2026-11-18"
+    },
+    {
+      "id": "boise-dominios",
+      "entidad": "Boise State University",
+      "titulo": "Questions by Kids: What are magnets made of and how do they work?",
+      "url": "https://www.boisestate.edu/news/2025/09/08/questions-by-kids-what-are-magnets-made-of-and-how-do-they-work/",
+      "ubicacion": "Texto principal",
+      "afirmaciones": [
+        "Se llaman dominios magnéticos",
+        "Si los dominios apuntan en direcciones distintas, el trozo de hierro pierde su fuerza magnética"
+      ],
+      "respalda": [
+        "c5"
+      ],
+      "consultadaEl": "2026-11-18"
+    },
+    {
+      "id": "nrcan-campo",
+      "entidad": "Gobierno de Canadá, Natural Resources Canada",
+      "titulo": "Earth's magnetic field",
+      "url": "https://www.geomag.nrcan.gc.ca/mag_fld/default-en.php",
+      "ubicacion": "Texto principal",
+      "afirmaciones": [
+        "El campo magnético de la Tierra se parece al de un imán de barra simple",
+        "Los polos están en los extremos del imán, donde el campo es más intenso"
+      ],
+      "respalda": [
+        "c2",
+        "c7"
+      ],
+      "consultadaEl": "2026-11-18"
+    }
+  ],
+  "controlEditorial": {
+    "estado": "borrador",
+    "revisadoPor": null,
+    "fechaRevision": null
+  }
+}
