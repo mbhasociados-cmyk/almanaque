@@ -221,6 +221,41 @@
       "fecha": "2026-12-01",
       "id": "hojas-otono",
       "revision": 1
+    },
+    {
+      "fecha": "2026-12-02",
+      "id": "termo-funciona",
+      "revision": 1
+    },
+    {
+      "fecha": "2026-12-03",
+      "id": "tsunami-evacuar",
+      "revision": 1
+    },
+    {
+      "fecha": "2026-12-04",
+      "id": "desierto-florido",
+      "revision": 1
+    },
+    {
+      "fecha": "2026-12-05",
+      "id": "microondas-calienta",
+      "revision": 1
+    },
+    {
+      "fecha": "2026-12-06",
+      "id": "pan-tostado",
+      "revision": 1
+    },
+    {
+      "fecha": "2026-12-07",
+      "id": "eco-sonido",
+      "revision": 1
+    },
+    {
+      "fecha": "2026-12-08",
+      "id": "violeta-parra",
+      "revision": 1
     }
   ]
 }

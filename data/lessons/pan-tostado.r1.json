@@ -1,0 +1,189 @@
+{
+  "schemaVersion": "2.0",
+  "id": "pan-tostado",
+  "revision": 1,
+  "idioma": "es-CL",
+  "disciplina": "Química en la cocina",
+  "familia": "cocina",
+  "titulo": "¿Por qué el pan tostado se pone café?",
+  "subtitulo": "Proteínas y azúcares que reaccionan con el calor y crean color y sabor.",
+  "minutosEstimados": 5,
+  "tarjetas": [
+    {
+      "id": "c1",
+      "tipo": "portada",
+      "titulo": "¿Por qué el pan tostado se pone café?",
+      "texto": "Al tostar el pan, cambian su color y su sabor. Detrás hay una reacción química.",
+      "fuenteIds": [
+        "illinois-maillard"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Una rebanada de pan clara y, tras el calor, una tostada café</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"pan-tostado-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><path d=\"M36.0 136.0 L36.0 86.0 C20.0 82.0 22.0 52.0 50.0 54.0 C62.0 40.0 78.0 40.0 90.0 54.0 C118.0 52.0 120.0 82.0 104.0 86.0 L104.0 136.0 Z\" class=\"as-svg__soft\"/><path d=\"M36.0 136.0 L36.0 86.0 C20.0 82.0 22.0 52.0 50.0 54.0 C62.0 40.0 78.0 40.0 90.0 54.0 C118.0 52.0 120.0 82.0 104.0 86.0 L104.0 136.0 Z\" class=\"as-svg__ink\"/><line x1=\"122\" y1=\"96\" x2=\"196\" y2=\"96\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"3\" marker-end=\"url(#pan-tostado-ah)\"/><path d=\"M159 50.8 C170.2 63.6 170.2 78.0 159 79.6 C147.8 78.0 147.8 63.6 159 50.8 Z\" class=\"as-svg__sun\"/><path d=\"M159 50.8 C170.2 63.6 170.2 78.0 159 79.6 C147.8 78.0 147.8 63.6 159 50.8 Z\" class=\"as-svg__ink\"/><path d=\"M216.0 136.0 L216.0 86.0 C200.0 82.0 202.0 52.0 230.0 54.0 C242.0 40.0 258.0 40.0 270.0 54.0 C298.0 52.0 300.0 82.0 284.0 86.0 L284.0 136.0 Z\" class=\"as-svg__fill\"/><path d=\"M216.0 136.0 L216.0 86.0 C200.0 82.0 202.0 52.0 230.0 54.0 C242.0 40.0 258.0 40.0 270.0 54.0 C298.0 52.0 300.0 82.0 284.0 86.0 L284.0 136.0 Z\" class=\"as-svg__ink\"/><text x=\"70\" y=\"168\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">pan</text><text x=\"250\" y=\"168\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">tostada</text><text x=\"160\" y=\"192\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">cambia el color y el sabor</text></svg>"
+    },
+    {
+      "id": "c2",
+      "tipo": "idea",
+      "titulo": "La reacción de Maillard",
+      "texto": "Al calentarse, las proteínas y los azúcares del alimento reaccionan entre sí. Así aparecen el color café y un sabor distinto: es la reacción de Maillard.",
+      "fuenteIds": [
+        "illinois-maillard",
+        "kstate-maillard"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Proteínas y azúcares del alimento, con calor, reaccionan y dan color café y un sabor distinto: la reacción de Maillard</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"pan-tostado-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><rect x=\"20\" y=\"40\" width=\"100\" height=\"40\" rx=\"8\" class=\"as-svg__soft\"/><rect x=\"20\" y=\"40\" width=\"100\" height=\"40\" rx=\"8\" class=\"as-svg__ink\"/><text x=\"70\" y=\"66\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">proteínas</text><rect x=\"20\" y=\"100\" width=\"100\" height=\"40\" rx=\"8\" class=\"as-svg__soft\"/><rect x=\"20\" y=\"100\" width=\"100\" height=\"40\" rx=\"8\" class=\"as-svg__ink\"/><text x=\"70\" y=\"126\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">azúcares</text><path d=\"M150 68.4 C162.6 82.8 162.6 99.0 150 100.8 C137.4 99.0 137.4 82.8 150 68.4 Z\" class=\"as-svg__sun\"/><path d=\"M150 68.4 C162.6 82.8 162.6 99.0 150 100.8 C137.4 99.0 137.4 82.8 150 68.4 Z\" class=\"as-svg__ink\"/><line x1=\"172\" y1=\"90\" x2=\"206\" y2=\"90\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"3\" marker-end=\"url(#pan-tostado-ah)\"/><rect x=\"210\" y=\"60\" width=\"96\" height=\"60\" rx=\"8\" class=\"as-svg__fill\"/><rect x=\"210\" y=\"60\" width=\"96\" height=\"60\" rx=\"8\" class=\"as-svg__ink\"/><text x=\"258\" y=\"86\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">color café</text><text x=\"258\" y=\"106\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">y sabor</text><text x=\"160\" y=\"180\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">reacción de Maillard</text></svg>"
+    },
+    {
+      "id": "c3",
+      "tipo": "idea",
+      "titulo": "Hace falta mucho calor",
+      "texto": "En general, la reacción de Maillard comienza recién por sobre los 140 °C. Depende del calor, de la humedad y del tiempo.",
+      "fuenteIds": [
+        "kstate-maillard",
+        "illinois-maillard"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Un termómetro con la marca de 140 grados: la reacción en general empieza por sobre esa temperatura y depende del calor, la humedad y el tiempo</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><rect x=\"60\" y=\"20\" width=\"26\" height=\"130\" rx=\"13\" class=\"as-svg__soft\"/><rect x=\"60\" y=\"20\" width=\"26\" height=\"130\" rx=\"13\" class=\"as-svg__ink\"/><circle cx=\"73\" cy=\"158\" r=\"18\" class=\"as-svg__fill\"/><circle cx=\"73\" cy=\"158\" r=\"18\" class=\"as-svg__ink\"/><rect x=\"66\" y=\"70\" width=\"14\" height=\"80\" class=\"as-svg__fill\"/><line x1=\"90\" y1=\"70\" x2=\"120\" y2=\"70\" class=\"as-svg__ink\" stroke-width=\"2\"/><text x=\"124\" y=\"76\" text-anchor=\"start\" class=\"as-svg__label\" font-size=\"17\">140 °C</text><text x=\"124\" y=\"100\" text-anchor=\"start\" class=\"as-svg__label\" font-size=\"15\">en general empieza</text><text x=\"124\" y=\"118\" text-anchor=\"start\" class=\"as-svg__label\" font-size=\"15\">por sobre esta marca</text><text x=\"206\" y=\"166\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">depende del calor,</text><text x=\"206\" y=\"184\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">la humedad y el tiempo</text></svg>"
+    },
+    {
+      "id": "c4",
+      "tipo": "pregunta",
+      "pregunta": "¿Por qué una papa asada se dora y una papa hervida no?",
+      "correctaId": "a",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Porque la hervida conserva mucha agua y no llega a temperaturas tan altas",
+          "retro": "¡Exacto! El asado en seco alcanza altas temperaturas y evapora el agua."
+        },
+        {
+          "id": "b",
+          "texto": "Porque la papa hervida no tiene azúcares",
+          "retro": "No: es la misma papa. La hervida conserva mucha agua y no llega a temperaturas tan altas."
+        },
+        {
+          "id": "c",
+          "texto": "Porque el agua le borra el color café",
+          "retro": "No: la hervida nunca llega a dorarse, porque conserva mucha agua y no alcanza temperaturas tan altas."
+        }
+      ],
+      "fuenteIds": [
+        "illinois-maillard"
+      ]
+    },
+    {
+      "id": "c5",
+      "tipo": "idea",
+      "titulo": "Cientos de sabores",
+      "texto": "En el proceso se forman cientos de compuestos de sabor distintos. Cada tipo de alimento forma su propio conjunto.",
+      "fuenteIds": [
+        "kstate-maillard"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>De la reacción salen cientos de compuestos de sabor; cada alimento forma su propio conjunto</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"pan-tostado-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><path d=\"M60 81.2 C76.8 100.4 76.8 122.0 60 124.4 C43.2 122.0 43.2 100.4 60 81.2 Z\" class=\"as-svg__sun\"/><path d=\"M60 81.2 C76.8 100.4 76.8 122.0 60 124.4 C43.2 122.0 43.2 100.4 60 81.2 Z\" class=\"as-svg__ink\"/><line x1=\"86\" y1=\"104\" x2=\"128\" y2=\"104\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"3\" marker-end=\"url(#pan-tostado-ah)\"/><circle cx=\"160\" cy=\"70\" r=\"10\" class=\"as-svg__fill\"/><circle cx=\"160\" cy=\"70\" r=\"10\" class=\"as-svg__ink\"/><circle cx=\"196\" cy=\"58\" r=\"8\" class=\"as-svg__soft\"/><circle cx=\"196\" cy=\"58\" r=\"8\" class=\"as-svg__ink\"/><circle cx=\"230\" cy=\"76\" r=\"12\" class=\"as-svg__fill\"/><circle cx=\"230\" cy=\"76\" r=\"12\" class=\"as-svg__ink\"/><circle cx=\"268\" cy=\"60\" r=\"9\" class=\"as-svg__soft\"/><circle cx=\"268\" cy=\"60\" r=\"9\" class=\"as-svg__ink\"/><circle cx=\"176\" cy=\"108\" r=\"9\" class=\"as-svg__soft\"/><circle cx=\"176\" cy=\"108\" r=\"9\" class=\"as-svg__ink\"/><circle cx=\"214\" cy=\"116\" r=\"11\" class=\"as-svg__fill\"/><circle cx=\"214\" cy=\"116\" r=\"11\" class=\"as-svg__ink\"/><circle cx=\"254\" cy=\"104\" r=\"8\" class=\"as-svg__soft\"/><circle cx=\"254\" cy=\"104\" r=\"8\" class=\"as-svg__ink\"/><circle cx=\"288\" cy=\"118\" r=\"10\" class=\"as-svg__fill\"/><circle cx=\"288\" cy=\"118\" r=\"10\" class=\"as-svg__ink\"/><circle cx=\"196\" cy=\"146\" r=\"8\" class=\"as-svg__fill\"/><circle cx=\"196\" cy=\"146\" r=\"8\" class=\"as-svg__ink\"/><circle cx=\"244\" cy=\"146\" r=\"9\" class=\"as-svg__soft\"/><circle cx=\"244\" cy=\"146\" r=\"9\" class=\"as-svg__ink\"/><text x=\"224\" y=\"30\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">cientos de sabores</text><text x=\"160\" y=\"186\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">cada alimento, su propio conjunto</text></svg>"
+    },
+    {
+      "id": "c6",
+      "tipo": "pregunta",
+      "pregunta": "¿En qué se diferencia la caramelización de la reacción de Maillard?",
+      "correctaId": "b",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Son exactamente lo mismo",
+          "retro": "No: se parecen, pero la caramelización ocurre solo con azúcares."
+        },
+        {
+          "id": "b",
+          "texto": "La caramelización ocurre solo con azúcares; la de Maillard junta azúcares y proteínas",
+          "retro": "¡Así es! Ambas doran los alimentos, pero son reacciones distintas."
+        },
+        {
+          "id": "c",
+          "texto": "La caramelización ocurre sin calor",
+          "retro": "No: también necesita calor. La diferencia es que ocurre solo con azúcares."
+        }
+      ],
+      "fuenteIds": [
+        "kstate-maillard"
+      ]
+    },
+    {
+      "id": "c7",
+      "tipo": "revelar",
+      "titulo": "¿Por qué se llama así?",
+      "texto": "El nombre de esta reacción viene de una persona. ¿De quién?",
+      "revelado": "Del químico francés Louis Camille Maillard.",
+      "fuenteIds": [
+        "illinois-maillard"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Un matraz de laboratorio con la etiqueta del químico francés Maillard, que da nombre a la reacción</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><path d=\"M140 30 L180 30 L180 40 L174 40 L174 82 L214 150 C220 162 212 170 200 170 L120 170 C108 170 100 162 106 150 L146 82 L146 40 L140 40 Z\" class=\"as-svg__soft\"/><path d=\"M140 30 L180 30 L180 40 L174 40 L174 82 L214 150 C220 162 212 170 200 170 L120 170 C108 170 100 162 106 150 L146 82 L146 40 L140 40 Z\" class=\"as-svg__ink\"/><path d=\"M126 132 L194 132 L208 156 C212 164 206 168 198 168 L122 168 C114 168 108 164 112 156 Z\" class=\"as-svg__fill\"/><text x=\"160\" y=\"194\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">Louis Camille Maillard, químico francés</text></svg>"
+    },
+    {
+      "id": "c8",
+      "tipo": "dato",
+      "texto": "La misma reacción que dora el pan da su color a otros alimentos, como el café, el chocolate y el jarabe de arce.",
+      "fuenteIds": [
+        "kstate-maillard",
+        "illinois-maillard"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>La misma reacción que dora el pan da color al café, al chocolate y al jarabe de arce</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><rect x=\"30\" y=\"70\" width=\"60\" height=\"60\" rx=\"6\" class=\"as-svg__fill\"/><rect x=\"30\" y=\"70\" width=\"60\" height=\"60\" rx=\"6\" class=\"as-svg__ink\"/><path d=\"M90 86 C108 86 108 114 90 114\" class=\"as-svg__ink\" stroke-width=\"3\"/><text x=\"60\" y=\"160\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">café</text><rect x=\"130\" y=\"66\" width=\"60\" height=\"70\" rx=\"4\" class=\"as-svg__fill\"/><rect x=\"130\" y=\"66\" width=\"60\" height=\"70\" rx=\"4\" class=\"as-svg__ink\"/><line x1=\"130\" y1=\"89\" x2=\"190\" y2=\"89\" class=\"as-svg__ink\" /><line x1=\"130\" y1=\"112\" x2=\"190\" y2=\"112\" class=\"as-svg__ink\" /><line x1=\"160\" y1=\"66\" x2=\"160\" y2=\"136\" class=\"as-svg__ink\" /><text x=\"160\" y=\"160\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">chocolate</text><path d=\"M246 136 L246 82 L256 70 L256 54 L270 54 L270 70 L280 82 L280 136 Z\" class=\"as-svg__fill\"/><path d=\"M246 136 L246 82 L256 70 L256 54 L270 54 L270 70 L280 82 L280 136 Z\" class=\"as-svg__ink\"/><text x=\"263\" y=\"160\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">jarabe</text><text x=\"263\" y=\"178\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">de arce</text><text x=\"160\" y=\"34\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">la misma reacción</text></svg>"
+    }
+  ],
+  "resumen": {
+    "titulo": "El pan tostado",
+    "puntos": [
+      "Al calentar el pan, sus proteínas y azúcares reaccionan: es la reacción de Maillard.",
+      "En general empieza por sobre los 140 °C y depende del calor, la humedad y el tiempo.",
+      "Produce el color café y cientos de compuestos de sabor."
+    ]
+  },
+  "fuentes": [
+    {
+      "id": "illinois-maillard",
+      "entidad": "Illinois Extension (University of Illinois)",
+      "titulo": "Maillard reactions change the tastes of your food",
+      "url": "https://extension.illinois.edu/blogs/simply-nutritious-quick-and-delicious/2021-11-19-maillard-reactions-change-tastes-your-food",
+      "ubicacion": "Texto principal",
+      "afirmaciones": [
+        "La reacción de Maillard convierte el pan en tostada y tuesta el café",
+        "Lleva el nombre del químico francés Louis Camille Maillard",
+        "Ocurre cuando se calientan las proteínas y los azúcares de los alimentos, y produce un color café y un sabor característico",
+        "La reacción depende del calor, la humedad y el tiempo",
+        "Una papa asada, con calor seco y alta temperatura que evapora el agua, tiene reacción de Maillard; una papa hervida o al vapor no, por el menor tiempo, la menor temperatura y el alto nivel de agua"
+      ],
+      "respalda": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c7",
+        "c8"
+      ],
+      "consultadaEl": "2026-11-25"
+    },
+    {
+      "id": "kstate-maillard",
+      "entidad": "Kansas State University, K-State Research and Extension",
+      "titulo": "The Maillard Reaction",
+      "url": "https://www.k-state.edu/news/wild-west-district/articles/2022/08/the-maillard-reaction.html",
+      "ubicacion": "Texto principal",
+      "afirmaciones": [
+        "El dorado, o reacción de Maillard, crea sabor y cambia el color de los alimentos",
+        "En general comienza recién por sobre los 140 °C (285 °F)",
+        "Es una reacción química entre un aminoácido y un azúcar reductor, que suele requerir calor",
+        "Se crean cientos de compuestos de sabor distintos; cada tipo de alimento tiene su propio conjunto",
+        "Es responsable del dorado del pan al tostarlo y del color del café, el chocolate, la cerveza y el jarabe de arce",
+        "No debe confundirse con la caramelización, que ocurre con azúcares"
+      ],
+      "respalda": [
+        "c2",
+        "c3",
+        "c5",
+        "c6",
+        "c8"
+      ],
+      "consultadaEl": "2026-11-25"
+    }
+  ],
+  "controlEditorial": {
+    "estado": "borrador",
+    "revisadoPor": null,
+    "fechaRevision": null
+  }
+}

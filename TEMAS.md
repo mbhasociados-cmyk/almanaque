@@ -42,13 +42,13 @@ Una lección por día. Al publicar un tema, márcalo como [x] y anota id y fecha
 - [x] 29-11 ¿Qué hacen las plantas con la luz del Sol? — plantas-luz r1 (lote 7)
 - [x] 30-11 ¿Cómo se mantiene un avión en el aire? — avion-vuela r1 (lote 7)
 - [x] 01-12 ¿Por qué las hojas cambian de color en otoño? — hojas-otono r1 (lote 7)
-- [ ] ¿Cómo funciona un termo?
-- [ ] ¿Qué es un tsunami y por qué se evacúa hacia zonas altas?
-- [ ] ¿Por qué florece a veces el desierto de Atacama?
-- [ ] ¿Cómo calienta la comida un horno microondas?
-- [ ] ¿Por qué el pan tostado se pone café?
-- [ ] ¿Por qué se produce el eco?
-- [ ] ¿Qué distingue la obra de Violeta Parra?
+- [x] 02-12 ¿Cómo funciona un termo? — termo-funciona r1 (lote 8)
+- [x] 03-12 ¿Qué es un tsunami y por qué se evacúa hacia zonas altas? — tsunami-evacuar r1 (lote 8)
+- [x] 04-12 ¿Por qué florece a veces el desierto de Atacama? — desierto-florido r1 (lote 8)
+- [x] 05-12 ¿Cómo calienta la comida un horno microondas? — microondas-calienta r1 (lote 8)
+- [x] 06-12 ¿Por qué el pan tostado se pone café? — pan-tostado r1 (lote 8)
+- [x] 07-12 ¿Por qué se produce el eco? — eco-sonido r1 (lote 8)
+- [x] 08-12 ¿Qué distingue la obra de Violeta Parra? — violeta-parra r1 (lote 8)
 - [ ] ¿Cómo se calcula el IVA de una boleta?
 - [ ] ¿Cómo ayuda la Cruz del Sur a encontrar el sur?
 - [ ] ¿Cómo funciona una ampolleta LED?
@@ -59,6 +59,14 @@ Una lección por día. Al publicar un tema, márcalo como [x] y anota id y fecha
 - [ ] ¿Cómo funcionan los audífonos con cancelación de ruido?
 - [ ] ¿Qué distingue la poesía de Pablo Neruda?
 - [ ] ¿Por qué los copos de nieve tienen seis puntas?
+- [ ] ¿Por qué la sal derrite el hielo de los caminos?
+- [ ] ¿Cómo funciona un refrigerador?
+- [ ] ¿Qué es un eclipse de Sol?
+- [ ] ¿Cómo funciona un seguro?
+- [ ] ¿Cómo se forman las olas del mar?
+- [ ] ¿Por qué los gatos ven en la oscuridad?
+- [ ] ¿Cómo se fabrica el vidrio?
+- [ ] ¿Qué fue la Expedición Libertadora del Perú?
 
 Cuando queden menos de 14 temas pendientes, la producción agrega nuevos temas cotidianos de cualquier disciplina, sin repetir los ya publicados, y los anota aquí.
 
@@ -67,3 +75,5 @@ Depurado el 28-10-2026: se quitaron "¿Cómo sostiene peso un arco de piedra?" (
 Ampliado el 11-11-2026 (lote 6): se agregaron ocho temas nuevos porque quedaban menos de 14 pendientes.
 
 Ampliado el 18-11-2026 (lote 7): se agregaron ocho temas nuevos porque quedaban menos de 14 pendientes.
+
+Ampliado el 25-11-2026 (lote 8): se agregaron ocho temas nuevos porque quedaban menos de 14 pendientes.

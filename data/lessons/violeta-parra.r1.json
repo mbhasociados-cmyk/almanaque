@@ -1,0 +1,195 @@
+{
+  "schemaVersion": "2.0",
+  "id": "violeta-parra",
+  "revision": 1,
+  "idioma": "es-CL",
+  "disciplina": "Arte y cultura",
+  "familia": "arte",
+  "titulo": "¿Qué distingue la obra de Violeta Parra?",
+  "subtitulo": "Música, poesía, recopilación y arpilleras: una artista de muchas vetas.",
+  "minutosEstimados": 5,
+  "tarjetas": [
+    {
+      "id": "c1",
+      "tipo": "portada",
+      "titulo": "¿Qué distingue la obra de Violeta Parra?",
+      "texto": "Violeta Parra (1917-1967) es un referente de la música popular chilena para el mundo.",
+      "fuenteIds": [
+        "mc-violeta"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Una guitarra y notas musicales: referente de la música popular chilena para el mundo</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><path d=\"M90 83.0 C109.8 83.0 109.8 102.8 102.6 110 C117.0 117.2 117.0 149.6 90 149.6 C63.0 149.6 63.0 117.2 77.4 110 C70.2 102.8 70.2 83.0 90 83.0 Z\" class=\"as-svg__warm\"/><path d=\"M90 83.0 C109.8 83.0 109.8 102.8 102.6 110 C117.0 117.2 117.0 149.6 90 149.6 C63.0 149.6 63.0 117.2 77.4 110 C70.2 102.8 70.2 83.0 90 83.0 Z\" class=\"as-svg__ink\"/><circle cx=\"90\" cy=\"122.6\" r=\"7.2\" class=\"as-svg__ink\"/><rect x=\"86.4\" y=\"27.200000000000003\" width=\"7.2\" height=\"57.6\" rx=\"2\" class=\"as-svg__fill\"/><rect x=\"86.4\" y=\"27.200000000000003\" width=\"7.2\" height=\"57.6\" rx=\"2\" class=\"as-svg__ink\"/><line x1=\"90\" y1=\"29\" x2=\"90\" y2=\"140.6\" class=\"as-svg__ink\" /><ellipse cx=\"170\" cy=\"60\" rx=\"6\" ry=\"4.5\" class=\"as-svg__label\"/><line x1=\"176\" y1=\"60\" x2=\"176\" y2=\"38\" class=\"as-svg__ink\" stroke-width=\"2\"/><line x1=\"176\" y1=\"38\" x2=\"184\" y2=\"44\" class=\"as-svg__ink\" stroke-width=\"2\"/><ellipse cx=\"200\" cy=\"44\" rx=\"6\" ry=\"4.5\" class=\"as-svg__label\"/><line x1=\"206\" y1=\"44\" x2=\"206\" y2=\"22\" class=\"as-svg__ink\" stroke-width=\"2\"/><line x1=\"206\" y1=\"22\" x2=\"214\" y2=\"28\" class=\"as-svg__ink\" stroke-width=\"2\"/><ellipse cx=\"230\" cy=\"64\" rx=\"6\" ry=\"4.5\" class=\"as-svg__label\"/><line x1=\"236\" y1=\"64\" x2=\"236\" y2=\"42\" class=\"as-svg__ink\" stroke-width=\"2\"/><line x1=\"236\" y1=\"42\" x2=\"244\" y2=\"48\" class=\"as-svg__ink\" stroke-width=\"2\"/><text x=\"232\" y=\"120\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">música popular</text><text x=\"232\" y=\"140\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">chilena</text><text x=\"232\" y=\"172\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">para el mundo</text></svg>"
+    },
+    {
+      "id": "c2",
+      "tipo": "idea",
+      "titulo": "Muchas artes a la vez",
+      "texto": "Su talento tomó muchas formas: fue artista de radio, compositora, recopiladora folclórica, artista plástica y poeta.",
+      "fuenteIds": [
+        "mc-violeta"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Cinco facetas de su obra: artista de radio, compositora, recopiladora folclórica, artista plástica y poeta</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><rect x=\"20\" y=\"30\" width=\"50\" height=\"34\" rx=\"6\" class=\"as-svg__warm\"/><rect x=\"20\" y=\"30\" width=\"50\" height=\"34\" rx=\"6\" class=\"as-svg__ink\"/><circle cx=\"36\" cy=\"47\" r=\"8\" class=\"as-svg__soft\"/><circle cx=\"36\" cy=\"47\" r=\"8\" class=\"as-svg__ink\"/><line x1=\"52\" y1=\"40\" x2=\"64\" y2=\"40\" class=\"as-svg__ink\" /><line x1=\"52\" y1=\"50\" x2=\"64\" y2=\"50\" class=\"as-svg__ink\" /><text x=\"45\" y=\"84\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">radio</text><ellipse cx=\"146\" cy=\"56\" rx=\"6\" ry=\"4.5\" class=\"as-svg__label\"/><line x1=\"152\" y1=\"56\" x2=\"152\" y2=\"34\" class=\"as-svg__ink\" stroke-width=\"2\"/><line x1=\"152\" y1=\"34\" x2=\"160\" y2=\"40\" class=\"as-svg__ink\" stroke-width=\"2\"/><ellipse cx=\"170\" cy=\"46\" rx=\"6\" ry=\"4.5\" class=\"as-svg__label\"/><line x1=\"176\" y1=\"46\" x2=\"176\" y2=\"24\" class=\"as-svg__ink\" stroke-width=\"2\"/><line x1=\"176\" y1=\"24\" x2=\"184\" y2=\"30\" class=\"as-svg__ink\" stroke-width=\"2\"/><text x=\"160\" y=\"84\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">compositora</text><rect x=\"244\" y=\"26\" width=\"40\" height=\"40\" rx=\"4\" class=\"as-svg__soft\"/><rect x=\"244\" y=\"26\" width=\"40\" height=\"40\" rx=\"4\" class=\"as-svg__ink\"/><line x1=\"252\" y1=\"38\" x2=\"276\" y2=\"38\" class=\"as-svg__ink\" /><line x1=\"252\" y1=\"48\" x2=\"276\" y2=\"48\" class=\"as-svg__ink\" /><line x1=\"252\" y1=\"58\" x2=\"270\" y2=\"58\" class=\"as-svg__ink\" /><text x=\"264\" y=\"84\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">recopiladora</text><rect x=\"46\" y=\"104\" width=\"64\" height=\"46\" rx=\"4\" class=\"as-svg__soft\"/><rect x=\"46\" y=\"104\" width=\"64\" height=\"46\" rx=\"4\" class=\"as-svg__ink\"/><rect x=\"52\" y=\"110\" width=\"52\" height=\"34\" rx=\"2\" class=\"as-svg__ink\" stroke-dasharray=\"3 3\"/><circle cx=\"93.4\" cy=\"121.8\" r=\"5.8\" class=\"as-svg__sun\"/><circle cx=\"93.4\" cy=\"121.8\" r=\"5.8\" class=\"as-svg__ink\"/><line x1=\"103.2\" y1=\"121.8\" x2=\"110.2\" y2=\"121.8\" class=\"as-svg__ink\" /><line x1=\"100.3\" y1=\"128.7\" x2=\"105.3\" y2=\"133.7\" class=\"as-svg__ink\" /><line x1=\"93.4\" y1=\"131.6\" x2=\"93.4\" y2=\"138.6\" class=\"as-svg__ink\" /><line x1=\"86.5\" y1=\"128.7\" x2=\"81.5\" y2=\"133.7\" class=\"as-svg__ink\" /><line x1=\"83.6\" y1=\"121.8\" x2=\"76.6\" y2=\"121.8\" class=\"as-svg__ink\" /><line x1=\"86.5\" y1=\"114.9\" x2=\"81.5\" y2=\"109.9\" class=\"as-svg__ink\" /><line x1=\"93.4\" y1=\"112\" x2=\"93.4\" y2=\"105\" class=\"as-svg__ink\" /><line x1=\"100.3\" y1=\"114.9\" x2=\"105.3\" y2=\"109.9\" class=\"as-svg__ink\" /><line x1=\"61.4\" y1=\"129.8\" x2=\"61.4\" y2=\"141.3\" class=\"as-svg__ink\" stroke-width=\"2\"/><circle cx=\"66.5\" cy=\"124.7\" r=\"3.8\" class=\"as-svg__fill\"/><circle cx=\"63\" cy=\"129.6\" r=\"3.8\" class=\"as-svg__fill\"/><circle cx=\"57.3\" cy=\"127.7\" r=\"3.8\" class=\"as-svg__fill\"/><circle cx=\"57.3\" cy=\"121.7\" r=\"3.8\" class=\"as-svg__fill\"/><circle cx=\"63\" cy=\"119.8\" r=\"3.8\" class=\"as-svg__fill\"/><circle cx=\"61.4\" cy=\"124.7\" r=\"2.5\" class=\"as-svg__sun\"/><line x1=\"74.8\" y1=\"131.6\" x2=\"74.8\" y2=\"140.8\" class=\"as-svg__ink\" stroke-width=\"2\"/><circle cx=\"79.4\" cy=\"127\" r=\"3.4\" class=\"as-svg__fill\"/><circle cx=\"76.2\" cy=\"131.4\" r=\"3.4\" class=\"as-svg__fill\"/><circle cx=\"71.1\" cy=\"129.7\" r=\"3.4\" class=\"as-svg__fill\"/><circle cx=\"71.1\" cy=\"124.3\" r=\"3.4\" class=\"as-svg__fill\"/><circle cx=\"76.2\" cy=\"122.6\" r=\"3.4\" class=\"as-svg__fill\"/><circle cx=\"74.8\" cy=\"127.0\" r=\"2.3\" class=\"as-svg__sun\"/><text x=\"78\" y=\"174\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">artista plástica</text><line x1=\"210\" y1=\"150\" x2=\"250\" y2=\"106\" class=\"as-svg__ink\" stroke-width=\"3\"/><path d=\"M250 106 L262 98 L256 112 Z\" class=\"as-svg__fill\"/><text x=\"232\" y=\"174\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">poeta</text></svg>"
+    },
+    {
+      "id": "c3",
+      "tipo": "idea",
+      "titulo": "Recopiladora",
+      "texto": "Desde alrededor de 1953 recorrió poblaciones y campos cercanos a Santiago para recopilar la cultura popular chilena. Su meta era recopilarla y enseñarla al resto del mundo.",
+      "fuenteIds": [
+        "mc-viajes"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Un camino por campos y poblaciones cercanas a Santiago, con un cuaderno: recopilar la cultura popular desde cerca de 1953 para enseñarla al mundo</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"violeta-parra-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><path d=\"M0 140 C60 120 100 150 160 132 C220 116 260 140 320 126 L320 200 L0 200 Z\" class=\"as-svg__warm\"/><path d=\"M0 140 C60 120 100 150 160 132 C220 116 260 140 320 126 L320 200 L0 200 Z\" class=\"as-svg__ink\"/><path d=\"M20 180 C80 160 120 176 170 160 C220 146 260 160 300 150\" class=\"as-svg__ink\" stroke-dasharray=\"6 5\"/><rect x=\"40\" y=\"112\" width=\"24\" height=\"20\" rx=\"2\" class=\"as-svg__soft\"/><rect x=\"40\" y=\"112\" width=\"24\" height=\"20\" rx=\"2\" class=\"as-svg__ink\"/><rect x=\"70\" y=\"118\" width=\"18\" height=\"14\" rx=\"2\" class=\"as-svg__soft\"/><rect x=\"70\" y=\"118\" width=\"18\" height=\"14\" rx=\"2\" class=\"as-svg__ink\"/><line x1=\"240\" y1=\"113\" x2=\"240\" y2=\"125\" class=\"as-svg__ink\" stroke-width=\"2\"/><circle cx=\"245\" cy=\"108\" r=\"3.8\" class=\"as-svg__fill\"/><circle cx=\"241.5\" cy=\"112.8\" r=\"3.8\" class=\"as-svg__fill\"/><circle cx=\"236\" cy=\"110.9\" r=\"3.8\" class=\"as-svg__fill\"/><circle cx=\"236\" cy=\"105.1\" r=\"3.8\" class=\"as-svg__fill\"/><circle cx=\"241.5\" cy=\"103.2\" r=\"3.8\" class=\"as-svg__fill\"/><circle cx=\"240\" cy=\"108\" r=\"2.5\" class=\"as-svg__sun\"/><line x1=\"262\" y1=\"117\" x2=\"262\" y2=\"127\" class=\"as-svg__ink\" stroke-width=\"2\"/><circle cx=\"267\" cy=\"112\" r=\"3.8\" class=\"as-svg__fill\"/><circle cx=\"263.5\" cy=\"116.8\" r=\"3.8\" class=\"as-svg__fill\"/><circle cx=\"258\" cy=\"114.9\" r=\"3.8\" class=\"as-svg__fill\"/><circle cx=\"258\" cy=\"109.1\" r=\"3.8\" class=\"as-svg__fill\"/><circle cx=\"263.5\" cy=\"107.2\" r=\"3.8\" class=\"as-svg__fill\"/><circle cx=\"262\" cy=\"112\" r=\"2.5\" class=\"as-svg__sun\"/><rect x=\"140\" y=\"30\" width=\"56\" height=\"44\" rx=\"4\" class=\"as-svg__soft\"/><rect x=\"140\" y=\"30\" width=\"56\" height=\"44\" rx=\"4\" class=\"as-svg__ink\"/><line x1=\"150\" y1=\"44\" x2=\"186\" y2=\"44\" class=\"as-svg__ink\" /><line x1=\"150\" y1=\"54\" x2=\"186\" y2=\"54\" class=\"as-svg__ink\" /><line x1=\"150\" y1=\"64\" x2=\"176\" y2=\"64\" class=\"as-svg__ink\" /><text x=\"168\" y=\"96\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">recopilar</text><text x=\"54\" y=\"30\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">desde 1953</text><text x=\"270\" y=\"30\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">al mundo</text><line x1=\"206\" y1=\"50\" x2=\"248\" y2=\"40\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"2\" marker-end=\"url(#violeta-parra-ah)\"/></svg>"
+    },
+    {
+      "id": "c4",
+      "tipo": "pregunta",
+      "pregunta": "En 1958, mientras trabajaba en Concepción, Violeta Parra fundó una institución. ¿Cuál?",
+      "correctaId": "a",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "El Museo Nacional del Arte Folclórico Chileno",
+          "retro": "¡Exacto! Lo fundó el 22 de enero de 1958, cuando la universidad local la contrató para recopilar canciones y costumbres de la zona."
+        },
+        {
+          "id": "b",
+          "texto": "La primera radio de Chile",
+          "retro": "No: fundó el Museo Nacional del Arte Folclórico Chileno."
+        },
+        {
+          "id": "c",
+          "texto": "Un conservatorio de música clásica",
+          "retro": "No: fundó el Museo Nacional del Arte Folclórico Chileno."
+        }
+      ],
+      "fuenteIds": [
+        "mc-viajes"
+      ]
+    },
+    {
+      "id": "c5",
+      "tipo": "idea",
+      "titulo": "Arpilleras, greda y alambre",
+      "texto": "De niña ayudaba a su madre costurera, y los géneros, lanas e hilos de colores le abrieron un mundo. Más tarde creó arpilleras bordadas y figuras de greda y de alambre.",
+      "fuenteIds": [
+        "mc-plastica"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Una arpillera bordada, una figura de alambre y una pieza de greda: sus otras artes</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><rect x=\"20\" y=\"40\" width=\"120\" height=\"90\" rx=\"4\" class=\"as-svg__soft\"/><rect x=\"20\" y=\"40\" width=\"120\" height=\"90\" rx=\"4\" class=\"as-svg__ink\"/><rect x=\"26\" y=\"46\" width=\"108\" height=\"78\" rx=\"2\" class=\"as-svg__ink\" stroke-dasharray=\"3 3\"/><circle cx=\"108.8\" cy=\"67.0\" r=\"7\" class=\"as-svg__sun\"/><circle cx=\"108.8\" cy=\"67.0\" r=\"7\" class=\"as-svg__ink\"/><line x1=\"119.8\" y1=\"67\" x2=\"126.8\" y2=\"67\" class=\"as-svg__ink\" /><line x1=\"116.6\" y1=\"74.8\" x2=\"121.5\" y2=\"79.7\" class=\"as-svg__ink\" /><line x1=\"108.8\" y1=\"78\" x2=\"108.8\" y2=\"85\" class=\"as-svg__ink\" /><line x1=\"101\" y1=\"74.8\" x2=\"96.1\" y2=\"79.7\" class=\"as-svg__ink\" /><line x1=\"97.8\" y1=\"67\" x2=\"90.8\" y2=\"67\" class=\"as-svg__ink\" /><line x1=\"101\" y1=\"59.2\" x2=\"96.1\" y2=\"54.3\" class=\"as-svg__ink\" /><line x1=\"108.8\" y1=\"56\" x2=\"108.8\" y2=\"49\" class=\"as-svg__ink\" /><line x1=\"116.6\" y1=\"59.2\" x2=\"121.5\" y2=\"54.3\" class=\"as-svg__ink\" /><line x1=\"48.8\" y1=\"86.5\" x2=\"48.8\" y2=\"109\" class=\"as-svg__ink\" stroke-width=\"2\"/><circle cx=\"54.8\" cy=\"80.5\" r=\"4.5\" class=\"as-svg__fill\"/><circle cx=\"50.7\" cy=\"86.2\" r=\"4.5\" class=\"as-svg__fill\"/><circle cx=\"43.9\" cy=\"84\" r=\"4.5\" class=\"as-svg__fill\"/><circle cx=\"43.9\" cy=\"77\" r=\"4.5\" class=\"as-svg__fill\"/><circle cx=\"50.7\" cy=\"74.8\" r=\"4.5\" class=\"as-svg__fill\"/><circle cx=\"48.8\" cy=\"80.5\" r=\"3\" class=\"as-svg__sun\"/><line x1=\"74\" y1=\"90\" x2=\"74\" y2=\"108\" class=\"as-svg__ink\" stroke-width=\"2\"/><circle cx=\"79\" cy=\"85\" r=\"3.8\" class=\"as-svg__fill\"/><circle cx=\"75.5\" cy=\"89.8\" r=\"3.8\" class=\"as-svg__fill\"/><circle cx=\"70\" cy=\"87.9\" r=\"3.8\" class=\"as-svg__fill\"/><circle cx=\"70\" cy=\"82.1\" r=\"3.8\" class=\"as-svg__fill\"/><circle cx=\"75.5\" cy=\"80.2\" r=\"3.8\" class=\"as-svg__fill\"/><circle cx=\"74.0\" cy=\"85.0\" r=\"2.5\" class=\"as-svg__sun\"/><text x=\"80\" y=\"156\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">arpillera</text><path d=\"M190 110 L190 70 M190 80 L174 96 M190 80 L206 96 M190 110 L178 136 M190 110 L202 136\" class=\"as-svg__ink\" stroke-width=\"2.5\"/><circle cx=\"190\" cy=\"60\" r=\"9\" class=\"as-svg__ink\" stroke-width=\"2.5\"/><text x=\"190\" y=\"156\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">alambre</text><path d=\"M250 136 C236 136 232 110 244 96 L240 82 L276 82 L272 96 C284 110 280 136 266 136 Z\" class=\"as-svg__fill\"/><path d=\"M250 136 C236 136 232 110 244 96 L240 82 L276 82 L272 96 C284 110 280 136 266 136 Z\" class=\"as-svg__ink\"/><text x=\"258\" y=\"156\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">greda</text><text x=\"160\" y=\"186\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">géneros, lanas e hilos de colores</text></svg>"
+    },
+    {
+      "id": "c6",
+      "tipo": "pregunta",
+      "pregunta": "En 1964, Violeta Parra expuso sus arpilleras y esculturas en París. ¿Dónde?",
+      "correctaId": "c",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "En una feria callejera junto al río Sena",
+          "retro": "No: expuso en el Pabellón Marsan del Museo de Artes Decorativas del Louvre."
+        },
+        {
+          "id": "b",
+          "texto": "En la Torre Eiffel",
+          "retro": "No: expuso en el Pabellón Marsan del Museo de Artes Decorativas del Louvre."
+        },
+        {
+          "id": "c",
+          "texto": "En el Museo de Artes Decorativas del Louvre",
+          "retro": "¡Así es! La muestra estuvo del 18 de abril al 11 de mayo de 1964."
+        }
+      ],
+      "fuenteIds": [
+        "mc-plastica"
+      ]
+    },
+    {
+      "id": "c7",
+      "tipo": "revelar",
+      "titulo": "Una primera vez",
+      "texto": "¿Qué tuvo de especial esa exposición en el Louvre?",
+      "revelado": "Fue la primera vez que un artista chileno lo conseguía, y el arte popular latinoamericano ocupó el mismo espacio que las obras clásicas.",
+      "fuenteIds": [
+        "mc-plastica"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Una sala de museo en París, 1964, con arpilleras colgadas junto a obras clásicas: la primera vez de un artista chileno</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><path d=\"M40 70 L160 30 L280 70 Z\" class=\"as-svg__warm\"/><path d=\"M40 70 L160 30 L280 70 Z\" class=\"as-svg__ink\"/><rect x=\"40\" y=\"70\" width=\"240\" height=\"90\" rx=\"0\" class=\"as-svg__soft\"/><rect x=\"40\" y=\"70\" width=\"240\" height=\"90\" rx=\"0\" class=\"as-svg__ink\"/><rect x=\"60\" y=\"84\" width=\"70\" height=\"52\" rx=\"4\" class=\"as-svg__soft\"/><rect x=\"60\" y=\"84\" width=\"70\" height=\"52\" rx=\"4\" class=\"as-svg__ink\"/><rect x=\"66\" y=\"90\" width=\"58\" height=\"40\" rx=\"2\" class=\"as-svg__ink\" stroke-dasharray=\"3 3\"/><circle cx=\"111.8\" cy=\"102.5\" r=\"6.5\" class=\"as-svg__sun\"/><circle cx=\"111.8\" cy=\"102.5\" r=\"6.5\" class=\"as-svg__ink\"/><line x1=\"122.3\" y1=\"102.5\" x2=\"129.3\" y2=\"102.5\" class=\"as-svg__ink\" /><line x1=\"119.2\" y1=\"109.9\" x2=\"124.2\" y2=\"114.9\" class=\"as-svg__ink\" /><line x1=\"111.8\" y1=\"113\" x2=\"111.8\" y2=\"120\" class=\"as-svg__ink\" /><line x1=\"104.4\" y1=\"109.9\" x2=\"99.4\" y2=\"114.9\" class=\"as-svg__ink\" /><line x1=\"101.3\" y1=\"102.5\" x2=\"94.3\" y2=\"102.5\" class=\"as-svg__ink\" /><line x1=\"104.4\" y1=\"95.1\" x2=\"99.4\" y2=\"90.1\" class=\"as-svg__ink\" /><line x1=\"111.8\" y1=\"92\" x2=\"111.8\" y2=\"85\" class=\"as-svg__ink\" /><line x1=\"119.2\" y1=\"95.1\" x2=\"124.2\" y2=\"90.1\" class=\"as-svg__ink\" /><line x1=\"76.8\" y1=\"113.2\" x2=\"76.8\" y2=\"126.2\" class=\"as-svg__ink\" stroke-width=\"2\"/><circle cx=\"82.6\" cy=\"107.4\" r=\"4.3\" class=\"as-svg__fill\"/><circle cx=\"78.6\" cy=\"112.9\" r=\"4.3\" class=\"as-svg__fill\"/><circle cx=\"72.1\" cy=\"110.8\" r=\"4.3\" class=\"as-svg__fill\"/><circle cx=\"72.1\" cy=\"104\" r=\"4.3\" class=\"as-svg__fill\"/><circle cx=\"78.6\" cy=\"101.9\" r=\"4.3\" class=\"as-svg__fill\"/><circle cx=\"76.8\" cy=\"107.4\" r=\"2.9\" class=\"as-svg__sun\"/><line x1=\"91.5\" y1=\"115\" x2=\"91.5\" y2=\"125.4\" class=\"as-svg__ink\" stroke-width=\"2\"/><circle cx=\"96.5\" cy=\"110\" r=\"3.8\" class=\"as-svg__fill\"/><circle cx=\"93\" cy=\"114.8\" r=\"3.8\" class=\"as-svg__fill\"/><circle cx=\"87.5\" cy=\"112.9\" r=\"3.8\" class=\"as-svg__fill\"/><circle cx=\"87.5\" cy=\"107.1\" r=\"3.8\" class=\"as-svg__fill\"/><circle cx=\"93\" cy=\"105.2\" r=\"3.8\" class=\"as-svg__fill\"/><circle cx=\"91.5\" cy=\"110.0\" r=\"2.5\" class=\"as-svg__sun\"/><rect x=\"150\" y=\"84\" width=\"50\" height=\"52\" rx=\"2\" class=\"as-svg__warm\"/><rect x=\"150\" y=\"84\" width=\"50\" height=\"52\" rx=\"2\" class=\"as-svg__ink\"/><rect x=\"220\" y=\"84\" width=\"44\" height=\"52\" rx=\"2\" class=\"as-svg__warm\"/><rect x=\"220\" y=\"84\" width=\"44\" height=\"52\" rx=\"2\" class=\"as-svg__ink\"/><text x=\"160\" y=\"60\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">París, 1964</text><text x=\"160\" y=\"182\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">primera vez: un artista chileno</text></svg>"
+    },
+    {
+      "id": "c8",
+      "tipo": "dato",
+      "texto": "Desde 2008, el Centro Cultural Palacio La Moneda tiene una Sala Violeta Parra, donde se expone una selección de sus arpilleras.",
+      "fuenteIds": [
+        "mc-plastica"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Una sala con arpilleras colgadas: la Sala Violeta Parra, desde 2008</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><rect x=\"20\" y=\"40\" width=\"280\" height=\"110\" rx=\"6\" class=\"as-svg__warm\"/><rect x=\"20\" y=\"40\" width=\"280\" height=\"110\" rx=\"6\" class=\"as-svg__ink\"/><rect x=\"36\" y=\"60\" width=\"74\" height=\"56\" rx=\"4\" class=\"as-svg__soft\"/><rect x=\"36\" y=\"60\" width=\"74\" height=\"56\" rx=\"4\" class=\"as-svg__ink\"/><rect x=\"42\" y=\"66\" width=\"62\" height=\"44\" rx=\"2\" class=\"as-svg__ink\" stroke-dasharray=\"3 3\"/><circle cx=\"90.8\" cy=\"79\" r=\"7\" class=\"as-svg__sun\"/><circle cx=\"90.8\" cy=\"79\" r=\"7\" class=\"as-svg__ink\"/><line x1=\"101.8\" y1=\"79\" x2=\"108.8\" y2=\"79\" class=\"as-svg__ink\" /><line x1=\"98.6\" y1=\"86.8\" x2=\"103.5\" y2=\"91.7\" class=\"as-svg__ink\" /><line x1=\"90.8\" y1=\"90\" x2=\"90.8\" y2=\"97\" class=\"as-svg__ink\" /><line x1=\"83\" y1=\"86.8\" x2=\"78.1\" y2=\"91.7\" class=\"as-svg__ink\" /><line x1=\"79.8\" y1=\"79\" x2=\"72.8\" y2=\"79\" class=\"as-svg__ink\" /><line x1=\"83\" y1=\"71.2\" x2=\"78.1\" y2=\"66.3\" class=\"as-svg__ink\" /><line x1=\"90.8\" y1=\"68\" x2=\"90.8\" y2=\"61\" class=\"as-svg__ink\" /><line x1=\"98.6\" y1=\"71.2\" x2=\"103.5\" y2=\"66.3\" class=\"as-svg__ink\" /><line x1=\"53.8\" y1=\"91.2\" x2=\"53.8\" y2=\"105.2\" class=\"as-svg__ink\" stroke-width=\"2\"/><circle cx=\"59.8\" cy=\"85.2\" r=\"4.5\" class=\"as-svg__fill\"/><circle cx=\"55.7\" cy=\"90.9\" r=\"4.5\" class=\"as-svg__fill\"/><circle cx=\"48.9\" cy=\"88.7\" r=\"4.5\" class=\"as-svg__fill\"/><circle cx=\"48.9\" cy=\"81.7\" r=\"4.5\" class=\"as-svg__fill\"/><circle cx=\"55.7\" cy=\"79.5\" r=\"4.5\" class=\"as-svg__fill\"/><circle cx=\"53.8\" cy=\"85.2\" r=\"3\" class=\"as-svg__sun\"/><line x1=\"69.3\" y1=\"93\" x2=\"69.3\" y2=\"104.2\" class=\"as-svg__ink\" stroke-width=\"2\"/><circle cx=\"74.3\" cy=\"88\" r=\"3.8\" class=\"as-svg__fill\"/><circle cx=\"70.8\" cy=\"92.8\" r=\"3.8\" class=\"as-svg__fill\"/><circle cx=\"65.3\" cy=\"90.9\" r=\"3.8\" class=\"as-svg__fill\"/><circle cx=\"65.3\" cy=\"85.1\" r=\"3.8\" class=\"as-svg__fill\"/><circle cx=\"70.8\" cy=\"83.2\" r=\"3.8\" class=\"as-svg__fill\"/><circle cx=\"69.3\" cy=\"88.0\" r=\"2.5\" class=\"as-svg__sun\"/><rect x=\"124\" y=\"60\" width=\"74\" height=\"56\" rx=\"4\" class=\"as-svg__soft\"/><rect x=\"124\" y=\"60\" width=\"74\" height=\"56\" rx=\"4\" class=\"as-svg__ink\"/><rect x=\"130\" y=\"66\" width=\"62\" height=\"44\" rx=\"2\" class=\"as-svg__ink\" stroke-dasharray=\"3 3\"/><circle cx=\"178.8\" cy=\"79\" r=\"7\" class=\"as-svg__sun\"/><circle cx=\"178.8\" cy=\"79\" r=\"7\" class=\"as-svg__ink\"/><line x1=\"189.8\" y1=\"79\" x2=\"196.8\" y2=\"79\" class=\"as-svg__ink\" /><line x1=\"186.6\" y1=\"86.8\" x2=\"191.5\" y2=\"91.7\" class=\"as-svg__ink\" /><line x1=\"178.8\" y1=\"90\" x2=\"178.8\" y2=\"97\" class=\"as-svg__ink\" /><line x1=\"171\" y1=\"86.8\" x2=\"166.1\" y2=\"91.7\" class=\"as-svg__ink\" /><line x1=\"167.8\" y1=\"79\" x2=\"160.8\" y2=\"79\" class=\"as-svg__ink\" /><line x1=\"171\" y1=\"71.2\" x2=\"166.1\" y2=\"66.3\" class=\"as-svg__ink\" /><line x1=\"178.8\" y1=\"68\" x2=\"178.8\" y2=\"61\" class=\"as-svg__ink\" /><line x1=\"186.6\" y1=\"71.2\" x2=\"191.5\" y2=\"66.3\" class=\"as-svg__ink\" /><line x1=\"141.8\" y1=\"91.2\" x2=\"141.8\" y2=\"105.2\" class=\"as-svg__ink\" stroke-width=\"2\"/><circle cx=\"147.8\" cy=\"85.2\" r=\"4.5\" class=\"as-svg__fill\"/><circle cx=\"143.7\" cy=\"90.9\" r=\"4.5\" class=\"as-svg__fill\"/><circle cx=\"136.9\" cy=\"88.7\" r=\"4.5\" class=\"as-svg__fill\"/><circle cx=\"136.9\" cy=\"81.7\" r=\"4.5\" class=\"as-svg__fill\"/><circle cx=\"143.7\" cy=\"79.5\" r=\"4.5\" class=\"as-svg__fill\"/><circle cx=\"141.8\" cy=\"85.2\" r=\"3\" class=\"as-svg__sun\"/><line x1=\"157.3\" y1=\"93\" x2=\"157.3\" y2=\"104.2\" class=\"as-svg__ink\" stroke-width=\"2\"/><circle cx=\"162.3\" cy=\"88\" r=\"3.8\" class=\"as-svg__fill\"/><circle cx=\"158.8\" cy=\"92.8\" r=\"3.8\" class=\"as-svg__fill\"/><circle cx=\"153.3\" cy=\"90.9\" r=\"3.8\" class=\"as-svg__fill\"/><circle cx=\"153.3\" cy=\"85.1\" r=\"3.8\" class=\"as-svg__fill\"/><circle cx=\"158.8\" cy=\"83.2\" r=\"3.8\" class=\"as-svg__fill\"/><circle cx=\"157.3\" cy=\"88.0\" r=\"2.5\" class=\"as-svg__sun\"/><rect x=\"212\" y=\"60\" width=\"74\" height=\"56\" rx=\"4\" class=\"as-svg__soft\"/><rect x=\"212\" y=\"60\" width=\"74\" height=\"56\" rx=\"4\" class=\"as-svg__ink\"/><rect x=\"218\" y=\"66\" width=\"62\" height=\"44\" rx=\"2\" class=\"as-svg__ink\" stroke-dasharray=\"3 3\"/><circle cx=\"266.8\" cy=\"79\" r=\"7\" class=\"as-svg__sun\"/><circle cx=\"266.8\" cy=\"79\" r=\"7\" class=\"as-svg__ink\"/><line x1=\"277.8\" y1=\"79\" x2=\"284.8\" y2=\"79\" class=\"as-svg__ink\" /><line x1=\"274.6\" y1=\"86.8\" x2=\"279.5\" y2=\"91.7\" class=\"as-svg__ink\" /><line x1=\"266.8\" y1=\"90\" x2=\"266.8\" y2=\"97\" class=\"as-svg__ink\" /><line x1=\"259\" y1=\"86.8\" x2=\"254.1\" y2=\"91.7\" class=\"as-svg__ink\" /><line x1=\"255.8\" y1=\"79\" x2=\"248.8\" y2=\"79\" class=\"as-svg__ink\" /><line x1=\"259\" y1=\"71.2\" x2=\"254.1\" y2=\"66.3\" class=\"as-svg__ink\" /><line x1=\"266.8\" y1=\"68\" x2=\"266.8\" y2=\"61\" class=\"as-svg__ink\" /><line x1=\"274.6\" y1=\"71.2\" x2=\"279.5\" y2=\"66.3\" class=\"as-svg__ink\" /><line x1=\"229.8\" y1=\"91.2\" x2=\"229.8\" y2=\"105.2\" class=\"as-svg__ink\" stroke-width=\"2\"/><circle cx=\"235.8\" cy=\"85.2\" r=\"4.5\" class=\"as-svg__fill\"/><circle cx=\"231.7\" cy=\"90.9\" r=\"4.5\" class=\"as-svg__fill\"/><circle cx=\"224.9\" cy=\"88.7\" r=\"4.5\" class=\"as-svg__fill\"/><circle cx=\"224.9\" cy=\"81.7\" r=\"4.5\" class=\"as-svg__fill\"/><circle cx=\"231.7\" cy=\"79.5\" r=\"4.5\" class=\"as-svg__fill\"/><circle cx=\"229.8\" cy=\"85.2\" r=\"3\" class=\"as-svg__sun\"/><line x1=\"245.3\" y1=\"93\" x2=\"245.3\" y2=\"104.2\" class=\"as-svg__ink\" stroke-width=\"2\"/><circle cx=\"250.3\" cy=\"88\" r=\"3.8\" class=\"as-svg__fill\"/><circle cx=\"246.8\" cy=\"92.8\" r=\"3.8\" class=\"as-svg__fill\"/><circle cx=\"241.3\" cy=\"90.9\" r=\"3.8\" class=\"as-svg__fill\"/><circle cx=\"241.3\" cy=\"85.1\" r=\"3.8\" class=\"as-svg__fill\"/><circle cx=\"246.8\" cy=\"83.2\" r=\"3.8\" class=\"as-svg__fill\"/><circle cx=\"245.3\" cy=\"88.0\" r=\"2.5\" class=\"as-svg__sun\"/><text x=\"160\" y=\"176\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">Sala Violeta Parra</text><text x=\"160\" y=\"196\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">desde 2008</text><text x=\"160\" y=\"30\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">Centro Cultural Palacio La Moneda</text></svg>"
+    }
+  ],
+  "resumen": {
+    "titulo": "Violeta Parra",
+    "puntos": [
+      "Fue compositora, recopiladora folclórica, poeta, artista de radio y artista plástica.",
+      "Recorrió Chile para recopilar la cultura popular y enseñarla al mundo.",
+      "En 1964 expuso sus arpilleras en el Louvre: la primera vez de un artista chileno."
+    ]
+  },
+  "fuentes": [
+    {
+      "id": "mc-violeta",
+      "entidad": "Memoria Chilena, Biblioteca Nacional de Chile",
+      "titulo": "Violeta Parra (1917-1967): presentación",
+      "url": "https://www.memoriachilena.gob.cl/602/w3-article-7683.html",
+      "ubicacion": "Presentación del minisitio",
+      "afirmaciones": [
+        "Violeta Parra (1917-1967) constituye un referente de la música popular chilena para el mundo",
+        "Su veta artística se plasmó en numerosos matices: artista de radio, compositora y recopiladora folclórica, artista plástica, poeta"
+      ],
+      "respalda": [
+        "c1",
+        "c2"
+      ],
+      "consultadaEl": "2026-11-25"
+    },
+    {
+      "id": "mc-viajes",
+      "entidad": "Memoria Chilena, Biblioteca Nacional de Chile",
+      "titulo": "Viajes (minisitio Violeta Parra)",
+      "url": "https://www.memoriachilena.gob.cl/602/w3-article-98205.html",
+      "ubicacion": "Texto completo",
+      "afirmaciones": [
+        "Sus viajes en la edad adulta respondieron a un objetivo claro: recopilar y enseñar la cultura popular chilena al resto del mundo",
+        "Los viajes de recopiladora los inició alrededor de 1953, recorriendo poblaciones y campos aledaños a Santiago",
+        "En 1957 fue contratada por la universidad de Concepción para recopilar canciones y costumbres de la zona",
+        "En ese contexto fundó el Museo Nacional del Arte Folclórico Chileno, el 22 de enero de 1958"
+      ],
+      "respalda": [
+        "c3",
+        "c4"
+      ],
+      "consultadaEl": "2026-11-25"
+    },
+    {
+      "id": "mc-plastica",
+      "entidad": "Memoria Chilena, Biblioteca Nacional de Chile",
+      "titulo": "Artista plástica (minisitio Violeta Parra)",
+      "url": "https://www.memoriachilena.gob.cl/602/w3-article-98198.html",
+      "ubicacion": "Texto completo",
+      "afirmaciones": [
+        "Desarrolló la arpillería y la artesanía en greda y alambre",
+        "Desde niña ayudaba a su madre en sus labores de costurera; el contacto con géneros, lanas e hilos de colores fue una fuente de posibilidades expresivas",
+        "Expuso en París, del 18 de abril al 11 de mayo de 1964, en el Pabellón Marsan del Museo de Artes Decorativas del Louvre, con arpilleras y esculturas en alambre y greda",
+        "Fue la primera vez que un artista chileno obtenía ese merecimiento, y una manifestación artística popular latinoamericana ocupaba el mismo espacio que obras clásicas",
+        "En 2008 se creó en el Centro Cultural Palacio La Moneda la Sala Violeta Parra, donde se expone una selección de sus arpilleras"
+      ],
+      "respalda": [
+        "c5",
+        "c6",
+        "c7",
+        "c8"
+      ],
+      "consultadaEl": "2026-11-25"
+    }
+  ],
+  "controlEditorial": {
+    "estado": "borrador",
+    "revisadoPor": null,
+    "fechaRevision": null
+  }
+}

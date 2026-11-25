@@ -685,6 +685,90 @@
       "estado": "publicado",
       "archivo": "data/lessons/hojas-otono.r1.json",
       "sha256": "5327308ab1efdf9ed3321792265fba8ee6459d0271c11e046e8e1d4081d4061c"
+    },
+    {
+      "id": "termo-funciona",
+      "revision": 1,
+      "schemaVersion": "2.0",
+      "titulo": "¿Cómo funciona un termo?",
+      "disciplina": "Física cotidiana",
+      "familia": "fisica",
+      "minutosEstimados": 5,
+      "estado": "publicado",
+      "archivo": "data/lessons/termo-funciona.r1.json",
+      "sha256": "678348fcc083cd43cb659dba0f8ec4719a99499da6a36402e71a2c5b2d7ec99a"
+    },
+    {
+      "id": "tsunami-evacuar",
+      "revision": 1,
+      "schemaVersion": "2.0",
+      "titulo": "¿Qué es un tsunami y por qué se evacúa hacia zonas altas?",
+      "disciplina": "Geografía",
+      "familia": "geografia",
+      "minutosEstimados": 5,
+      "estado": "publicado",
+      "archivo": "data/lessons/tsunami-evacuar.r1.json",
+      "sha256": "f8f8c6b63b9b350adfabb471c64ee9f0f4c1129930dea0e1f98b3ec99b7868ff"
+    },
+    {
+      "id": "desierto-florido",
+      "revision": 1,
+      "schemaVersion": "2.0",
+      "titulo": "¿Por qué florece a veces el desierto de Atacama?",
+      "disciplina": "Biología",
+      "familia": "biologia",
+      "minutosEstimados": 5,
+      "estado": "publicado",
+      "archivo": "data/lessons/desierto-florido.r1.json",
+      "sha256": "8c4ceb12c854d7f99bb3e88499a93cee772e2d548b7d744bb58cdc4d1a63eb0d"
+    },
+    {
+      "id": "microondas-calienta",
+      "revision": 1,
+      "schemaVersion": "2.0",
+      "titulo": "¿Cómo calienta la comida un horno microondas?",
+      "disciplina": "Tecnología",
+      "familia": "tecnologia",
+      "minutosEstimados": 5,
+      "estado": "publicado",
+      "archivo": "data/lessons/microondas-calienta.r1.json",
+      "sha256": "227ea6941da22f1b8d0d03da83978aea7db36c0cfeb6b190d4fa182c1add2de5"
+    },
+    {
+      "id": "pan-tostado",
+      "revision": 1,
+      "schemaVersion": "2.0",
+      "titulo": "¿Por qué el pan tostado se pone café?",
+      "disciplina": "Química en la cocina",
+      "familia": "cocina",
+      "minutosEstimados": 5,
+      "estado": "publicado",
+      "archivo": "data/lessons/pan-tostado.r1.json",
+      "sha256": "3303b549e4d94a97c46229783d1a16977cff81dfd36346370aa7ecc227d87d5a"
+    },
+    {
+      "id": "eco-sonido",
+      "revision": 1,
+      "schemaVersion": "2.0",
+      "titulo": "¿Por qué se produce el eco?",
+      "disciplina": "Física cotidiana",
+      "familia": "fisica",
+      "minutosEstimados": 5,
+      "estado": "publicado",
+      "archivo": "data/lessons/eco-sonido.r1.json",
+      "sha256": "d698168da89d19a871d1f6ecaba228b8156d701293116fb50529bffde1a58cca"
+    },
+    {
+      "id": "violeta-parra",
+      "revision": 1,
+      "schemaVersion": "2.0",
+      "titulo": "¿Qué distingue la obra de Violeta Parra?",
+      "disciplina": "Arte y cultura",
+      "familia": "arte",
+      "minutosEstimados": 5,
+      "estado": "publicado",
+      "archivo": "data/lessons/violeta-parra.r1.json",
+      "sha256": "13ba014d586ea2f9ee22372b9a79161e41346bdf917a2493dd26e9bf9f636e61"
     }
   ]
 }

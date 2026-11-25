@@ -290,6 +290,48 @@
       "id": "hojas-otono",
       "revision": 1,
       "fecha": "2026-12-01"
+    },
+    {
+      "carpeta": "borradores/lote8",
+      "id": "termo-funciona",
+      "revision": 1,
+      "fecha": "2026-12-02"
+    },
+    {
+      "carpeta": "borradores/lote8",
+      "id": "tsunami-evacuar",
+      "revision": 1,
+      "fecha": "2026-12-03"
+    },
+    {
+      "carpeta": "borradores/lote8",
+      "id": "desierto-florido",
+      "revision": 1,
+      "fecha": "2026-12-04"
+    },
+    {
+      "carpeta": "borradores/lote8",
+      "id": "microondas-calienta",
+      "revision": 1,
+      "fecha": "2026-12-05"
+    },
+    {
+      "carpeta": "borradores/lote8",
+      "id": "pan-tostado",
+      "revision": 1,
+      "fecha": "2026-12-06"
+    },
+    {
+      "carpeta": "borradores/lote8",
+      "id": "eco-sonido",
+      "revision": 1,
+      "fecha": "2026-12-07"
+    },
+    {
+      "carpeta": "borradores/lote8",
+      "id": "violeta-parra",
+      "revision": 1,
+      "fecha": "2026-12-08"
     }
   ]
 }

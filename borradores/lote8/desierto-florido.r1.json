@@ -1,0 +1,167 @@
+{
+  "schemaVersion": "2.0",
+  "id": "desierto-florido",
+  "revision": 1,
+  "idioma": "es-CL",
+  "disciplina": "Biología",
+  "familia": "biologia",
+  "titulo": "¿Por qué florece a veces el desierto de Atacama?",
+  "subtitulo": "Semillas y bulbos que esperan bajo el suelo hasta que llega la lluvia.",
+  "minutosEstimados": 5,
+  "tarjetas": [
+    {
+      "id": "c1",
+      "tipo": "portada",
+      "titulo": "¿Por qué florece a veces el desierto de Atacama?",
+      "texto": "Cada cierto tiempo, el desierto de Atacama, el más árido del mundo, se llena de colores. ¿Cómo es posible?",
+      "fuenteIds": [
+        "gob-florido"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>El desierto, muy árido, cubierto de flores de colores bajo el sol</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><circle cx=\"270\" cy=\"40\" r=\"14\" class=\"as-svg__sun\"/><circle cx=\"270\" cy=\"40\" r=\"14\" class=\"as-svg__ink\"/><line x1=\"288\" y1=\"40\" x2=\"295\" y2=\"40\" class=\"as-svg__ink\" /><line x1=\"282.7\" y1=\"52.7\" x2=\"287.7\" y2=\"57.7\" class=\"as-svg__ink\" /><line x1=\"270\" y1=\"58\" x2=\"270\" y2=\"65\" class=\"as-svg__ink\" /><line x1=\"257.3\" y1=\"52.7\" x2=\"252.3\" y2=\"57.7\" class=\"as-svg__ink\" /><line x1=\"252\" y1=\"40\" x2=\"245\" y2=\"40\" class=\"as-svg__ink\" /><line x1=\"257.3\" y1=\"27.3\" x2=\"252.3\" y2=\"22.3\" class=\"as-svg__ink\" /><line x1=\"270\" y1=\"22\" x2=\"270\" y2=\"15\" class=\"as-svg__ink\" /><line x1=\"282.7\" y1=\"27.3\" x2=\"287.7\" y2=\"22.3\" class=\"as-svg__ink\" /><path d=\"M0 140 C60 110 120 130 170 120 C220 110 270 126 320 116 L320 200 L0 200 Z\" class=\"as-svg__warm\"/><path d=\"M0 140 C60 110 120 130 170 120 C220 110 270 126 320 116 L320 200 L0 200 Z\" class=\"as-svg__ink\"/><line x1=\"40\" y1=\"126\" x2=\"40\" y2=\"148\" class=\"as-svg__ink\" stroke-width=\"2\"/><circle cx=\"46\" cy=\"120\" r=\"4.5\" class=\"as-svg__fill\"/><circle cx=\"41.9\" cy=\"125.7\" r=\"4.5\" class=\"as-svg__fill\"/><circle cx=\"35.1\" cy=\"123.5\" r=\"4.5\" class=\"as-svg__fill\"/><circle cx=\"35.1\" cy=\"116.5\" r=\"4.5\" class=\"as-svg__fill\"/><circle cx=\"41.9\" cy=\"114.3\" r=\"4.5\" class=\"as-svg__fill\"/><circle cx=\"40\" cy=\"120\" r=\"3\" class=\"as-svg__sun\"/><line x1=\"80\" y1=\"142\" x2=\"80\" y2=\"164\" class=\"as-svg__ink\" stroke-width=\"2\"/><circle cx=\"86\" cy=\"136\" r=\"4.5\" class=\"as-svg__soft\"/><circle cx=\"81.9\" cy=\"141.7\" r=\"4.5\" class=\"as-svg__soft\"/><circle cx=\"75.1\" cy=\"139.5\" r=\"4.5\" class=\"as-svg__soft\"/><circle cx=\"75.1\" cy=\"132.5\" r=\"4.5\" class=\"as-svg__soft\"/><circle cx=\"81.9\" cy=\"130.3\" r=\"4.5\" class=\"as-svg__soft\"/><circle cx=\"80\" cy=\"136\" r=\"3\" class=\"as-svg__sun\"/><line x1=\"120\" y1=\"124\" x2=\"120\" y2=\"146\" class=\"as-svg__ink\" stroke-width=\"2\"/><circle cx=\"126\" cy=\"118\" r=\"4.5\" class=\"as-svg__fill\"/><circle cx=\"121.9\" cy=\"123.7\" r=\"4.5\" class=\"as-svg__fill\"/><circle cx=\"115.1\" cy=\"121.5\" r=\"4.5\" class=\"as-svg__fill\"/><circle cx=\"115.1\" cy=\"114.5\" r=\"4.5\" class=\"as-svg__fill\"/><circle cx=\"121.9\" cy=\"112.3\" r=\"4.5\" class=\"as-svg__fill\"/><circle cx=\"120\" cy=\"118\" r=\"3\" class=\"as-svg__sun\"/><line x1=\"160\" y1=\"144\" x2=\"160\" y2=\"166\" class=\"as-svg__ink\" stroke-width=\"2\"/><circle cx=\"166\" cy=\"138\" r=\"4.5\" class=\"as-svg__fill\"/><circle cx=\"161.9\" cy=\"143.7\" r=\"4.5\" class=\"as-svg__fill\"/><circle cx=\"155.1\" cy=\"141.5\" r=\"4.5\" class=\"as-svg__fill\"/><circle cx=\"155.1\" cy=\"134.5\" r=\"4.5\" class=\"as-svg__fill\"/><circle cx=\"161.9\" cy=\"132.3\" r=\"4.5\" class=\"as-svg__fill\"/><circle cx=\"160\" cy=\"138\" r=\"3\" class=\"as-svg__sun\"/><line x1=\"200\" y1=\"122\" x2=\"200\" y2=\"144\" class=\"as-svg__ink\" stroke-width=\"2\"/><circle cx=\"206\" cy=\"116\" r=\"4.5\" class=\"as-svg__soft\"/><circle cx=\"201.9\" cy=\"121.7\" r=\"4.5\" class=\"as-svg__soft\"/><circle cx=\"195.1\" cy=\"119.5\" r=\"4.5\" class=\"as-svg__soft\"/><circle cx=\"195.1\" cy=\"112.5\" r=\"4.5\" class=\"as-svg__soft\"/><circle cx=\"201.9\" cy=\"110.3\" r=\"4.5\" class=\"as-svg__soft\"/><circle cx=\"200\" cy=\"116\" r=\"3\" class=\"as-svg__sun\"/><line x1=\"240\" y1=\"138\" x2=\"240\" y2=\"160\" class=\"as-svg__ink\" stroke-width=\"2\"/><circle cx=\"246\" cy=\"132\" r=\"4.5\" class=\"as-svg__fill\"/><circle cx=\"241.9\" cy=\"137.7\" r=\"4.5\" class=\"as-svg__fill\"/><circle cx=\"235.1\" cy=\"135.5\" r=\"4.5\" class=\"as-svg__fill\"/><circle cx=\"235.1\" cy=\"128.5\" r=\"4.5\" class=\"as-svg__fill\"/><circle cx=\"241.9\" cy=\"126.3\" r=\"4.5\" class=\"as-svg__fill\"/><circle cx=\"240\" cy=\"132\" r=\"3\" class=\"as-svg__sun\"/><line x1=\"282\" y1=\"118\" x2=\"282\" y2=\"140\" class=\"as-svg__ink\" stroke-width=\"2\"/><circle cx=\"288\" cy=\"112\" r=\"4.5\" class=\"as-svg__fill\"/><circle cx=\"283.9\" cy=\"117.7\" r=\"4.5\" class=\"as-svg__fill\"/><circle cx=\"277.1\" cy=\"115.5\" r=\"4.5\" class=\"as-svg__fill\"/><circle cx=\"277.1\" cy=\"108.5\" r=\"4.5\" class=\"as-svg__fill\"/><circle cx=\"283.9\" cy=\"106.3\" r=\"4.5\" class=\"as-svg__fill\"/><circle cx=\"282\" cy=\"112\" r=\"3\" class=\"as-svg__sun\"/><text x=\"120\" y=\"46\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">el desierto</text><text x=\"120\" y=\"66\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">más árido</text><text x=\"160\" y=\"188\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">se llena de colores</text></svg>"
+    },
+    {
+      "id": "c2",
+      "tipo": "idea",
+      "titulo": "Vida que espera bajo el suelo",
+      "texto": "Bajo el suelo esperan semillas y bulbos. Algunas plantas germinan de semillas latentes, que esperan las lluvias, y otras crecen de bulbos o tubérculos.",
+      "fuenteIds": [
+        "gob-florido"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Bajo el suelo esperan semillas latentes y bulbos o tubérculos</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><path d=\"M0 70 L320 70 L320 200 L0 200 Z\" class=\"as-svg__warm\"/><path d=\"M0 70 L320 70 L320 200 L0 200 Z\" class=\"as-svg__ink\"/><text x=\"160\" y=\"50\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">suelo</text><ellipse cx=\"40\" cy=\"100\" rx=\"5\" ry=\"3\" class=\"as-svg__fill\"/><ellipse cx=\"70\" cy=\"120\" rx=\"5\" ry=\"3\" class=\"as-svg__fill\"/><ellipse cx=\"110\" cy=\"96\" rx=\"5\" ry=\"3\" class=\"as-svg__fill\"/><ellipse cx=\"140\" cy=\"130\" rx=\"5\" ry=\"3\" class=\"as-svg__fill\"/><ellipse cx=\"60\" cy=\"160\" rx=\"5\" ry=\"3\" class=\"as-svg__fill\"/><ellipse cx=\"120\" cy=\"168\" rx=\"5\" ry=\"3\" class=\"as-svg__fill\"/><path d=\"M220 101.8 C235.6 114.8 235.6 133.0 220 133.0 C204.4 133.0 204.4 114.8 220 101.8 Z\" class=\"as-svg__soft\"/><path d=\"M220 101.8 C235.6 114.8 235.6 133.0 220 133.0 C204.4 133.0 204.4 114.8 220 101.8 Z\" class=\"as-svg__ink\"/><path d=\"M270 134.6 C283.2 145.6 283.2 161.0 270 161.0 C256.8 161.0 256.8 145.6 270 134.6 Z\" class=\"as-svg__soft\"/><path d=\"M270 134.6 C283.2 145.6 283.2 161.0 270 161.0 C256.8 161.0 256.8 145.6 270 134.6 Z\" class=\"as-svg__ink\"/><line x1=\"220\" y1=\"102\" x2=\"220\" y2=\"70\" class=\"as-svg__ink\" /><line x1=\"270\" y1=\"134\" x2=\"270\" y2=\"70\" class=\"as-svg__ink\" /><text x=\"90\" y=\"192\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">semillas</text><text x=\"246\" y=\"192\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">bulbos</text></svg>"
+    },
+    {
+      "id": "c3",
+      "tipo": "idea",
+      "titulo": "La lluvia las despierta",
+      "texto": "Cuando llueve en el desierto se activan plantas que, en algunos sitios, permanecen en latencia durante décadas.",
+      "fuenteIds": [
+        "gob-florido"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Cae lluvia sobre el desierto y las plantas en latencia despiertan y brotan</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"desierto-florido-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><path d=\"M40 50 C40 30 70 24 84 36 C96 18 130 22 132 44 C150 44 150 66 132 66 L50 66 C34 66 30 52 40 50 Z\" class=\"as-svg__soft\"/><path d=\"M40 50 C40 30 70 24 84 36 C96 18 130 22 132 44 C150 44 150 66 132 66 L50 66 C34 66 30 52 40 50 Z\" class=\"as-svg__ink\"/><line x1=\"56\" y1=\"76\" x2=\"50\" y2=\"94\" class=\"as-svg__ink\" stroke-width=\"2\"/><line x1=\"76\" y1=\"76\" x2=\"70\" y2=\"94\" class=\"as-svg__ink\" stroke-width=\"2\"/><line x1=\"96\" y1=\"76\" x2=\"90\" y2=\"94\" class=\"as-svg__ink\" stroke-width=\"2\"/><line x1=\"116\" y1=\"76\" x2=\"110\" y2=\"94\" class=\"as-svg__ink\" stroke-width=\"2\"/><path d=\"M0 140 L320 140 L320 200 L0 200 Z\" class=\"as-svg__warm\"/><path d=\"M0 140 L320 140 L320 200 L0 200 Z\" class=\"as-svg__ink\"/><ellipse cx=\"80\" cy=\"162\" rx=\"5\" ry=\"3\" class=\"as-svg__fill\"/><line x1=\"150\" y1=\"110\" x2=\"196\" y2=\"110\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"3\" marker-end=\"url(#desierto-florido-ah)\"/><line x1=\"240\" y1=\"100\" x2=\"240\" y2=\"122\" class=\"as-svg__ink\" stroke-width=\"2\"/><circle cx=\"248\" cy=\"92\" r=\"6\" class=\"as-svg__fill\"/><circle cx=\"242.5\" cy=\"99.6\" r=\"6\" class=\"as-svg__fill\"/><circle cx=\"233.5\" cy=\"96.7\" r=\"6\" class=\"as-svg__fill\"/><circle cx=\"233.5\" cy=\"87.3\" r=\"6\" class=\"as-svg__fill\"/><circle cx=\"242.5\" cy=\"84.4\" r=\"6\" class=\"as-svg__fill\"/><circle cx=\"240\" cy=\"92\" r=\"4\" class=\"as-svg__sun\"/><ellipse cx=\"240\" cy=\"162\" rx=\"5\" ry=\"3\" class=\"as-svg__fill\"/><line x1=\"240\" y1=\"162\" x2=\"240\" y2=\"122\" class=\"as-svg__ink\" stroke-width=\"2\"/><text x=\"86\" y=\"128\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">lluvia</text><text x=\"250\" y=\"46\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">despiertan</text><text x=\"160\" y=\"190\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">latencia: a veces décadas</text></svg>"
+    },
+    {
+      "id": "c4",
+      "tipo": "pregunta",
+      "pregunta": "¿Cuántas especies de plantas pueden florecer en el desierto florido de Atacama?",
+      "correctaId": "b",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Unas pocas, menos de diez",
+          "retro": "No: son muchas más. Se han contado más de 200 especies nativas."
+        },
+        {
+          "id": "b",
+          "texto": "Más de 200",
+          "retro": "¡Exacto! Se han contado más de 200 especies nativas de plantas."
+        },
+        {
+          "id": "c",
+          "texto": "Solo una",
+          "retro": "No: se han contado más de 200 especies nativas de plantas."
+        }
+      ],
+      "fuenteIds": [
+        "gob-florido"
+      ]
+    },
+    {
+      "id": "c5",
+      "tipo": "idea",
+      "titulo": "Dónde ocurre",
+      "texto": "Puede haber floraciones desde la región de Arica y Parinacota hasta la de Coquimbo. Pero la gran floración ocurre en la región de Atacama, entre Chañaral de Aceituno y Caldera.",
+      "fuenteIds": [
+        "gob-florido"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Franja del norte de Chile: hay floraciones desde Arica y Parinacota hasta Coquimbo, y la gran floración ocurre en Atacama, entre Caldera y Chañaral de Aceituno</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><rect x=\"40\" y=\"16\" width=\"50\" height=\"170\" rx=\"8\" class=\"as-svg__soft\"/><rect x=\"40\" y=\"16\" width=\"50\" height=\"170\" rx=\"8\" class=\"as-svg__ink\"/><rect x=\"40\" y=\"90\" width=\"50\" height=\"54\" rx=\"4\" class=\"as-svg__fill\"/><rect x=\"40\" y=\"90\" width=\"50\" height=\"54\" rx=\"4\" class=\"as-svg__ink\"/><text x=\"100\" y=\"30\" text-anchor=\"start\" class=\"as-svg__label\" font-size=\"15\">Arica y Parinacota</text><text x=\"100\" y=\"182\" text-anchor=\"start\" class=\"as-svg__label\" font-size=\"15\">Coquimbo</text><line x1=\"92\" y1=\"92\" x2=\"118\" y2=\"92\" class=\"as-svg__ink\" /><line x1=\"92\" y1=\"142\" x2=\"118\" y2=\"142\" class=\"as-svg__ink\" /><text x=\"122\" y=\"98\" text-anchor=\"start\" class=\"as-svg__label\" font-size=\"15\">Caldera</text><text x=\"122\" y=\"148\" text-anchor=\"start\" class=\"as-svg__label\" font-size=\"15\">Chañaral de Aceituno</text><text x=\"200\" y=\"124\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">gran floración</text></svg>"
+    },
+    {
+      "id": "c6",
+      "tipo": "pregunta",
+      "pregunta": "Visitas el desierto florido. ¿Qué es lo correcto?",
+      "correctaId": "c",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Llevarse unos bulbos para plantarlos en casa",
+          "retro": "No: las semillas y bulbos solo crecen en su ambiente natural. Lo correcto es mirar sin pisar ni cortar."
+        },
+        {
+          "id": "b",
+          "texto": "Cortar algunas flores para un ramo",
+          "retro": "No: si se cortan o se aplastan las flores, el fenómeno dura menos."
+        },
+        {
+          "id": "c",
+          "texto": "Mirar y fotografiar, sin pisar ni cortar plantas",
+          "retro": "¡Así es! El mejor recuerdo se lo lleva la cámara, no las manos."
+        }
+      ],
+      "fuenteIds": [
+        "gob-florido"
+      ]
+    },
+    {
+      "id": "c7",
+      "tipo": "revelar",
+      "titulo": "El jardinero del desierto",
+      "texto": "A un animal nativo se le considera el jardinero del desierto florido. ¿Cuál es, y por qué?",
+      "revelado": "El guanaco. Los animales nativos se alimentan de las flores y así ayudan a llevar las semillas a otras zonas, donde pueden germinar.",
+      "fuenteIds": [
+        "gob-florido"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Un guanaco come flores y ayuda a llevar las semillas a otras zonas: el jardinero del desierto florido</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"desierto-florido-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><path d=\"M60 120 C60 100 80 96 110 98 C130 98 140 100 146 110 L146 124 C140 130 70 132 60 120 Z\" class=\"as-svg__warm\"/><path d=\"M60 120 C60 100 80 96 110 98 C130 98 140 100 146 110 L146 124 C140 130 70 132 60 120 Z\" class=\"as-svg__ink\"/><path d=\"M138 104 L150 50 L164 46 L168 56 L158 60 L150 110 Z\" class=\"as-svg__warm\"/><path d=\"M138 104 L150 50 L164 46 L168 56 L158 60 L150 110 Z\" class=\"as-svg__ink\"/><line x1=\"74\" y1=\"126\" x2=\"72\" y2=\"160\" class=\"as-svg__ink\" stroke-width=\"4\"/><line x1=\"92\" y1=\"128\" x2=\"92\" y2=\"160\" class=\"as-svg__ink\" stroke-width=\"4\"/><line x1=\"122\" y1=\"128\" x2=\"124\" y2=\"160\" class=\"as-svg__ink\" stroke-width=\"4\"/><line x1=\"138\" y1=\"126\" x2=\"140\" y2=\"160\" class=\"as-svg__ink\" stroke-width=\"4\"/><line x1=\"186\" y1=\"77\" x2=\"186\" y2=\"99\" class=\"as-svg__ink\" stroke-width=\"2\"/><circle cx=\"193\" cy=\"70\" r=\"5.2\" class=\"as-svg__fill\"/><circle cx=\"188.2\" cy=\"76.7\" r=\"5.2\" class=\"as-svg__fill\"/><circle cx=\"180.3\" cy=\"74.1\" r=\"5.2\" class=\"as-svg__fill\"/><circle cx=\"180.3\" cy=\"65.9\" r=\"5.2\" class=\"as-svg__fill\"/><circle cx=\"188.2\" cy=\"63.3\" r=\"5.2\" class=\"as-svg__fill\"/><circle cx=\"186\" cy=\"70\" r=\"3.5\" class=\"as-svg__sun\"/><line x1=\"190\" y1=\"140\" x2=\"280\" y2=\"140\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"3\" marker-end=\"url(#desierto-florido-ah)\"/><ellipse cx=\"214\" cy=\"128\" rx=\"5\" ry=\"3\" class=\"as-svg__fill\"/><ellipse cx=\"238\" cy=\"128\" rx=\"5\" ry=\"3\" class=\"as-svg__fill\"/><ellipse cx=\"262\" cy=\"128\" rx=\"5\" ry=\"3\" class=\"as-svg__fill\"/><line x1=\"292\" y1=\"111\" x2=\"292\" y2=\"133\" class=\"as-svg__ink\" stroke-width=\"2\"/><circle cx=\"299\" cy=\"104\" r=\"5.2\" class=\"as-svg__fill\"/><circle cx=\"294.2\" cy=\"110.7\" r=\"5.2\" class=\"as-svg__fill\"/><circle cx=\"286.3\" cy=\"108.1\" r=\"5.2\" class=\"as-svg__fill\"/><circle cx=\"286.3\" cy=\"99.9\" r=\"5.2\" class=\"as-svg__fill\"/><circle cx=\"294.2\" cy=\"97.3\" r=\"5.2\" class=\"as-svg__fill\"/><circle cx=\"292\" cy=\"104\" r=\"3.5\" class=\"as-svg__sun\"/><text x=\"110\" y=\"186\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">guanaco</text><text x=\"238\" y=\"176\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">semillas a otras zonas</text><text x=\"234\" y=\"34\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">el jardinero</text></svg>"
+    },
+    {
+      "id": "c8",
+      "tipo": "dato",
+      "texto": "La garra de león, llamada la reina de las flores, solo se puede ver en un pequeño tramo de costa, entre la quebrada Carrizal y la quebrada Tototal.",
+      "fuenteIds": [
+        "gob-florido"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>La garra de león solo crece en un tramo corto de costa, entre la quebrada Tototal al norte y la quebrada Carrizal al sur</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><rect x=\"0\" y=\"0\" width=\"90\" height=\"200\" rx=\"18\" class=\"as-svg__cool\"/><path d=\"M90 0 C80 50 100 100 86 150 C80 180 92 200 92 200 L320 200 L320 0 Z\" class=\"as-svg__warm\"/><path d=\"M90 0 C80 50 100 100 86 150 C80 180 92 200 92 200 L320 200 L320 0 Z\" class=\"as-svg__ink\"/><ellipse cx=\"94\" cy=\"100\" rx=\"8\" ry=\"32\" class=\"as-svg__fill\"/><ellipse cx=\"94\" cy=\"100\" rx=\"8\" ry=\"32\" class=\"as-svg__ink\"/><line x1=\"96\" y1=\"70\" x2=\"130\" y2=\"64\" class=\"as-svg__ink\" /><line x1=\"96\" y1=\"130\" x2=\"130\" y2=\"136\" class=\"as-svg__ink\" /><text x=\"134\" y=\"60\" text-anchor=\"start\" class=\"as-svg__label\" font-size=\"15\">quebrada Tototal</text><text x=\"134\" y=\"142\" text-anchor=\"start\" class=\"as-svg__label\" font-size=\"15\">quebrada Carrizal</text><line x1=\"250\" y1=\"105\" x2=\"250\" y2=\"127\" class=\"as-svg__ink\" stroke-width=\"2\"/><circle cx=\"259\" cy=\"96\" r=\"6.8\" class=\"as-svg__fill\"/><circle cx=\"252.8\" cy=\"104.6\" r=\"6.8\" class=\"as-svg__fill\"/><circle cx=\"242.7\" cy=\"101.3\" r=\"6.8\" class=\"as-svg__fill\"/><circle cx=\"242.7\" cy=\"90.7\" r=\"6.8\" class=\"as-svg__fill\"/><circle cx=\"252.8\" cy=\"87.4\" r=\"6.8\" class=\"as-svg__fill\"/><circle cx=\"250\" cy=\"96\" r=\"4.5\" class=\"as-svg__sun\"/><text x=\"250\" y=\"30\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">garra de león</text><text x=\"220\" y=\"186\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">solo en este tramo</text></svg>"
+    }
+  ],
+  "resumen": {
+    "titulo": "El desierto florido",
+    "puntos": [
+      "Bajo el suelo del desierto esperan semillas y bulbos en latencia.",
+      "Cuando llueve, despiertan y pueden florecer más de 200 especies nativas.",
+      "La gran floración ocurre en Atacama; para cuidarla, no se pisan ni se cortan las flores."
+    ]
+  },
+  "fuentes": [
+    {
+      "id": "gob-florido",
+      "entidad": "Gobierno de Chile (gob.cl), con información de CONAF",
+      "titulo": "Vive el Desierto Florido: infórmate, disfruta y cuida este fenómeno natural único y maravilloso de la región de Atacama",
+      "url": "https://www.gob.cl/noticias/vive-el-desierto-florido-informate-disfruta-y-cuida-este-fenomeno-natural-unico-y-maravilloso-de-la-region-de-atacama/",
+      "ubicacion": "Texto completo",
+      "afirmaciones": [
+        "Cada cierto tiempo el desierto de Atacama, el más árido del mundo, se llena de colores",
+        "Cuando llueve se activan plantas anuales y otras estructuras que permanecen en latencia durante décadas en algunos sitios, desde la región de Arica y Parinacota hasta la de Coquimbo",
+        "Las más de 200 especies con grandes extensiones de flores se dan en la región de Atacama, desde Chañaral de Aceituno por el sur hasta Caldera por el norte",
+        "Se han contabilizado más de 200 especies nativas; algunas germinan de semillas latentes que esperan las lluvias y otras crecen de bulbos o tubérculos",
+        "No pisar las plantas, no cortar flores ni recolectar semillas ni bulbos: solo crecerán en su ambiente natural; si se cortan o aplastan, la vida del fenómeno disminuirá",
+        "Los animales nativos se alimentan de las flores y facilitan el transporte de semillas y su germinación en otras zonas; el guanaco es considerado el jardinero del desierto florido",
+        "La garra de león, la reina de las flores, solo se puede observar en un pequeño tramo costero entre la quebrada Carrizal por el sur y la quebrada Tototal por el norte"
+      ],
+      "respalda": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5",
+        "c6",
+        "c7",
+        "c8"
+      ],
+      "consultadaEl": "2026-11-25"
+    }
+  ],
+  "controlEditorial": {
+    "estado": "borrador",
+    "revisadoPor": null,
+    "fechaRevision": null
+  }
+}
