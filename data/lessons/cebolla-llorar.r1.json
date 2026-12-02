@@ -1,0 +1,186 @@
+{
+  "schemaVersion": "2.0",
+  "id": "cebolla-llorar",
+  "revision": 1,
+  "idioma": "es-CL",
+  "disciplina": "Química en la cocina",
+  "familia": "cocina",
+  "titulo": "¿Por qué la cebolla nos hace llorar?",
+  "subtitulo": "Al cortarla se forma un gas que irrita los ojos, y las lágrimas lo lavan.",
+  "minutosEstimados": 5,
+  "tarjetas": [
+    {
+      "id": "c1",
+      "tipo": "portada",
+      "titulo": "¿Por qué la cebolla nos hace llorar?",
+      "texto": "Al picar una cebolla, los ojos arden y caen lágrimas. ¿Qué pasa en la cebolla y en nuestros ojos?",
+      "fuenteIds": [
+        "rsc-cebolla"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Al picar una cebolla arden los ojos y caen lágrimas</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><path d=\"M90 64 C96 80 130 90 130 118 A40 40 0 0 1 50 118 C50 90 84 80 90 64 Z\" class=\"as-svg__warm\"/><path d=\"M90 64 C96 80 130 90 130 118 A40 40 0 0 1 50 118 C50 90 84 80 90 64 Z\" class=\"as-svg__ink\"/><ellipse cx=\"90\" cy=\"120\" rx=\"28\" ry=\"26.6\" class=\"as-svg__ink\"/><ellipse cx=\"90\" cy=\"120\" rx=\"18\" ry=\"17.1\" class=\"as-svg__ink\"/><path d=\"M150 150 L220 140 L220 154 Z\" class=\"as-svg__soft\"/><path d=\"M150 150 L220 140 L220 154 Z\" class=\"as-svg__ink\"/><rect x=\"220\" y=\"138\" width=\"34\" height=\"14\" rx=\"4\" class=\"as-svg__fill\"/><rect x=\"220\" y=\"138\" width=\"34\" height=\"14\" rx=\"4\" class=\"as-svg__ink\"/><path d=\"M208.0 60 Q236 34.8 264.0 60 Q236 85.2 208.0 60 Z\" class=\"as-svg__soft\"/><path d=\"M208.0 60 Q236 34.8 264.0 60 Q236 85.2 208.0 60 Z\" class=\"as-svg__ink\"/><circle cx=\"236\" cy=\"60\" r=\"9\" class=\"as-svg__fill\"/><circle cx=\"236\" cy=\"60\" r=\"9\" class=\"as-svg__ink\"/><path d=\"M236 87.2 C243.2 96.8 243.2 105.2 236 105.2 C228.8 105.2 228.8 96.8 236 87.2 Z\" class=\"as-svg__cool\"/><path d=\"M236 87.2 C243.2 96.8 243.2 105.2 236 105.2 C228.8 105.2 228.8 96.8 236 87.2 Z\" class=\"as-svg__ink\"/><path d=\"M254 103.9 C259.4 111.1 259.4 117.4 254 117.4 C248.6 117.4 248.6 111.1 254 103.9 Z\" class=\"as-svg__cool\"/><path d=\"M254 103.9 C259.4 111.1 259.4 117.4 254 117.4 C248.6 117.4 248.6 111.1 254 103.9 Z\" class=\"as-svg__ink\"/><text x=\"236\" y=\"30\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">¿por qué?</text><text x=\"90\" y=\"186\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">picar una cebolla</text></svg>"
+    },
+    {
+      "id": "c2",
+      "tipo": "idea",
+      "titulo": "Una sustancia que no estaba",
+      "texto": "La cebolla entera no tiene la sustancia que irrita. Esta se forma cuando se dañan sus células y se mezclan químicos que estaban separados, como en una barra luminosa.",
+      "fuenteIds": [
+        "rsc-cebolla"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Una cebolla entera no tiene la sustancia que irrita; al cortarla se dañan sus células y se mezclan químicos que estaban separados, como en una barra luminosa</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"cebolla-llorar-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><path d=\"M50 59.5 C54.5 71.5 80 79 80 100 A30 30 0 0 1 20 100 C20 79 45.5 71.5 50 59.5 Z\" class=\"as-svg__warm\"/><path d=\"M50 59.5 C54.5 71.5 80 79 80 100 A30 30 0 0 1 20 100 C20 79 45.5 71.5 50 59.5 Z\" class=\"as-svg__ink\"/><path d=\"M35 82 C32 100 38 118 47 128.5\" class=\"as-svg__ink\"/><path d=\"M65 82 C68 100 62 118 53 128.5\" class=\"as-svg__ink\"/><text x=\"50\" y=\"160\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">entera:</text><text x=\"50\" y=\"178\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">no irrita</text><rect x=\"104\" y=\"70\" width=\"36\" height=\"36\" rx=\"4\" class=\"as-svg__soft\"/><rect x=\"104\" y=\"70\" width=\"36\" height=\"36\" rx=\"4\" class=\"as-svg__ink\"/><circle cx=\"114\" cy=\"80\" r=\"6\" class=\"as-svg__fill\"/><circle cx=\"114\" cy=\"80\" r=\"6\" class=\"as-svg__ink\"/><circle cx=\"130\" cy=\"96\" r=\"6\" class=\"as-svg__warm\"/><circle cx=\"130\" cy=\"96\" r=\"6\" class=\"as-svg__ink\"/><line x1=\"144\" y1=\"88\" x2=\"164\" y2=\"88\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"2\" marker-end=\"url(#cebolla-llorar-ah)\"/><rect x=\"170\" y=\"70\" width=\"36\" height=\"36\" rx=\"4\" class=\"as-svg__soft\"/><rect x=\"170\" y=\"70\" width=\"36\" height=\"36\" rx=\"4\" class=\"as-svg__ink\"/><line x1=\"170\" y1=\"70\" x2=\"206\" y2=\"106\" class=\"as-svg__ink\" /><circle cx=\"184\" cy=\"88\" r=\"6\" class=\"as-svg__fill\"/><circle cx=\"184\" cy=\"88\" r=\"6\" class=\"as-svg__ink\"/><circle cx=\"192\" cy=\"88\" r=\"6\" class=\"as-svg__warm\"/><circle cx=\"192\" cy=\"88\" r=\"6\" class=\"as-svg__ink\"/><text x=\"155\" y=\"140\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">célula dañada:</text><text x=\"155\" y=\"158\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">se mezclan</text><rect x=\"261\" y=\"50\" width=\"14\" height=\"70\" rx=\"7\" class=\"as-svg__sun\"/><rect x=\"261\" y=\"50\" width=\"14\" height=\"70\" rx=\"7\" class=\"as-svg__ink\"/><text x=\"268\" y=\"148\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">como una</text><text x=\"268\" y=\"166\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">barra</text><text x=\"268\" y=\"184\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">luminosa</text></svg>"
+    },
+    {
+      "id": "c3",
+      "tipo": "idea",
+      "titulo": "Dos enzimas, dos pasos",
+      "texto": "Al romperse las células, una enzima forma compuestos con azufre. Luego otra enzima, descubierta en Japón en 2002, convierte uno de ellos en un gas que irrita.",
+      "fuenteIds": [
+        "rsc-cebolla",
+        "loc-cebolla"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>En dos pasos: una enzima forma compuestos con azufre y otra enzima, descubierta en Japón en 2002, convierte uno de ellos en un gas que irrita</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"cebolla-llorar-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><rect x=\"16\" y=\"74\" width=\"80\" height=\"44\" rx=\"6\" class=\"as-svg__soft\"/><rect x=\"16\" y=\"74\" width=\"80\" height=\"44\" rx=\"6\" class=\"as-svg__ink\"/><text x=\"56\" y=\"100\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">enzima 1</text><line x1=\"100\" y1=\"96\" x2=\"124\" y2=\"96\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"2\" marker-end=\"url(#cebolla-llorar-ah)\"/><rect x=\"128\" y=\"74\" width=\"72\" height=\"44\" rx=\"6\" class=\"as-svg__warm\"/><rect x=\"128\" y=\"74\" width=\"72\" height=\"44\" rx=\"6\" class=\"as-svg__ink\"/><text x=\"164\" y=\"100\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">azufre</text><line x1=\"204\" y1=\"96\" x2=\"228\" y2=\"96\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"2\" marker-end=\"url(#cebolla-llorar-ah)\"/><rect x=\"232\" y=\"74\" width=\"76\" height=\"44\" rx=\"6\" class=\"as-svg__fill\"/><rect x=\"232\" y=\"74\" width=\"76\" height=\"44\" rx=\"6\" class=\"as-svg__ink\"/><text x=\"270\" y=\"100\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">enzima 2</text><path d=\"M256 70 c-6 -8 6 -14 0 -22 c-6 -8 6 -14 0 -22\" class=\"as-svg__ink\" stroke-width=\"2\"/><path d=\"M270 70 c-6 -8 6 -14 0 -22 c-6 -8 6 -14 0 -22\" class=\"as-svg__ink\" stroke-width=\"2\"/><text x=\"176\" y=\"44\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">gas que irrita</text><text x=\"270\" y=\"140\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">Japón, 2002</text><text x=\"110\" y=\"160\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">dos pasos</text></svg>"
+    },
+    {
+      "id": "c4",
+      "tipo": "pregunta",
+      "pregunta": "¿Cuándo se forma el gas que hace llorar?",
+      "correctaId": "b",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Siempre está dentro de la cebolla",
+          "retro": "No: la cebolla entera no lo tiene. Se forma cuando se dañan sus células."
+        },
+        {
+          "id": "b",
+          "texto": "Cuando se dañan sus células, por ejemplo al cortarla",
+          "retro": "¡Exacto! Al romperse las células se mezclan químicos que estaban separados."
+        },
+        {
+          "id": "c",
+          "texto": "Solo cuando se cocina",
+          "retro": "No: se forma cuando se dañan sus células, por ejemplo al cortarla."
+        }
+      ],
+      "fuenteIds": [
+        "rsc-cebolla"
+      ]
+    },
+    {
+      "id": "c5",
+      "tipo": "idea",
+      "titulo": "Del aire a los ojos",
+      "texto": "El gas sube y llega a los ojos. Ahí reacciona con el agua del ojo y forma un ácido que estimula los nervios: salen lágrimas que lavan el irritante.",
+      "fuenteIds": [
+        "rsc-cebolla",
+        "loc-cebolla"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>El gas sube hasta los ojos, reacciona con el agua del ojo, forma un ácido que estimula los nervios y salen lágrimas que lavan el irritante</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"cebolla-llorar-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><path d=\"M60 114.9 C63.9 125.3 86 131.8 86 150 A26 26 0 0 1 34 150 C34 131.8 56.1 125.3 60 114.9 Z\" class=\"as-svg__warm\"/><path d=\"M60 114.9 C63.9 125.3 86 131.8 86 150 A26 26 0 0 1 34 150 C34 131.8 56.1 125.3 60 114.9 Z\" class=\"as-svg__ink\"/><ellipse cx=\"60\" cy=\"151.3\" rx=\"18.2\" ry=\"17.3\" class=\"as-svg__ink\"/><ellipse cx=\"60\" cy=\"151.3\" rx=\"11.7\" ry=\"11.1\" class=\"as-svg__ink\"/><path d=\"M48 116 c-6 -8 6 -14 0 -22 c-6 -8 6 -14 0 -22\" class=\"as-svg__ink\" stroke-width=\"2\"/><path d=\"M62 116 c-6 -8 6 -14 0 -22 c-6 -8 6 -14 0 -22\" class=\"as-svg__ink\" stroke-width=\"2\"/><path d=\"M76 116 c-6 -8 6 -14 0 -22 c-6 -8 6 -14 0 -22\" class=\"as-svg__ink\" stroke-width=\"2\"/><line x1=\"92\" y1=\"70\" x2=\"142\" y2=\"70\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"2\" marker-end=\"url(#cebolla-llorar-ah)\"/><path d=\"M150.0 70 Q178 44.8 206.0 70 Q178 95.2 150.0 70 Z\" class=\"as-svg__soft\"/><path d=\"M150.0 70 Q178 44.8 206.0 70 Q178 95.2 150.0 70 Z\" class=\"as-svg__ink\"/><circle cx=\"178\" cy=\"70\" r=\"9\" class=\"as-svg__fill\"/><circle cx=\"178\" cy=\"70\" r=\"9\" class=\"as-svg__ink\"/><path d=\"M178 100.3 C185.8 110.7 185.8 119.8 178 119.8 C170.2 119.8 170.2 110.7 178 100.3 Z\" class=\"as-svg__cool\"/><path d=\"M178 100.3 C185.8 110.7 185.8 119.8 178 119.8 C170.2 119.8 170.2 110.7 178 100.3 Z\" class=\"as-svg__ink\"/><text x=\"70\" y=\"40\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">el gas sube</text><text x=\"270\" y=\"56\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">agua del ojo</text><text x=\"270\" y=\"74\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">+ gas = ácido</text><text x=\"266\" y=\"130\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">lágrimas que</text><text x=\"266\" y=\"148\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">lavan</text><text x=\"196\" y=\"186\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">se estimulan los nervios</text></svg>"
+    },
+    {
+      "id": "c6",
+      "tipo": "pregunta",
+      "pregunta": "¿Por qué un cuchillo bien afilado puede ayudar a llorar menos?",
+      "correctaId": "a",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Porque daña menos células, y hay menos reacciones que forman el gas",
+          "retro": "¡Así es! Menos células dañadas, menos gas irritante."
+        },
+        {
+          "id": "b",
+          "texto": "Porque el metal afilado absorbe el gas",
+          "retro": "No: el cuchillo afilado daña menos células, y así hay menos reacciones que forman el gas."
+        },
+        {
+          "id": "c",
+          "texto": "Porque corta tan rápido que el gas no alcanza a formarse",
+          "retro": "No: el cuchillo afilado daña menos células, y así hay menos reacciones que forman el gas."
+        }
+      ],
+      "fuenteIds": [
+        "rsc-cebolla"
+      ]
+    },
+    {
+      "id": "c7",
+      "tipo": "revelar",
+      "titulo": "¿Para qué le sirve?",
+      "texto": "¿Para qué produce ese gas la cebolla?",
+      "revelado": "Se cree que es una defensa natural para no ser comida por animales. Además, puede matar bacterias y hongos.",
+      "fuenteIds": [
+        "rsc-cebolla"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Se cree que el gas es una defensa natural de la cebolla para no ser comida por animales, y puede matar bacterias y hongos</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><path d=\"M66 63.4 C71.4 77.8 102 86.8 102 112 A36 36 0 0 1 30 112 C30 86.8 60.6 77.8 66 63.4 Z\" class=\"as-svg__warm\"/><path d=\"M66 63.4 C71.4 77.8 102 86.8 102 112 A36 36 0 0 1 30 112 C30 86.8 60.6 77.8 66 63.4 Z\" class=\"as-svg__ink\"/><path d=\"M48 90.4 C44.4 112 51.6 133.6 62.4 146.2\" class=\"as-svg__ink\"/><path d=\"M84 90.4 C87.6 112 80.4 133.6 69.6 146.2\" class=\"as-svg__ink\"/><path d=\"M162 60 L196 70 L196 104 C196 128 178 140 162 148 C146 140 128 128 128 104 L128 70 Z\" class=\"as-svg__fill\"/><path d=\"M162 60 L196 70 L196 104 C196 128 178 140 162 148 C146 140 128 128 128 104 L128 70 Z\" class=\"as-svg__ink\"/><text x=\"162\" y=\"172\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">defensa natural</text><circle cx=\"248\" cy=\"70\" r=\"12\" class=\"as-svg__soft\"/><circle cx=\"248\" cy=\"70\" r=\"12\" class=\"as-svg__ink\"/><line x1=\"239\" y1=\"61\" x2=\"257\" y2=\"79\" class=\"as-svg__ink\" stroke-width=\"3\"/><line x1=\"239\" y1=\"79\" x2=\"257\" y2=\"61\" class=\"as-svg__ink\" stroke-width=\"3\"/><text x=\"248\" y=\"100\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">bacterias</text><circle cx=\"248\" cy=\"130\" r=\"12\" class=\"as-svg__soft\"/><circle cx=\"248\" cy=\"130\" r=\"12\" class=\"as-svg__ink\"/><line x1=\"239\" y1=\"121\" x2=\"257\" y2=\"139\" class=\"as-svg__ink\" stroke-width=\"3\"/><line x1=\"239\" y1=\"139\" x2=\"257\" y2=\"121\" class=\"as-svg__ink\" stroke-width=\"3\"/><text x=\"248\" y=\"160\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">hongos</text><text x=\"66\" y=\"32\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">se cree</text></svg>"
+    },
+    {
+      "id": "c8",
+      "tipo": "dato",
+      "texto": "Las cebollas rojas y blancas son las que más hacen llorar. El cebollín casi no, porque tiene mucho menos de las enzimas que forman el gas.",
+      "fuenteIds": [
+        "rsc-cebolla"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Las cebollas rojas y blancas son las que más hacen llorar; el cebollín casi no, porque tiene mucho menos de las enzimas que forman el gas</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><path d=\"M60 55.5 C64.5 67.5 90 75 90 96 A30 30 0 0 1 30 96 C30 75 55.5 67.5 60 55.5 Z\" class=\"as-svg__warm\"/><path d=\"M60 55.5 C64.5 67.5 90 75 90 96 A30 30 0 0 1 30 96 C30 75 55.5 67.5 60 55.5 Z\" class=\"as-svg__ink\"/><path d=\"M45 78 C42 96 48 114 57 124.5\" class=\"as-svg__ink\"/><path d=\"M75 78 C78 96 72 114 63 124.5\" class=\"as-svg__ink\"/><text x=\"60\" y=\"40\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">roja</text><path d=\"M130 55.5 C134.5 67.5 160 75 160 96 A30 30 0 0 1 100 96 C100 75 125.5 67.5 130 55.5 Z\" class=\"as-svg__warm\"/><path d=\"M130 55.5 C134.5 67.5 160 75 160 96 A30 30 0 0 1 100 96 C100 75 125.5 67.5 130 55.5 Z\" class=\"as-svg__ink\"/><path d=\"M115 78 C112 96 118 114 127 124.5\" class=\"as-svg__ink\"/><path d=\"M145 78 C148 96 142 114 133 124.5\" class=\"as-svg__ink\"/><text x=\"130\" y=\"40\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">blanca</text><path d=\"M48 141 C54 149 54 156 48 156 C42 156 42 149 48 141 Z\" class=\"as-svg__cool\"/><path d=\"M48 141 C54 149 54 156 48 156 C42 156 42 149 48 141 Z\" class=\"as-svg__ink\"/><path d=\"M72 141 C78 149 78 156 72 156 C66 156 66 149 72 141 Z\" class=\"as-svg__cool\"/><path d=\"M72 141 C78 149 78 156 72 156 C66 156 66 149 72 141 Z\" class=\"as-svg__ink\"/><path d=\"M118 141 C124 149 124 156 118 156 C112 156 112 149 118 141 Z\" class=\"as-svg__cool\"/><path d=\"M118 141 C124 149 124 156 118 156 C112 156 112 149 118 141 Z\" class=\"as-svg__ink\"/><path d=\"M142 141 C148 149 148 156 142 156 C136 156 136 149 142 141 Z\" class=\"as-svg__cool\"/><path d=\"M142 141 C148 149 148 156 142 156 C136 156 136 149 142 141 Z\" class=\"as-svg__ink\"/><text x=\"96\" y=\"184\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">más lágrimas</text><rect x=\"246\" y=\"50\" width=\"8\" height=\"80\" rx=\"3\" class=\"as-svg__fill\"/><rect x=\"246\" y=\"50\" width=\"8\" height=\"80\" rx=\"3\" class=\"as-svg__ink\"/><rect x=\"232\" y=\"60\" width=\"7\" height=\"66\" rx=\"3\" class=\"as-svg__fill\"/><rect x=\"232\" y=\"60\" width=\"7\" height=\"66\" rx=\"3\" class=\"as-svg__ink\"/><rect x=\"261\" y=\"60\" width=\"7\" height=\"66\" rx=\"3\" class=\"as-svg__fill\"/><rect x=\"261\" y=\"60\" width=\"7\" height=\"66\" rx=\"3\" class=\"as-svg__ink\"/><ellipse cx=\"250\" cy=\"136\" rx=\"14\" ry=\"10\" class=\"as-svg__warm\"/><ellipse cx=\"250\" cy=\"136\" rx=\"14\" ry=\"10\" class=\"as-svg__ink\"/><text x=\"250\" y=\"32\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">cebollín</text><text x=\"250\" y=\"168\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">menos</text><text x=\"250\" y=\"186\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">enzimas</text></svg>"
+    }
+  ],
+  "resumen": {
+    "titulo": "La cebolla y las lágrimas",
+    "puntos": [
+      "La cebolla entera no tiene el gas que irrita: se forma al dañarse sus células.",
+      "Dos enzimas transforman sus compuestos de azufre en un gas que llega a los ojos.",
+      "En el ojo forma un ácido que estimula los nervios, y las lágrimas lavan el irritante."
+    ]
+  },
+  "fuentes": [
+    {
+      "id": "rsc-cebolla",
+      "entidad": "Royal Society of Chemistry (RSC Education)",
+      "titulo": "Propanethial-S-oxide: why chopping onions can turn on the waterworks",
+      "url": "https://edu.rsc.org/magnificent-molecules/propanethial-s-oxide/3010038.article",
+      "ubicacion": "Texto completo",
+      "afirmaciones": [
+        "El propanotial-S-óxido (factor lacrimógeno) es una sustancia química con azufre que viaja por el aire",
+        "Al tocar la superficie del ojo reacciona con el agua y forma un ácido que estimula una respuesta nerviosa: las lágrimas lavan el irritante",
+        "La cebolla no contiene propanotial-S-óxido: lo produce solo cuando se dañan sus células y se mezclan químicos, como una barra luminosa que se enciende al mezclar dos químicos",
+        "En 2002, científicos japoneses descubrieron que es un proceso de dos pasos: la aliinasa produce compuestos con azufre y otra enzima, la sintasa del factor lacrimógeno, convierte uno de ellos en propanotial-S-óxido",
+        "Las cebollas rojas y blancas son las que más hacen llorar; las cebollas de verdeo pequeñas (spring onions) no, porque tienen mucho menos de las enzimas",
+        "Se cree que es una defensa natural contra ser comida por animales; también puede matar bacterias y hongos",
+        "Un cuchillo muy afilado minimiza el daño a las células y reduce las reacciones que forman el gas"
+      ],
+      "respalda": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5",
+        "c6",
+        "c7",
+        "c8"
+      ],
+      "consultadaEl": "2026-12-02"
+    },
+    {
+      "id": "loc-cebolla",
+      "entidad": "Biblioteca del Congreso de EE. UU. (Library of Congress), Everyday Mysteries",
+      "titulo": "Why does chopping an onion make you cry?",
+      "url": "https://www.loc.gov/everyday-mysteries/categories/food-and-nutrition/item/why-does-chopping-an-onion-make-you-cry/",
+      "ubicacion": "Respuesta completa",
+      "afirmaciones": [
+        "La cebolla produce el irritante syn-propanotial-S-óxido, que estimula las glándulas lagrimales",
+        "Estudios de Japón (Imai y otros, 2002) probaron que la responsable es la sintasa del factor lacrimógeno, una enzima antes desconocida",
+        "El syn-propanotial-S-óxido pasa al aire y entra en contacto con los ojos; las glándulas lagrimales se irritan y producen lágrimas"
+      ],
+      "respalda": [
+        "c3",
+        "c5"
+      ],
+      "consultadaEl": "2026-12-02"
+    }
+  ],
+  "controlEditorial": {
+    "estado": "borrador",
+    "revisadoPor": null,
+    "fechaRevision": null
+  }
+}

@@ -769,6 +769,90 @@
       "estado": "publicado",
       "archivo": "data/lessons/violeta-parra.r1.json",
       "sha256": "13ba014d586ea2f9ee22372b9a79161e41346bdf917a2493dd26e9bf9f636e61"
+    },
+    {
+      "id": "iva-boleta",
+      "revision": 1,
+      "schemaVersion": "2.0",
+      "titulo": "¿Cómo se calcula el IVA de una boleta?",
+      "disciplina": "Economía cotidiana",
+      "familia": "economia",
+      "minutosEstimados": 5,
+      "estado": "publicado",
+      "archivo": "data/lessons/iva-boleta.r1.json",
+      "sha256": "d098e7248c9ddafaa30c9ff0850de926d0c7f5da1da5409a7f40a4176b00a2c8"
+    },
+    {
+      "id": "cruz-del-sur",
+      "revision": 1,
+      "schemaVersion": "2.0",
+      "titulo": "¿Cómo ayuda la Cruz del Sur a encontrar el sur?",
+      "disciplina": "Astronomía",
+      "familia": "astronomia",
+      "minutosEstimados": 5,
+      "estado": "publicado",
+      "archivo": "data/lessons/cruz-del-sur.r1.json",
+      "sha256": "715187a8e495f7dc7bd1e76468499cc16e57e373d9bdce86a0aec9caa4997a16"
+    },
+    {
+      "id": "ampolleta-led",
+      "revision": 1,
+      "schemaVersion": "2.0",
+      "titulo": "¿Cómo funciona una ampolleta LED?",
+      "disciplina": "Tecnología",
+      "familia": "tecnologia",
+      "minutosEstimados": 5,
+      "estado": "publicado",
+      "archivo": "data/lessons/ampolleta-led.r1.json",
+      "sha256": "210ef336d5151afe0cc9eac2af5014d3436543f22fc0eb4043c6353ef7337f87"
+    },
+    {
+      "id": "via-lactea",
+      "revision": 1,
+      "schemaVersion": "2.0",
+      "titulo": "¿Qué es la Vía Láctea?",
+      "disciplina": "Astronomía",
+      "familia": "astronomia",
+      "minutosEstimados": 5,
+      "estado": "publicado",
+      "archivo": "data/lessons/via-lactea.r1.json",
+      "sha256": "952637637086fd14e7abb7e874240e6e266dff05caa5e14f45657a644bcb4bb2"
+    },
+    {
+      "id": "cebolla-llorar",
+      "revision": 1,
+      "schemaVersion": "2.0",
+      "titulo": "¿Por qué la cebolla nos hace llorar?",
+      "disciplina": "Química en la cocina",
+      "familia": "cocina",
+      "minutosEstimados": 5,
+      "estado": "publicado",
+      "archivo": "data/lessons/cebolla-llorar.r1.json",
+      "sha256": "9ec3ee142daf10f4c5a50672ee238615013627aa81d787603fb7578fd4a3742f"
+    },
+    {
+      "id": "banco-central",
+      "revision": 1,
+      "schemaVersion": "2.0",
+      "titulo": "¿Qué hace un banco central?",
+      "disciplina": "Economía",
+      "familia": "economia",
+      "minutosEstimados": 5,
+      "estado": "publicado",
+      "archivo": "data/lessons/banco-central.r1.json",
+      "sha256": "e3653dcdb02b58fbf743af3ba92dc5b8edef34e34445e97e40902dbc399214ca"
+    },
+    {
+      "id": "volcan-forma",
+      "revision": 1,
+      "schemaVersion": "2.0",
+      "titulo": "¿Cómo se forma un volcán?",
+      "disciplina": "Ciencias de la Tierra",
+      "familia": "geografia",
+      "minutosEstimados": 5,
+      "estado": "publicado",
+      "archivo": "data/lessons/volcan-forma.r1.json",
+      "sha256": "8901fa453860782a7e1e5b0eadfc488f96b874de8e65ae7b8f808c645f6fd752"
     }
   ]
 }

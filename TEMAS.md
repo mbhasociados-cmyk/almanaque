@@ -49,13 +49,13 @@ Una lección por día. Al publicar un tema, márcalo como [x] y anota id y fecha
 - [x] 06-12 ¿Por qué el pan tostado se pone café? — pan-tostado r1 (lote 8)
 - [x] 07-12 ¿Por qué se produce el eco? — eco-sonido r1 (lote 8)
 - [x] 08-12 ¿Qué distingue la obra de Violeta Parra? — violeta-parra r1 (lote 8)
-- [ ] ¿Cómo se calcula el IVA de una boleta?
-- [ ] ¿Cómo ayuda la Cruz del Sur a encontrar el sur?
-- [ ] ¿Cómo funciona una ampolleta LED?
-- [ ] ¿Qué es la Vía Láctea?
-- [ ] ¿Por qué la cebolla nos hace llorar?
-- [ ] ¿Qué hace un banco central?
-- [ ] ¿Cómo se forma un volcán?
+- [x] 09-12 ¿Cómo se calcula el IVA de una boleta? — iva-boleta r1 (lote 9)
+- [x] 10-12 ¿Cómo ayuda la Cruz del Sur a encontrar el sur? — cruz-del-sur r1 (lote 9)
+- [x] 11-12 ¿Cómo funciona una ampolleta LED? — ampolleta-led r1 (lote 9)
+- [x] 12-12 ¿Qué es la Vía Láctea? — via-lactea r1 (lote 9)
+- [x] 13-12 ¿Por qué la cebolla nos hace llorar? — cebolla-llorar r1 (lote 9)
+- [x] 14-12 ¿Qué hace un banco central? — banco-central r1 (lote 9)
+- [x] 15-12 ¿Cómo se forma un volcán? — volcan-forma r1 (lote 9)
 - [ ] ¿Cómo funcionan los audífonos con cancelación de ruido?
 - [ ] ¿Qué distingue la poesía de Pablo Neruda?
 - [ ] ¿Por qué los copos de nieve tienen seis puntas?
@@ -67,6 +67,14 @@ Una lección por día. Al publicar un tema, márcalo como [x] y anota id y fecha
 - [ ] ¿Por qué los gatos ven en la oscuridad?
 - [ ] ¿Cómo se fabrica el vidrio?
 - [ ] ¿Qué fue la Expedición Libertadora del Perú?
+- [ ] ¿Por qué la leche se rebalsa al hervir y el agua no?
+- [ ] ¿Por qué vemos el relámpago antes de oír el trueno?
+- [ ] ¿Por qué las abejas hacen panales hexagonales?
+- [ ] ¿Por qué el cobre es tan importante para Chile?
+- [ ] ¿Cómo se forman las nubes?
+- [ ] ¿Qué es la UTM y para qué se usa?
+- [ ] ¿Cómo lee un código de barras la caja del supermercado?
+- [ ] ¿Qué fue la Primera Junta Nacional de Gobierno de 1810?
 
 Cuando queden menos de 14 temas pendientes, la producción agrega nuevos temas cotidianos de cualquier disciplina, sin repetir los ya publicados, y los anota aquí.
 
@@ -77,3 +85,5 @@ Ampliado el 11-11-2026 (lote 6): se agregaron ocho temas nuevos porque quedaban 
 Ampliado el 18-11-2026 (lote 7): se agregaron ocho temas nuevos porque quedaban menos de 14 pendientes.
 
 Ampliado el 25-11-2026 (lote 8): se agregaron ocho temas nuevos porque quedaban menos de 14 pendientes.
+
+Ampliado el 02-12-2026 (lote 9): se agregaron ocho temas nuevos porque quedaban menos de 14 pendientes.

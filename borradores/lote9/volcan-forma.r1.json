@@ -1,0 +1,194 @@
+{
+  "schemaVersion": "2.0",
+  "id": "volcan-forma",
+  "revision": 1,
+  "idioma": "es-CL",
+  "disciplina": "Ciencias de la Tierra",
+  "familia": "geografia",
+  "titulo": "¿Cómo se forma un volcán?",
+  "subtitulo": "Roca derretida que sube, sale y se acumula capa sobre capa.",
+  "minutosEstimados": 5,
+  "tarjetas": [
+    {
+      "id": "c1",
+      "tipo": "portada",
+      "titulo": "¿Cómo se forma un volcán?",
+      "texto": "Un volcán es una montaña que se construye con lo que sale desde las profundidades de la Tierra. ¿Cómo se forma?",
+      "fuenteIds": [
+        "usgs-tipos"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Un volcán en corte: desde las profundidades sube material que sale por arriba y construye la montaña</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"volcan-forma-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><line x1=\"0\" y1=\"150\" x2=\"320\" y2=\"150\" class=\"as-svg__ink\" /><path d=\"M40 150 L142 60 L178 60 L280 150 Z\" class=\"as-svg__warm\"/><path d=\"M40 150 L142 60 L178 60 L280 150 Z\" class=\"as-svg__ink\"/><ellipse cx=\"160\" cy=\"178\" rx=\"50\" ry=\"14\" class=\"as-svg__fill\"/><line x1=\"156\" y1=\"166\" x2=\"156\" y2=\"62\" class=\"as-svg__ink\" stroke-width=\"2\"/><line x1=\"164\" y1=\"166\" x2=\"164\" y2=\"62\" class=\"as-svg__ink\" stroke-width=\"2\"/><path d=\"M150 52 c-6 -8 6 -14 0 -22 c-6 -8 6 -14 0 -22\" class=\"as-svg__ink\" stroke-width=\"2\"/><path d=\"M164 52 c-6 -8 6 -14 0 -22 c-6 -8 6 -14 0 -22\" class=\"as-svg__ink\" stroke-width=\"2\"/><line x1=\"262\" y1=\"52\" x2=\"196\" y2=\"92\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"2\" marker-end=\"url(#volcan-forma-ah)\"/><text x=\"262\" y=\"40\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">se construye</text><text x=\"72\" y=\"30\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">¿cómo se forma?</text><text x=\"60\" y=\"192\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">profundidades</text></svg>"
+    },
+    {
+      "id": "c2",
+      "tipo": "idea",
+      "titulo": "Roca que se derrite",
+      "texto": "En las profundidades de la Tierra hace tanto calor que algunas rocas se derriten lentamente. Así se forma el magma, una sustancia espesa que fluye.",
+      "fuenteIds": [
+        "usgs-erupcion"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>En las profundidades hace tanto calor que algunas rocas se derriten lentamente y forman magma, una sustancia espesa que fluye</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"volcan-forma-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><rect x=\"20\" y=\"40\" width=\"44\" height=\"30\" rx=\"4\" class=\"as-svg__warm\"/><rect x=\"20\" y=\"40\" width=\"44\" height=\"30\" rx=\"4\" class=\"as-svg__ink\"/><rect x=\"70\" y=\"40\" width=\"44\" height=\"30\" rx=\"4\" class=\"as-svg__warm\"/><rect x=\"70\" y=\"40\" width=\"44\" height=\"30\" rx=\"4\" class=\"as-svg__ink\"/><rect x=\"120\" y=\"40\" width=\"44\" height=\"30\" rx=\"4\" class=\"as-svg__warm\"/><rect x=\"120\" y=\"40\" width=\"44\" height=\"30\" rx=\"4\" class=\"as-svg__ink\"/><rect x=\"170\" y=\"40\" width=\"44\" height=\"30\" rx=\"4\" class=\"as-svg__warm\"/><rect x=\"170\" y=\"40\" width=\"44\" height=\"30\" rx=\"4\" class=\"as-svg__ink\"/><rect x=\"220\" y=\"40\" width=\"44\" height=\"30\" rx=\"4\" class=\"as-svg__warm\"/><rect x=\"220\" y=\"40\" width=\"44\" height=\"30\" rx=\"4\" class=\"as-svg__ink\"/><rect x=\"270\" y=\"40\" width=\"44\" height=\"30\" rx=\"4\" class=\"as-svg__warm\"/><rect x=\"270\" y=\"40\" width=\"44\" height=\"30\" rx=\"4\" class=\"as-svg__ink\"/><path d=\"M40 150 C60 120 120 118 160 130 C210 144 250 120 290 140 L290 176 L40 176 Z\" class=\"as-svg__fill\"/><path d=\"M40 150 C60 120 120 118 160 130 C210 144 250 120 290 140 L290 176 L40 176 Z\" class=\"as-svg__ink\"/><line x1=\"160\" y1=\"76\" x2=\"160\" y2=\"116\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"2\" marker-end=\"url(#volcan-forma-ah)\"/><text x=\"230\" y=\"96\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">mucho calor</text><text x=\"70\" y=\"96\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">roca</text><text x=\"160\" y=\"160\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">magma</text><text x=\"160\" y=\"196\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">espeso, fluye</text></svg>"
+    },
+    {
+      "id": "c3",
+      "tipo": "idea",
+      "titulo": "El magma sube",
+      "texto": "Como es más liviano que la roca sólida que lo rodea, el magma sube y se junta en cámaras magmáticas. Parte de él sale por aberturas y grietas: afuera, se llama lava.",
+      "fuenteIds": [
+        "usgs-erupcion"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>El magma, más liviano que la roca, sube y se junta en una cámara magmática; luego sale por aberturas y grietas, y ya afuera se llama lava</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"volcan-forma-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><rect x=\"0\" y=\"110\" width=\"320\" height=\"90\" class=\"as-svg__soft\"/><line x1=\"0\" y1=\"110\" x2=\"320\" y2=\"110\" class=\"as-svg__ink\" stroke-width=\"2\"/><ellipse cx=\"120\" cy=\"168\" rx=\"56\" ry=\"18\" class=\"as-svg__fill\"/><ellipse cx=\"120\" cy=\"168\" rx=\"56\" ry=\"18\" class=\"as-svg__ink\"/><line x1=\"120\" y1=\"148\" x2=\"120\" y2=\"116\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"2\" marker-end=\"url(#volcan-forma-ah)\"/><path d=\"M90 110 C100 96 140 96 160 110 Z\" class=\"as-svg__warm\"/><path d=\"M90 110 C100 96 140 96 160 110 Z\" class=\"as-svg__ink\"/><text x=\"120\" y=\"86\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">lava</text><text x=\"250\" y=\"160\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">cámara</text><text x=\"250\" y=\"178\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">magmática</text><text x=\"250\" y=\"44\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">más liviano</text><text x=\"250\" y=\"62\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">que la roca:</text><text x=\"250\" y=\"80\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">sube</text></svg>"
+    },
+    {
+      "id": "c4",
+      "tipo": "pregunta",
+      "pregunta": "¿Cómo se llama el magma cuando ya salió a la superficie?",
+      "correctaId": "a",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Lava",
+          "retro": "¡Exacto! El magma que hizo erupción se llama lava."
+        },
+        {
+          "id": "b",
+          "texto": "Ceniza",
+          "retro": "No: el magma que salió a la superficie se llama lava."
+        },
+        {
+          "id": "c",
+          "texto": "Cráter",
+          "retro": "No: el magma que salió a la superficie se llama lava."
+        }
+      ],
+      "fuenteIds": [
+        "usgs-erupcion"
+      ]
+    },
+    {
+      "id": "c5",
+      "tipo": "idea",
+      "titulo": "Capa sobre capa",
+      "texto": "El volcán crece al acumularse lo que sale: lava, escoria y ceniza se suman a sus laderas. Los estratovolcanes, conos empinados, alternan capas de lava y de ceniza.",
+      "fuenteIds": [
+        "usgs-tipos"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Capa sobre capa: lava, escoria y ceniza se acumulan en las laderas y el volcán crece; un estratovolcán alterna capas de lava y ceniza</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"volcan-forma-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><path d=\"M8 176 L108 40 L132 40 L232 176 Z\" class=\"as-svg__warm\"/><path d=\"M8 176 L108 40 L132 40 L232 176 Z\" class=\"as-svg__ink\"/><path d=\"M30 176 L108 62 L132 62 L210 176 Z\" class=\"as-svg__fill\"/><path d=\"M30 176 L108 62 L132 62 L210 176 Z\" class=\"as-svg__ink\"/><path d=\"M52 176 L108 84 L132 84 L188 176 Z\" class=\"as-svg__warm\"/><path d=\"M52 176 L108 84 L132 84 L188 176 Z\" class=\"as-svg__ink\"/><path d=\"M74 176 L108 106 L132 106 L166 176 Z\" class=\"as-svg__fill\"/><path d=\"M74 176 L108 106 L132 106 L166 176 Z\" class=\"as-svg__ink\"/><text x=\"270\" y=\"70\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">capa sobre</text><text x=\"270\" y=\"88\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">capa</text><text x=\"270\" y=\"130\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">lava, escoria</text><text x=\"270\" y=\"148\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">y ceniza</text><line x1=\"226\" y1=\"138\" x2=\"196\" y2=\"138\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"2\" marker-end=\"url(#volcan-forma-ah)\"/><text x=\"120\" y=\"194\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">estratovolcán</text></svg>"
+    },
+    {
+      "id": "c6",
+      "tipo": "pregunta",
+      "pregunta": "¿Qué magma produce las erupciones explosivas?",
+      "correctaId": "b",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "El líquido y fluido",
+          "retro": "No: de ese magma los gases escapan fácilmente y la lava fluye. Las explosivas vienen del magma espeso y pegajoso."
+        },
+        {
+          "id": "b",
+          "texto": "El espeso y pegajoso, porque sus gases no escapan fácilmente",
+          "retro": "¡Así es! La presión aumenta hasta que los gases escapan con violencia."
+        },
+        {
+          "id": "c",
+          "texto": "Ninguno: las erupciones nunca son explosivas",
+          "retro": "No: algunas sí lo son. Las explosivas vienen del magma espeso y pegajoso, que no deja escapar sus gases."
+        }
+      ],
+      "fuenteIds": [
+        "usgs-erupcion"
+      ]
+    },
+    {
+      "id": "c7",
+      "tipo": "revelar",
+      "titulo": "Un volcán que nació en un campo",
+      "texto": "¿Se ha visto nacer un volcán?",
+      "revelado": "Sí. En 1943 empezó a crecer un volcán en un campo cerca del pueblo de Parícutin, en México. En nueve años de actividad formó un cono de unos 366 metros (1.200 pies) de alto.",
+      "fuenteIds": [
+        "usgs-tipos"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>En 1943 empezó a crecer un volcán en un campo cerca de Parícutin, México; en nueve años formó un cono de unos 366 metros</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"volcan-forma-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><rect x=\"0\" y=\"150\" width=\"320\" height=\"50\" class=\"as-svg__soft\"/><line x1=\"0\" y1=\"150\" x2=\"320\" y2=\"150\" class=\"as-svg__ink\" stroke-width=\"2\"/><line x1=\"20\" y1=\"150\" x2=\"30\" y2=\"140\" class=\"as-svg__ink\" stroke-width=\"2\"/><line x1=\"42\" y1=\"150\" x2=\"52\" y2=\"140\" class=\"as-svg__ink\" stroke-width=\"2\"/><line x1=\"64\" y1=\"150\" x2=\"74\" y2=\"140\" class=\"as-svg__ink\" stroke-width=\"2\"/><line x1=\"86\" y1=\"150\" x2=\"96\" y2=\"140\" class=\"as-svg__ink\" stroke-width=\"2\"/><path d=\"M150 150 L206 60 L234 60 L290 150 Z\" class=\"as-svg__warm\"/><path d=\"M150 150 L206 60 L234 60 L290 150 Z\" class=\"as-svg__ink\"/><path d=\"M212 50 c-6 -8 6 -14 0 -22 c-6 -8 6 -14 0 -22\" class=\"as-svg__ink\" stroke-width=\"2\"/><path d=\"M226 50 c-6 -8 6 -14 0 -22 c-6 -8 6 -14 0 -22\" class=\"as-svg__ink\" stroke-width=\"2\"/><text x=\"60\" y=\"60\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">1943:</text><text x=\"60\" y=\"80\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">un campo</text><text x=\"60\" y=\"98\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">en México</text><line x1=\"290\" y1=\"150\" x2=\"290\" y2=\"64\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"2\" marker-end=\"url(#volcan-forma-ah)\"/><text x=\"220\" y=\"174\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">9 años: unos 366 m</text></svg>"
+    },
+    {
+      "id": "c8",
+      "tipo": "dato",
+      "texto": "En Chile hay entre 87 y 92 sistemas volcánicos geológicamente activos. Sernageomin vigila 43 de ellos las 24 horas del día.",
+      "fuenteIds": [
+        "sernageomin-rnvv"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>En Chile hay entre 87 y 92 sistemas volcánicos activos; Sernageomin vigila 43 de ellos las 24 horas del día</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><path d=\"M10 100 L22 74 L30 74 L42 100 Z\" class=\"as-svg__warm\"/><path d=\"M10 100 L22 74 L30 74 L42 100 Z\" class=\"as-svg__ink\"/><path d=\"M48 100 L60 74 L68 74 L80 100 Z\" class=\"as-svg__warm\"/><path d=\"M48 100 L60 74 L68 74 L80 100 Z\" class=\"as-svg__ink\"/><path d=\"M86 100 L98 74 L106 74 L118 100 Z\" class=\"as-svg__warm\"/><path d=\"M86 100 L98 74 L106 74 L118 100 Z\" class=\"as-svg__ink\"/><path d=\"M124 100 L136 74 L144 74 L156 100 Z\" class=\"as-svg__warm\"/><path d=\"M124 100 L136 74 L144 74 L156 100 Z\" class=\"as-svg__ink\"/><path d=\"M162 100 L174 74 L182 74 L194 100 Z\" class=\"as-svg__warm\"/><path d=\"M162 100 L174 74 L182 74 L194 100 Z\" class=\"as-svg__ink\"/><path d=\"M200 100 L212 74 L220 74 L232 100 Z\" class=\"as-svg__warm\"/><path d=\"M200 100 L212 74 L220 74 L232 100 Z\" class=\"as-svg__ink\"/><path d=\"M238 100 L250 74 L258 74 L270 100 Z\" class=\"as-svg__warm\"/><path d=\"M238 100 L250 74 L258 74 L270 100 Z\" class=\"as-svg__ink\"/><path d=\"M276 100 L288 74 L296 74 L308 100 Z\" class=\"as-svg__warm\"/><path d=\"M276 100 L288 74 L296 74 L308 100 Z\" class=\"as-svg__ink\"/><line x1=\"10\" y1=\"100\" x2=\"310\" y2=\"100\" class=\"as-svg__ink\" stroke-width=\"2\"/><text x=\"160\" y=\"46\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">87 a 92 volcanes activos</text><circle cx=\"80\" cy=\"148\" r=\"18\" class=\"as-svg__soft\"/><circle cx=\"80\" cy=\"148\" r=\"18\" class=\"as-svg__ink\"/><circle cx=\"80\" cy=\"148\" r=\"7\" class=\"as-svg__fill\"/><circle cx=\"80\" cy=\"148\" r=\"7\" class=\"as-svg__ink\"/><text x=\"200\" y=\"142\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">43 vigilados</text><text x=\"200\" y=\"162\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">las 24 horas</text></svg>"
+    }
+  ],
+  "resumen": {
+    "titulo": "El volcán",
+    "puntos": [
+      "En las profundidades, algunas rocas se derriten y forman magma.",
+      "El magma, más liviano que la roca, sube y sale por aberturas: afuera se llama lava.",
+      "Capa sobre capa de lava, escoria y ceniza, el volcán crece."
+    ]
+  },
+  "fuentes": [
+    {
+      "id": "usgs-erupcion",
+      "entidad": "Servicio Geológico de EE. UU. (USGS)",
+      "titulo": "How Do Volcanoes Erupt?",
+      "url": "https://www.usgs.gov/faqs/how-do-volcanoes-erupt",
+      "ubicacion": "Respuesta completa",
+      "afirmaciones": [
+        "En las profundidades de la Tierra hace tanto calor que algunas rocas se derriten lentamente y forman una sustancia espesa que fluye, el magma",
+        "Como es más liviano que la roca sólida que lo rodea, el magma sube y se junta en cámaras magmáticas; parte sale por aberturas y grietas a la superficie",
+        "El magma que hizo erupción se llama lava",
+        "Si el magma es líquido, los gases escapan fácilmente y la lava fluye; si es espeso y pegajoso, los gases no escapan fácilmente, la presión aumenta y escapan con violencia, en una explosión"
+      ],
+      "respalda": [
+        "c2",
+        "c3",
+        "c4",
+        "c6"
+      ],
+      "consultadaEl": "2026-12-02"
+    },
+    {
+      "id": "usgs-tipos",
+      "entidad": "Servicio Geológico de EE. UU. (USGS)",
+      "titulo": "Volcanoes: Principal Types of Volcanoes",
+      "url": "https://pubs.usgs.gov/gip/volc/types.html",
+      "ubicacion": "Secciones Cinder cones y Composite volcanoes",
+      "afirmaciones": [
+        "El volcán se construye por la acumulación del material que sale por el conducto y crece a medida que lava, escoria, ceniza y otros materiales se suman a sus laderas",
+        "Los volcanes compuestos o estratovolcanes son conos empinados formados por capas alternadas de lava, ceniza volcánica, escoria, bloques y bombas; el magma sube desde un reservorio en la corteza",
+        "En 1943 un cono de escoria empezó a crecer en una granja cerca del pueblo de Parícutin, en México, hasta 1.200 pies de altura; tuvo 9 años de actividad",
+        "Cálculo propio: 1.200 pies × 0,3048 = 365,76 metros, unos 366 metros"
+      ],
+      "respalda": [
+        "c1",
+        "c5",
+        "c7"
+      ],
+      "consultadaEl": "2026-12-02"
+    },
+    {
+      "id": "sernageomin-rnvv",
+      "entidad": "Servicio Nacional de Geología y Minería (Sernageomin)",
+      "titulo": "Red Nacional de Vigilancia Volcánica (RNVV)",
+      "url": "https://rnvv.sernageomin.cl/rnvv",
+      "ubicacion": "Departamento RNVV e Información volcánica",
+      "afirmaciones": [
+        "La RNVV mantiene vigilancia en tiempo real de los volcanes más activos de Chile, con monitoreo instrumental continuo las 24 horas del día, los 7 días de la semana, en 43 volcanes priorizados",
+        "El Ranking de Riesgo Específico de Volcanes Activos de Chile clasifica los 87-92 sistemas volcánicos geológicamente activos del país"
+      ],
+      "respalda": [
+        "c8"
+      ],
+      "consultadaEl": "2026-12-02"
+    }
+  ],
+  "controlEditorial": {
+    "estado": "borrador",
+    "revisadoPor": null,
+    "fechaRevision": null
+  }
+}

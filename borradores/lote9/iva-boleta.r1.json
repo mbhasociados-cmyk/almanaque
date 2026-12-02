@@ -1,0 +1,180 @@
+{
+  "schemaVersion": "2.0",
+  "id": "iva-boleta",
+  "revision": 1,
+  "idioma": "es-CL",
+  "disciplina": "Economía cotidiana",
+  "familia": "economia",
+  "titulo": "¿Cómo se calcula el IVA de una boleta?",
+  "subtitulo": "En la boleta, el 19% de IVA ya viene dentro del precio.",
+  "minutosEstimados": 5,
+  "tarjetas": [
+    {
+      "id": "c1",
+      "tipo": "portada",
+      "titulo": "¿Cómo se calcula el IVA de una boleta?",
+      "texto": "El precio de una boleta ya trae el IVA incluido. ¿Cuánto es ese impuesto y cómo se saca la cuenta?",
+      "fuenteIds": [
+        "sii-oficio"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Una boleta: su precio total ya trae el IVA incluido</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"iva-boleta-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><path d=\"M40 26 L144 26 L144 166 L144 166 L131 171 L118 166 L105 171 L92 166 L79 171 L66 166 L53 171 L40 166 Z\" class=\"as-svg__warm\"/><path d=\"M40 26 L144 26 L144 166 L144 166 L131 171 L118 166 L105 171 L92 166 L79 171 L66 166 L53 171 L40 166 Z\" class=\"as-svg__ink\"/><text x=\"92.0\" y=\"48\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">boleta</text><line x1=\"52\" y1=\"62\" x2=\"132\" y2=\"62\" class=\"as-svg__ink\" /><line x1=\"52\" y1=\"76\" x2=\"132\" y2=\"76\" class=\"as-svg__ink\" /><line x1=\"52\" y1=\"90\" x2=\"132\" y2=\"90\" class=\"as-svg__ink\" /><text x=\"92\" y=\"108\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">precio</text><rect x=\"56\" y=\"116\" width=\"72\" height=\"28\" rx=\"6\" class=\"as-svg__fill\"/><rect x=\"56\" y=\"116\" width=\"72\" height=\"28\" rx=\"6\" class=\"as-svg__ink\"/><text x=\"92\" y=\"136\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">IVA</text><line x1=\"200\" y1=\"134\" x2=\"134\" y2=\"134\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"2\" marker-end=\"url(#iva-boleta-ah)\"/><text x=\"240\" y=\"60\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">¿cuánto es?</text><text x=\"250\" y=\"100\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">va</text><text x=\"250\" y=\"120\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">incluido</text></svg>"
+    },
+    {
+      "id": "c2",
+      "tipo": "idea",
+      "titulo": "Un recargo del 19%",
+      "texto": "El IVA es un recargo del 19% que se suma al precio que fija el vendedor de un bien o servicio.",
+      "fuenteIds": [
+        "sii-educa"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>El IVA es un recargo del 19 por ciento que se suma al precio que fija el vendedor</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"iva-boleta-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><rect x=\"20\" y=\"70\" width=\"170\" height=\"50\" rx=\"6\" class=\"as-svg__warm\"/><rect x=\"20\" y=\"70\" width=\"170\" height=\"50\" rx=\"6\" class=\"as-svg__ink\"/><text x=\"105\" y=\"101\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">precio del vendedor</text><rect x=\"196\" y=\"70\" width=\"44\" height=\"50\" rx=\"6\" class=\"as-svg__fill\"/><rect x=\"196\" y=\"70\" width=\"44\" height=\"50\" rx=\"6\" class=\"as-svg__ink\"/><text x=\"218\" y=\"101\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">19%</text><text x=\"218\" y=\"150\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">IVA:</text><text x=\"218\" y=\"170\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">un recargo</text><text x=\"160\" y=\"46\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">se suma</text></svg>"
+    },
+    {
+      "id": "c3",
+      "tipo": "idea",
+      "titulo": "Boleta y factura",
+      "texto": "En la factura, el IVA se escribe por separado. En la boleta, en cambio, va incluido en el precio.",
+      "fuenteIds": [
+        "sii-oficio"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>En la factura el IVA aparece por separado; en la boleta va incluido en el precio</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><path d=\"M30 24 L140 24 L140 160 L140 160 L126.2 165 L112.5 160 L98.8 165 L85 160 L71.2 165 L57.5 160 L43.8 165 L30 160 Z\" class=\"as-svg__warm\"/><path d=\"M30 24 L140 24 L140 160 L140 160 L126.2 165 L112.5 160 L98.8 165 L85 160 L71.2 165 L57.5 160 L43.8 165 L30 160 Z\" class=\"as-svg__ink\"/><text x=\"85.0\" y=\"46\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">factura</text><line x1=\"42\" y1=\"60\" x2=\"128\" y2=\"60\" class=\"as-svg__ink\" /><line x1=\"42\" y1=\"74\" x2=\"128\" y2=\"74\" class=\"as-svg__ink\" /><line x1=\"42\" y1=\"88\" x2=\"128\" y2=\"88\" class=\"as-svg__ink\" /><text x=\"85\" y=\"186\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">IVA por separado</text><rect x=\"42\" y=\"108\" width=\"86\" height=\"20\" rx=\"4\" class=\"as-svg__soft\"/><rect x=\"42\" y=\"108\" width=\"86\" height=\"20\" rx=\"4\" class=\"as-svg__ink\"/><rect x=\"42\" y=\"132\" width=\"86\" height=\"20\" rx=\"4\" class=\"as-svg__fill\"/><rect x=\"42\" y=\"132\" width=\"86\" height=\"20\" rx=\"4\" class=\"as-svg__ink\"/><text x=\"85\" y=\"147\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">IVA</text><path d=\"M180 24 L290 24 L290 160 L290 160 L276.2 165 L262.5 160 L248.8 165 L235 160 L221.2 165 L207.5 160 L193.8 165 L180 160 Z\" class=\"as-svg__warm\"/><path d=\"M180 24 L290 24 L290 160 L290 160 L276.2 165 L262.5 160 L248.8 165 L235 160 L221.2 165 L207.5 160 L193.8 165 L180 160 Z\" class=\"as-svg__ink\"/><text x=\"235.0\" y=\"46\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">boleta</text><line x1=\"192\" y1=\"60\" x2=\"278\" y2=\"60\" class=\"as-svg__ink\" /><line x1=\"192\" y1=\"74\" x2=\"278\" y2=\"74\" class=\"as-svg__ink\" /><line x1=\"192\" y1=\"88\" x2=\"278\" y2=\"88\" class=\"as-svg__ink\" /><rect x=\"186\" y=\"108\" width=\"98\" height=\"44\" rx=\"4\" class=\"as-svg__soft\"/><rect x=\"186\" y=\"108\" width=\"98\" height=\"44\" rx=\"4\" class=\"as-svg__ink\"/><text x=\"235\" y=\"128\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">precio con</text><text x=\"235\" y=\"146\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">IVA incluido</text></svg>"
+    },
+    {
+      "id": "c4",
+      "tipo": "pregunta",
+      "pregunta": "Una boleta dice $1.190 en total. ¿Cuánto de eso es IVA?",
+      "correctaId": "b",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "$226, el 19% de $1.190",
+          "retro": "No: el 19% se calcula sobre el precio sin impuesto, que es $1.000. El IVA es $190."
+        },
+        {
+          "id": "b",
+          "texto": "$190",
+          "retro": "¡Exacto! El precio sin impuesto es $1.000, y el 19% de $1.000 son $190: en total, $1.190."
+        },
+        {
+          "id": "c",
+          "texto": "$119",
+          "retro": "No: el precio sin impuesto es $1.000, y el 19% de $1.000 son $190."
+        }
+      ],
+      "fuenteIds": [
+        "sii-educa"
+      ]
+    },
+    {
+      "id": "c5",
+      "tipo": "idea",
+      "titulo": "El truco: dividir por 1,19",
+      "texto": "Para sacar el IVA de una boleta, divide el total por 1,19: así obtienes el valor sin impuesto. La diferencia con el total es el IVA. Por ejemplo, $5.950 son $5.000 más $950 de IVA.",
+      "fuenteIds": [
+        "sii-educa"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Un total de 5.950 pesos dividido por 1,19 da 5.000 pesos sin impuesto; los 950 que faltan son el IVA</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"iva-boleta-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><rect x=\"20\" y=\"30\" width=\"280\" height=\"40\" rx=\"6\" class=\"as-svg__warm\"/><rect x=\"20\" y=\"30\" width=\"280\" height=\"40\" rx=\"6\" class=\"as-svg__ink\"/><text x=\"160\" y=\"56\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">total: $5.950</text><line x1=\"160\" y1=\"74\" x2=\"160\" y2=\"100\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"2\" marker-end=\"url(#iva-boleta-ah)\"/><text x=\"214\" y=\"92\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">÷ 1,19</text><rect x=\"20\" y=\"108\" width=\"216\" height=\"40\" rx=\"6\" class=\"as-svg__soft\"/><rect x=\"20\" y=\"108\" width=\"216\" height=\"40\" rx=\"6\" class=\"as-svg__ink\"/><text x=\"128\" y=\"134\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">sin impuesto: $5.000</text><rect x=\"240\" y=\"108\" width=\"60\" height=\"40\" rx=\"6\" class=\"as-svg__fill\"/><rect x=\"240\" y=\"108\" width=\"60\" height=\"40\" rx=\"6\" class=\"as-svg__ink\"/><text x=\"270\" y=\"134\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">$950</text><text x=\"270\" y=\"172\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">IVA</text><text x=\"120\" y=\"180\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">la diferencia es el IVA</text></svg>"
+    },
+    {
+      "id": "c6",
+      "tipo": "pregunta",
+      "pregunta": "¿Quién soporta finalmente el IVA?",
+      "correctaId": "a",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "El consumidor final",
+          "retro": "¡Así es! El impuesto se traslada por la cadena de venta y lo soporta, al final, el consumidor."
+        },
+        {
+          "id": "b",
+          "texto": "Solo la fábrica que hizo el producto",
+          "retro": "No: el impuesto se traslada por la cadena hasta el consumidor final, que es quien lo soporta."
+        },
+        {
+          "id": "c",
+          "texto": "El banco con que se paga",
+          "retro": "No: lo soporta el consumidor final."
+        }
+      ],
+      "fuenteIds": [
+        "sii-educa"
+      ]
+    },
+    {
+      "id": "c7",
+      "tipo": "revelar",
+      "titulo": "¿Siempre fue 19%?",
+      "texto": "¿El IVA en Chile siempre ha sido de 19%?",
+      "revelado": "No. La Ley 19.888 lo subió de 18% a 19% a partir del 1 de octubre de 2003.",
+      "fuenteIds": [
+        "sii-oficio"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>La tasa del IVA subió de 18 a 19 por ciento a partir del 1 de octubre de 2003, por la Ley 19.888</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"iva-boleta-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><line x1=\"30\" y1=\"160\" x2=\"290\" y2=\"160\" class=\"as-svg__ink\" stroke-width=\"2\"/><rect x=\"50\" y=\"100\" width=\"90\" height=\"60\" rx=\"4\" class=\"as-svg__warm\"/><rect x=\"50\" y=\"100\" width=\"90\" height=\"60\" rx=\"4\" class=\"as-svg__ink\"/><text x=\"95\" y=\"134\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"18\">18%</text><rect x=\"180\" y=\"88\" width=\"90\" height=\"72\" rx=\"4\" class=\"as-svg__fill\"/><rect x=\"180\" y=\"88\" width=\"90\" height=\"72\" rx=\"4\" class=\"as-svg__ink\"/><text x=\"225\" y=\"128\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"18\">19%</text><line x1=\"142\" y1=\"120\" x2=\"176\" y2=\"112\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"2\" marker-end=\"url(#iva-boleta-ah)\"/><text x=\"225\" y=\"182\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">desde el 1-10-2003</text><text x=\"160\" y=\"40\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">Ley 19.888</text></svg>"
+    },
+    {
+      "id": "c8",
+      "tipo": "dato",
+      "texto": "El IVA se genera en cada etapa de la venta. Cada mes, las empresas restan al IVA de sus ventas (débito fiscal) el IVA de sus compras (crédito fiscal), y pagan la diferencia.",
+      "fuenteIds": [
+        "sii-educa"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>En cada etapa, la empresa paga cada mes la diferencia entre el IVA de sus ventas, el débito fiscal, y el IVA de sus compras, el crédito fiscal</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"iva-boleta-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><rect x=\"110\" y=\"22\" width=\"100\" height=\"34\" rx=\"6\" class=\"as-svg__warm\"/><rect x=\"110\" y=\"22\" width=\"100\" height=\"34\" rx=\"6\" class=\"as-svg__ink\"/><text x=\"160\" y=\"45\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">empresa</text><line x1=\"60\" y1=\"104\" x2=\"116\" y2=\"60\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"2\" marker-end=\"url(#iva-boleta-ah)\"/><text x=\"60\" y=\"124\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">IVA compras</text><text x=\"60\" y=\"142\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">crédito fiscal</text><line x1=\"204\" y1=\"60\" x2=\"260\" y2=\"104\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"2\" marker-end=\"url(#iva-boleta-ah)\"/><text x=\"260\" y=\"124\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">IVA ventas</text><text x=\"260\" y=\"142\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">débito fiscal</text><text x=\"160\" y=\"90\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">cada mes:</text><rect x=\"84\" y=\"160\" width=\"152\" height=\"30\" rx=\"6\" class=\"as-svg__fill\"/><rect x=\"84\" y=\"160\" width=\"152\" height=\"30\" rx=\"6\" class=\"as-svg__ink\"/><text x=\"160\" y=\"181\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">paga la diferencia</text></svg>"
+    }
+  ],
+  "resumen": {
+    "titulo": "El IVA de una boleta",
+    "puntos": [
+      "El IVA es un recargo del 19% sobre el precio que fija el vendedor.",
+      "En la boleta va incluido: si divides el total por 1,19, obtienes el valor sin impuesto.",
+      "Lo soporta el consumidor final, aunque se genera en cada etapa de la venta."
+    ]
+  },
+  "fuentes": [
+    {
+      "id": "sii-educa",
+      "entidad": "Servicio de Impuestos Internos (SII Educa)",
+      "titulo": "Tipos de impuestos: ¿Cuáles son los impuestos que pagamos en Chile?",
+      "url": "https://www.sii.cl/siieduca/aprende-con-nosotros/tipos-de-impuestos-en-chile.html",
+      "ubicacion": "Secciones Clasificación de los impuestos y Principales Impuestos Indirectos",
+      "afirmaciones": [
+        "IVA: recargo del 19% al monto del precio final determinado por el vendedor de un bien o servicio",
+        "El impuesto actúa en cadena, trasladándose desde el vendedor al comprador; el consumidor final es quien lo soporta",
+        "El monto a pagar surge de la diferencia entre el débito fiscal (impuestos recargados en las ventas de un mes) y el crédito fiscal (impuesto recargado en las facturas de compras)",
+        "Cálculo propio: un precio sin impuesto de $1.000 más 19% ($190) da $1.190; el 19% de $1.190 sería $226,10",
+        "Cálculo propio: $5.950 ÷ 1,19 = $5.000; $5.950 − $5.000 = $950, que es el 19% de $5.000"
+      ],
+      "respalda": [
+        "c2",
+        "c4",
+        "c5",
+        "c6",
+        "c8"
+      ],
+      "consultadaEl": "2026-12-02"
+    },
+    {
+      "id": "sii-oficio",
+      "entidad": "Servicio de Impuestos Internos",
+      "titulo": "Oficio N° 1.500, de 30-03-2004: interpretación de la Ley N° 19.888, que aumentó la tasa del IVA de 18% a 19%",
+      "url": "https://www.sii.cl/pagina/jurisprudencia/adminis/2004/ventas/ja702.htm",
+      "ubicacion": "Puntos 3 y 4",
+      "afirmaciones": [
+        "El artículo 14 del D.L. N° 825, modificado por la Ley N° 19.888, establece una tasa de IVA de 19% a contar del 1 de octubre de 2003",
+        "La Ley N° 19.888 aumentó la tasa del IVA de 18% a 19%",
+        "Artículo 69 del D.L. N° 825: el impuesto deberá indicarse separadamente en las facturas; tratándose de boletas, el impuesto deberá incluirse en el precio"
+      ],
+      "respalda": [
+        "c1",
+        "c3",
+        "c7"
+      ],
+      "consultadaEl": "2026-12-02"
+    }
+  ],
+  "controlEditorial": {
+    "estado": "borrador",
+    "revisadoPor": null,
+    "fechaRevision": null
+  }
+}

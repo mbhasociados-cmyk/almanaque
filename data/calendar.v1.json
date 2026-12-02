@@ -256,6 +256,41 @@
       "fecha": "2026-12-08",
       "id": "violeta-parra",
       "revision": 1
+    },
+    {
+      "fecha": "2026-12-09",
+      "id": "iva-boleta",
+      "revision": 1
+    },
+    {
+      "fecha": "2026-12-10",
+      "id": "cruz-del-sur",
+      "revision": 1
+    },
+    {
+      "fecha": "2026-12-11",
+      "id": "ampolleta-led",
+      "revision": 1
+    },
+    {
+      "fecha": "2026-12-12",
+      "id": "via-lactea",
+      "revision": 1
+    },
+    {
+      "fecha": "2026-12-13",
+      "id": "cebolla-llorar",
+      "revision": 1
+    },
+    {
+      "fecha": "2026-12-14",
+      "id": "banco-central",
+      "revision": 1
+    },
+    {
+      "fecha": "2026-12-15",
+      "id": "volcan-forma",
+      "revision": 1
     }
   ]
 }

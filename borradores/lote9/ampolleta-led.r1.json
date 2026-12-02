@@ -1,0 +1,197 @@
+{
+  "schemaVersion": "2.0",
+  "id": "ampolleta-led",
+  "revision": 1,
+  "idioma": "es-CL",
+  "disciplina": "Tecnología",
+  "familia": "tecnologia",
+  "titulo": "¿Cómo funciona una ampolleta LED?",
+  "subtitulo": "Un pequeño semiconductor convierte la electricidad directamente en luz.",
+  "minutosEstimados": 5,
+  "tarjetas": [
+    {
+      "id": "c1",
+      "tipo": "portada",
+      "titulo": "¿Cómo funciona una ampolleta LED?",
+      "texto": "Las ampolletas LED dan una luz blanca brillante, duran mucho y gastan poca energía. ¿Cómo lo logran?",
+      "fuenteIds": [
+        "nobel-prensa"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Una ampolleta LED encendida: luz blanca brillante, larga duración y poco gasto de energía</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><path d=\"M69.3 131.1 C67 117.3 44 108.1 44 82.8 A46 46 0 0 1 136 82.8 C136 108.1 113 117.3 110.7 131.1 Z\" class=\"as-svg__soft\"/><path d=\"M69.3 131.1 C67 117.3 44 108.1 44 82.8 A46 46 0 0 1 136 82.8 C136 108.1 113 117.3 110.7 131.1 Z\" class=\"as-svg__ink\"/><rect x=\"69.3\" y=\"131.1\" width=\"41.4\" height=\"20.7\" rx=\"3\" class=\"as-svg__warm\"/><rect x=\"69.3\" y=\"131.1\" width=\"41.4\" height=\"20.7\" rx=\"3\" class=\"as-svg__ink\"/><rect x=\"78\" y=\"86\" width=\"24\" height=\"14\" rx=\"3\" class=\"as-svg__fill\"/><rect x=\"78\" y=\"86\" width=\"24\" height=\"14\" rx=\"3\" class=\"as-svg__ink\"/><line x1=\"35.3\" y1=\"67.8\" x2=\"21.7\" y2=\"64.7\" class=\"as-svg__ink\" stroke-width=\"2\"/><line x1=\"65.5\" y1=\"29.7\" x2=\"59.3\" y2=\"17.1\" class=\"as-svg__ink\" stroke-width=\"2\"/><line x1=\"114.1\" y1=\"29.4\" x2=\"120.1\" y2=\"16.8\" class=\"as-svg__ink\" stroke-width=\"2\"/><line x1=\"144.5\" y1=\"67.3\" x2=\"158.2\" y2=\"64.1\" class=\"as-svg__ink\" stroke-width=\"2\"/><line x1=\"133.9\" y1=\"114.7\" x2=\"144.9\" y2=\"123.4\" class=\"as-svg__ink\" stroke-width=\"2\"/><line x1=\"90.3\" y1=\"136\" x2=\"90.3\" y2=\"150\" class=\"as-svg__ink\" stroke-width=\"2\"/><line x1=\"46.4\" y1=\"115.1\" x2=\"35.5\" y2=\"123.9\" class=\"as-svg__ink\" stroke-width=\"2\"/><text x=\"236\" y=\"66\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">luz blanca</text><text x=\"236\" y=\"102\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">dura mucho</text><text x=\"236\" y=\"138\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">poca energía</text></svg>"
+    },
+    {
+      "id": "c2",
+      "tipo": "idea",
+      "titulo": "La ampolleta de antes",
+      "texto": "En una ampolleta incandescente, la corriente calienta un filamento hasta que brilla. La mayor parte de la electricidad se vuelve calor y solo una pequeña parte, luz.",
+      "fuenteIds": [
+        "nobel-divulgacion"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Ampolleta incandescente: la corriente calienta un filamento hasta que brilla; la mayor parte de la electricidad se vuelve calor y solo una pequeña parte, luz</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"ampolleta-led-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><path d=\"M60.2 123.4 C58 110.2 36 101.4 36 77.2 A44 44 0 0 1 124 77.2 C124 101.4 102 110.2 99.8 123.4 Z\" class=\"as-svg__soft\"/><path d=\"M60.2 123.4 C58 110.2 36 101.4 36 77.2 A44 44 0 0 1 124 77.2 C124 101.4 102 110.2 99.8 123.4 Z\" class=\"as-svg__ink\"/><rect x=\"60.2\" y=\"123.4\" width=\"39.6\" height=\"19.8\" rx=\"3\" class=\"as-svg__warm\"/><rect x=\"60.2\" y=\"123.4\" width=\"39.6\" height=\"19.8\" rx=\"3\" class=\"as-svg__ink\"/><path d=\"M66 100 L72 84 L78 100 L84 84 L90 100 L94 90\" class=\"as-svg__ink\" stroke-width=\"2.5\"/><text x=\"80\" y=\"30\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">filamento caliente</text><path d=\"M140 72 L218 62 L216 52 L242 66 L220 82 L219 74 L141 88 Z\" class=\"as-svg__fill\"/><path d=\"M140 72 L218 62 L216 52 L242 66 L220 82 L219 74 L141 88 Z\" class=\"as-svg__ink\"/><text x=\"282\" y=\"64\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">calor</text><text x=\"282\" y=\"82\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">(la mayor</text><text x=\"282\" y=\"100\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">parte)</text><line x1=\"140\" y1=\"118\" x2=\"228\" y2=\"142\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"2\" marker-end=\"url(#ampolleta-led-ah)\"/><text x=\"266\" y=\"150\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">luz</text><text x=\"266\" y=\"168\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">(poca)</text></svg>"
+    },
+    {
+      "id": "c3",
+      "tipo": "idea",
+      "titulo": "Luz directa de un semiconductor",
+      "texto": "Un LED tiene capas de material semiconductor. La corriente empuja electrones desde una capa y \"huecos\" desde otra; cuando se encuentran en la capa del medio, se produce luz.",
+      "fuenteIds": [
+        "nobel-divulgacion"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Un LED por dentro: capas de semiconductor; los electrones de una capa y los huecos de otra se encuentran en la capa del medio y se produce luz</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"ampolleta-led-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><rect x=\"30\" y=\"40\" width=\"170\" height=\"34\" rx=\"4\" class=\"as-svg__soft\"/><rect x=\"30\" y=\"40\" width=\"170\" height=\"34\" rx=\"4\" class=\"as-svg__ink\"/><rect x=\"30\" y=\"78\" width=\"170\" height=\"30\" rx=\"4\" class=\"as-svg__fill\"/><rect x=\"30\" y=\"78\" width=\"170\" height=\"30\" rx=\"4\" class=\"as-svg__ink\"/><rect x=\"30\" y=\"112\" width=\"170\" height=\"34\" rx=\"4\" class=\"as-svg__soft\"/><rect x=\"30\" y=\"112\" width=\"170\" height=\"34\" rx=\"4\" class=\"as-svg__ink\"/><circle cx=\"50\" cy=\"57\" r=\"4\" class=\"as-svg__label\"/><circle cx=\"80\" cy=\"57\" r=\"4\" class=\"as-svg__label\"/><circle cx=\"110\" cy=\"57\" r=\"4\" class=\"as-svg__label\"/><circle cx=\"140\" cy=\"57\" r=\"4\" class=\"as-svg__label\"/><circle cx=\"170\" cy=\"57\" r=\"4\" class=\"as-svg__label\"/><circle cx=\"50\" cy=\"129\" r=\"4\" class=\"as-svg__ink\"/><circle cx=\"80\" cy=\"129\" r=\"4\" class=\"as-svg__ink\"/><circle cx=\"110\" cy=\"129\" r=\"4\" class=\"as-svg__ink\"/><circle cx=\"140\" cy=\"129\" r=\"4\" class=\"as-svg__ink\"/><circle cx=\"170\" cy=\"129\" r=\"4\" class=\"as-svg__ink\"/><text x=\"115\" y=\"30\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">electrones</text><text x=\"115\" y=\"168\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">huecos</text><text x=\"115\" y=\"98\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">se encuentran</text><path d=\"M206 93 L208.6 96.5 L211.2 98 L213.8 96.5 L216.3 93 L218.9 89.5 L221.5 88 L224.1 89.5 L226.7 93 L229.2 96.5 L231.8 98 L234.4 96.5 L237 93 L239.6 89.5 L242.2 88 L244.8 89.5 L247.3 93 L249.9 96.5 L252.5 98 L255.1 96.5 L257.7 93 L260.2 89.5 L262.8 88 L265.4 89.5 L268 93\" class=\"as-svg__ink\" stroke-width=\"2\"/><line x1=\"268\" y1=\"93\" x2=\"284\" y2=\"93\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"2\" marker-end=\"url(#ampolleta-led-ah)\"/><text x=\"270\" y=\"74\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">luz</text><text x=\"260\" y=\"130\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">semi-</text><text x=\"260\" y=\"148\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">conductor</text></svg>"
+    },
+    {
+      "id": "c4",
+      "tipo": "pregunta",
+      "pregunta": "¿De qué depende el color de la luz de un LED?",
+      "correctaId": "a",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Del material semiconductor que se usa",
+          "retro": "¡Exacto! El color depende por completo del semiconductor."
+        },
+        {
+          "id": "b",
+          "texto": "Del color del plástico que lo cubre",
+          "retro": "No: depende por completo del material semiconductor."
+        },
+        {
+          "id": "c",
+          "texto": "De cuánta corriente recibe",
+          "retro": "No: el color depende por completo del material semiconductor."
+        }
+      ],
+      "fuenteIds": [
+        "nobel-divulgacion"
+      ]
+    },
+    {
+      "id": "c5",
+      "tipo": "idea",
+      "titulo": "¿Y la luz blanca?",
+      "texto": "Un LED da luz de casi un solo color. Para lograr luz blanca, se cubre con un fósforo que la transforma, o se mezcla la luz de LED rojos, verdes y azules.",
+      "fuenteIds": [
+        "doe-led"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Un LED da luz de casi un solo color; para luz blanca, se cubre con un fósforo o se mezclan LED rojo, verde y azul</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"ampolleta-led-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><rect x=\"20\" y=\"70\" width=\"50\" height=\"34\" rx=\"4\" class=\"as-svg__fill\"/><rect x=\"20\" y=\"70\" width=\"50\" height=\"34\" rx=\"4\" class=\"as-svg__ink\"/><text x=\"45\" y=\"126\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">LED</text><rect x=\"20\" y=\"56\" width=\"50\" height=\"12\" rx=\"3\" class=\"as-svg__sun\"/><rect x=\"20\" y=\"56\" width=\"50\" height=\"12\" rx=\"3\" class=\"as-svg__ink\"/><text x=\"45\" y=\"44\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">fósforo</text><line x1=\"74\" y1=\"70\" x2=\"96\" y2=\"70\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"2\" marker-end=\"url(#ampolleta-led-ah)\"/><text x=\"130\" y=\"76\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">blanca</text><line x1=\"160\" y1=\"20\" x2=\"160\" y2=\"180\" class=\"as-svg__ink\" stroke-dasharray=\"4 4\"/><text x=\"160\" y=\"196\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">o bien</text><circle cx=\"196\" cy=\"60\" r=\"14\" class=\"as-svg__warm\"/><circle cx=\"196\" cy=\"60\" r=\"14\" class=\"as-svg__ink\"/><circle cx=\"234\" cy=\"60\" r=\"14\" class=\"as-svg__fill\"/><circle cx=\"234\" cy=\"60\" r=\"14\" class=\"as-svg__ink\"/><circle cx=\"272\" cy=\"60\" r=\"14\" class=\"as-svg__cool\"/><circle cx=\"272\" cy=\"60\" r=\"14\" class=\"as-svg__ink\"/><text x=\"196\" y=\"100\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">rojo</text><text x=\"234\" y=\"120\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">verde</text><text x=\"272\" y=\"100\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">azul</text><line x1=\"234\" y1=\"128\" x2=\"234\" y2=\"150\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"2\" marker-end=\"url(#ampolleta-led-ah)\"/><text x=\"234\" y=\"174\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">luz blanca</text></svg>"
+    },
+    {
+      "id": "c6",
+      "tipo": "pregunta",
+      "pregunta": "Una ampolleta incandescente típica dura unas 1.000 horas. ¿Cuánto se espera que dure un buen LED blanco?",
+      "correctaId": "c",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Unas 500 horas",
+          "retro": "No: dura mucho más. Se espera que un buen LED blanco dure de 30.000 a 50.000 horas, o más."
+        },
+        {
+          "id": "b",
+          "texto": "Lo mismo, unas 1.000 horas",
+          "retro": "No: se espera que un buen LED blanco dure de 30.000 a 50.000 horas, o más."
+        },
+        {
+          "id": "c",
+          "texto": "De 30.000 a 50.000 horas, o más",
+          "retro": "¡Así es! Duran muchísimo más que una incandescente."
+        }
+      ],
+      "fuenteIds": [
+        "doe-led"
+      ]
+    },
+    {
+      "id": "c7",
+      "tipo": "revelar",
+      "titulo": "Un Nobel por el azul",
+      "texto": "Los LED rojos y verdes existían hace décadas. ¿Qué faltaba para lograr lámparas de luz blanca?",
+      "revelado": "El azul. Crear un LED azul eficiente fue un desafío durante tres décadas, y sus inventores recibieron el Premio Nobel de Física 2014.",
+      "fuenteIds": [
+        "nobel-prensa"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Los LED rojos y verdes existían hace décadas; faltaba el azul para lograr luz blanca, y el LED azul eficiente recibió el Nobel de Física 2014</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"ampolleta-led-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><circle cx=\"50\" cy=\"80\" r=\"22\" class=\"as-svg__warm\"/><circle cx=\"50\" cy=\"80\" r=\"22\" class=\"as-svg__ink\"/><text x=\"50\" y=\"124\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">rojo</text><circle cx=\"110\" cy=\"80\" r=\"22\" class=\"as-svg__fill\"/><circle cx=\"110\" cy=\"80\" r=\"22\" class=\"as-svg__ink\"/><text x=\"110\" y=\"124\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">verde</text><circle cx=\"170\" cy=\"80\" r=\"22\" class=\"as-svg__cool\"/><circle cx=\"170\" cy=\"80\" r=\"26\" class=\"as-svg__ink\" stroke-dasharray=\"4 3\"/><text x=\"170\" y=\"124\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">azul</text><line x1=\"200\" y1=\"80\" x2=\"236\" y2=\"80\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"2\" marker-end=\"url(#ampolleta-led-ah)\"/><text x=\"272\" y=\"86\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">blanca</text><text x=\"80\" y=\"40\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">hace décadas</text><text x=\"170\" y=\"40\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">faltaba</text><text x=\"160\" y=\"176\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">Nobel de Física 2014</text></svg>"
+    },
+    {
+      "id": "c8",
+      "tipo": "dato",
+      "texto": "El LED que produce la luz no es más grande que un grano de arena.",
+      "fuenteIds": [
+        "nobel-divulgacion"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>El LED que produce la luz no es más grande que un grano de arena</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"ampolleta-led-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><path d=\"M50.2 127.4 C48 114.2 26 105.4 26 81.2 A44 44 0 0 1 114 81.2 C114 105.4 92 114.2 89.8 127.4 Z\" class=\"as-svg__soft\"/><path d=\"M50.2 127.4 C48 114.2 26 105.4 26 81.2 A44 44 0 0 1 114 81.2 C114 105.4 92 114.2 89.8 127.4 Z\" class=\"as-svg__ink\"/><rect x=\"50.2\" y=\"127.4\" width=\"39.6\" height=\"19.8\" rx=\"3\" class=\"as-svg__warm\"/><rect x=\"50.2\" y=\"127.4\" width=\"39.6\" height=\"19.8\" rx=\"3\" class=\"as-svg__ink\"/><rect x=\"64\" y=\"92\" width=\"12\" height=\"8\" rx=\"2\" class=\"as-svg__fill\"/><rect x=\"64\" y=\"92\" width=\"12\" height=\"8\" rx=\"2\" class=\"as-svg__ink\"/><line x1=\"120\" y1=\"96\" x2=\"88\" y2=\"96\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"2\" marker-end=\"url(#ampolleta-led-ah)\"/><path d=\"M178 104 L188 92 L202 94 L208 106 L198 116 L184 114 Z\" class=\"as-svg__warm\"/><path d=\"M178 104 L188 92 L202 94 L208 106 L198 116 L184 114 Z\" class=\"as-svg__ink\"/><rect x=\"232\" y=\"96\" width=\"14\" height=\"10\" rx=\"2\" class=\"as-svg__fill\"/><rect x=\"232\" y=\"96\" width=\"14\" height=\"10\" rx=\"2\" class=\"as-svg__ink\"/><text x=\"194\" y=\"140\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">grano</text><text x=\"239\" y=\"140\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">LED</text><text x=\"226\" y=\"40\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">no más grande que</text><text x=\"226\" y=\"60\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">un grano de arena</text></svg>"
+    }
+  ],
+  "resumen": {
+    "titulo": "La ampolleta LED",
+    "puntos": [
+      "Una ampolleta incandescente convierte la mayor parte de la electricidad en calor.",
+      "En un LED, electrones y huecos se encuentran en un semiconductor y producen luz directamente.",
+      "La luz blanca se logra con un fósforo o mezclando rojo, verde y azul; el LED azul fue clave."
+    ]
+  },
+  "fuentes": [
+    {
+      "id": "nobel-prensa",
+      "entidad": "Real Academia Sueca de Ciencias (NobelPrize.org)",
+      "titulo": "The Nobel Prize in Physics 2014: press release",
+      "url": "https://www.nobelprize.org/prizes/physics/2014/press-release/",
+      "ubicacion": "Comunicado del 7 de octubre de 2014",
+      "afirmaciones": [
+        "El Premio Nobel de Física 2014 se otorgó a Isamu Akasaki, Hiroshi Amano y Shuji Nakamura por la invención de diodos emisores de luz azul eficientes, que permitieron fuentes de luz blanca brillantes y de bajo consumo",
+        "Los diodos rojos y verdes existían hace tiempo, pero sin luz azul no se podían crear lámparas blancas",
+        "El LED azul fue un desafío durante tres décadas",
+        "Las lámparas LED blancas emiten una luz blanca brillante, duran mucho y son eficientes en energía"
+      ],
+      "respalda": [
+        "c1",
+        "c7"
+      ],
+      "consultadaEl": "2026-12-02"
+    },
+    {
+      "id": "nobel-divulgacion",
+      "entidad": "Real Academia Sueca de Ciencias (NobelPrize.org)",
+      "titulo": "Blue LEDs – Filling the world with new light (Popular Science Background, 2014)",
+      "url": "https://www.nobelprize.org/uploads/2018/06/popular-physicsprize2014.pdf",
+      "ubicacion": "Páginas 1 a 3: Saving energy and resources y Creating light in a semiconductor",
+      "afirmaciones": [
+        "Un LED consiste en varias capas de materiales semiconductores; en él la electricidad se convierte directamente en luz",
+        "En otras fuentes de luz la mayor parte de la electricidad se convierte en calor y solo una pequeña parte en luz; en las ampolletas incandescentes la corriente calienta un filamento hasta que brilla",
+        "El voltaje lleva electrones desde la capa n y huecos desde la capa p a la capa activa, donde se recombinan y se emite luz",
+        "El color (longitud de onda) de la luz depende por completo del material semiconductor",
+        "El LED no es más grande que un grano de arena"
+      ],
+      "respalda": [
+        "c2",
+        "c3",
+        "c4",
+        "c8"
+      ],
+      "consultadaEl": "2026-12-02"
+    },
+    {
+      "id": "doe-led",
+      "entidad": "Departamento de Energía de EE. UU.",
+      "titulo": "LED Basics",
+      "url": "https://www.energy.gov/cmei/ssl/led-basics",
+      "ubicacion": "Introducción y Frequently Asked Questions (How long do LEDs last?)",
+      "afirmaciones": [
+        "Los LED emiten luz casi monocromática, no son fuentes de luz blanca por sí mismos",
+        "La luz blanca se logra con conversión por fósforo, mezclando LED monocromáticos (por ejemplo rojo, verde y azul) o con un método híbrido",
+        "Se espera que los productos LED blancos de buena calidad tengan una vida útil de 30.000 a 50.000 horas o más",
+        "Una lámpara incandescente típica dura unas 1.000 horas"
+      ],
+      "respalda": [
+        "c5",
+        "c6"
+      ],
+      "consultadaEl": "2026-12-02"
+    }
+  ],
+  "controlEditorial": {
+    "estado": "borrador",
+    "revisadoPor": null,
+    "fechaRevision": null
+  }
+}

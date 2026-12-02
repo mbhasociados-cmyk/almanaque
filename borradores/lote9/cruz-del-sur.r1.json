@@ -1,0 +1,200 @@
+{
+  "schemaVersion": "2.0",
+  "id": "cruz-del-sur",
+  "revision": 1,
+  "idioma": "es-CL",
+  "disciplina": "Astronomía",
+  "familia": "astronomia",
+  "titulo": "¿Cómo ayuda la Cruz del Sur a encontrar el sur?",
+  "subtitulo": "Su eje largo apunta a un punto del cielo que está justo encima del sur.",
+  "minutosEstimados": 5,
+  "tarjetas": [
+    {
+      "id": "c1",
+      "tipo": "portada",
+      "titulo": "¿Cómo ayuda la Cruz del Sur a encontrar el sur?",
+      "texto": "La Cruz del Sur es una constelación del cielo austral. Con ella se puede encontrar el sur, aun sin brújula. ¿Cómo?",
+      "fuenteIds": [
+        "brit-crux",
+        "abc-sur"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>La Cruz del Sur en el cielo austral y una línea que baja hasta el horizonte, donde está el sur</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"cruz-del-sur-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><rect x=\"0\" y=\"162\" width=\"320\" height=\"38\" class=\"as-svg__warm\"/><line x1=\"0\" y1=\"162\" x2=\"320\" y2=\"162\" class=\"as-svg__ink\" stroke-width=\"2\"/><polygon points=\"110,19 111.7,23.2 116.3,23.6 112.8,26.5 113.9,30.9 110,28.6 106.1,30.9 107.2,26.5 103.7,23.6 108.3,23.2\" class=\"as-svg__sun\"/><polygon points=\"110,19 111.7,23.2 116.3,23.6 112.8,26.5 113.9,30.9 110,28.6 106.1,30.9 107.2,26.5 103.7,23.6 108.3,23.2\" class=\"as-svg__ink\"/><polygon points=\"110,68.5 112,73.4 117.3,73.8 113.3,77.3 114.5,82.4 110,79.7 105.5,82.4 106.7,77.3 102.7,73.8 108,73.4\" class=\"as-svg__sun\"/><polygon points=\"110,68.5 112,73.4 117.3,73.8 113.3,77.3 114.5,82.4 110,79.7 105.5,82.4 106.7,77.3 102.7,73.8 108,73.4\" class=\"as-svg__ink\"/><polygon points=\"93.5,43.2 95.2,47.4 99.8,47.8 96.3,50.7 97.4,55.1 93.5,52.8 89.6,55.1 90.7,50.7 87.2,47.8 91.8,47.4\" class=\"as-svg__sun\"/><polygon points=\"93.5,43.2 95.2,47.4 99.8,47.8 96.3,50.7 97.4,55.1 93.5,52.8 89.6,55.1 90.7,50.7 87.2,47.8 91.8,47.4\" class=\"as-svg__ink\"/><polygon points=\"124.3,39.9 125.8,43.4 129.5,43.7 126.7,46.2 127.5,49.8 124.3,47.9 121.1,49.8 121.9,46.2 119.1,43.7 122.8,43.4\" class=\"as-svg__sun\"/><polygon points=\"124.3,39.9 125.8,43.4 129.5,43.7 126.7,46.2 127.5,49.8 124.3,47.9 121.1,49.8 121.9,46.2 119.1,43.7 122.8,43.4\" class=\"as-svg__ink\"/><polygon points=\"117.7,56.9 118.7,59.4 121.4,59.6 119.3,61.3 120,63.9 117.7,62.5 115.4,63.9 116.1,61.3 114,59.6 116.7,59.4\" class=\"as-svg__sun\"/><polygon points=\"117.7,56.9 118.7,59.4 121.4,59.6 119.3,61.3 120,63.9 117.7,62.5 115.4,63.9 116.1,61.3 114,59.6 116.7,59.4\" class=\"as-svg__ink\"/><line x1=\"110\" y1=\"80\" x2=\"110\" y2=\"128\" class=\"as-svg__ink\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><line x1=\"110\" y1=\"128\" x2=\"110\" y2=\"156\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"2\" marker-end=\"url(#cruz-del-sur-ah)\"/><text x=\"110\" y=\"186\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">sur</text><text x=\"240\" y=\"50\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">cielo austral</text><text x=\"250\" y=\"110\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">sin brújula</text></svg>"
+    },
+    {
+      "id": "c2",
+      "tipo": "idea",
+      "titulo": "Cinco estrellas brillantes",
+      "texto": "La Cruz del Sur tiene cinco estrellas brillantes. Una queda fuera de la simetría, así que la cruz es algo irregular.",
+      "fuenteIds": [
+        "brit-crux"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Las cinco estrellas brillantes de la Cruz del Sur; una queda fuera de la simetría y la cruz es algo irregular</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"cruz-del-sur-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><polygon points=\"110,34 113.5,42.4 122.6,43.1 115.6,49 117.8,57.9 110,53.1 102.2,57.9 104.4,49 97.4,43.1 106.5,42.4\" class=\"as-svg__sun\"/><polygon points=\"110,34 113.5,42.4 122.6,43.1 115.6,49 117.8,57.9 110,53.1 102.2,57.9 104.4,49 97.4,43.1 106.5,42.4\" class=\"as-svg__ink\"/><polygon points=\"110,133 114.1,142.8 124.6,143.6 116.6,150.5 119.1,160.9 110,155.3 100.9,160.9 103.4,150.5 95.4,143.6 105.9,142.8\" class=\"as-svg__sun\"/><polygon points=\"110,133 114.1,142.8 124.6,143.6 116.6,150.5 119.1,160.9 110,155.3 100.9,160.9 103.4,150.5 95.4,143.6 105.9,142.8\" class=\"as-svg__ink\"/><polygon points=\"77,82.4 80.5,90.8 89.6,91.5 82.6,97.4 84.8,106.3 77,101.5 69.2,106.3 71.4,97.4 64.4,91.5 73.5,90.8\" class=\"as-svg__sun\"/><polygon points=\"77,82.4 80.5,90.8 89.6,91.5 82.6,97.4 84.8,106.3 77,101.5 69.2,106.3 71.4,97.4 64.4,91.5 73.5,90.8\" class=\"as-svg__ink\"/><polygon points=\"138.6,75.8 141.5,82.8 149.1,83.4 143.3,88.3 145.1,95.7 138.6,91.8 132.1,95.7 133.9,88.3 128.1,83.4 135.7,82.8\" class=\"as-svg__sun\"/><polygon points=\"138.6,75.8 141.5,82.8 149.1,83.4 143.3,88.3 145.1,95.7 138.6,91.8 132.1,95.7 133.9,88.3 128.1,83.4 135.7,82.8\" class=\"as-svg__ink\"/><polygon points=\"125.4,109.9 127.4,114.8 132.7,115.2 128.7,118.7 129.9,123.8 125.4,121.1 120.9,123.8 122.1,118.7 118.1,115.2 123.4,114.8\" class=\"as-svg__sun\"/><polygon points=\"125.4,109.9 127.4,114.8 132.7,115.2 128.7,118.7 129.9,123.8 125.4,121.1 120.9,123.8 122.1,118.7 118.1,115.2 123.4,114.8\" class=\"as-svg__ink\"/><line x1=\"110\" y1=\"47\" x2=\"110\" y2=\"148\" class=\"as-svg__ink\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\"/><line x1=\"77\" y1=\"96\" x2=\"139\" y2=\"87\" class=\"as-svg__ink\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\"/><text x=\"240\" y=\"70\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">cinco estrellas</text><text x=\"240\" y=\"90\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">brillantes</text><line x1=\"220\" y1=\"136\" x2=\"132\" y2=\"120\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"2\" marker-end=\"url(#cruz-del-sur-ah)\"/><text x=\"250\" y=\"150\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">una fuera de</text><text x=\"250\" y=\"168\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">la simetría</text></svg>"
+    },
+    {
+      "id": "c3",
+      "tipo": "idea",
+      "titulo": "El polo sur celeste",
+      "texto": "Es un punto imaginario del cielo, justo encima del sur. Aunque la Cruz cambia de lugar en el cielo durante el año, su pie siempre apunta hacia ese punto.",
+      "fuenteIds": [
+        "abc-sur"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>El polo sur celeste es un punto imaginario justo encima del sur; aunque la Cruz cambia de posición, su pie siempre apunta a ese punto</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"cruz-del-sur-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><rect x=\"0\" y=\"170\" width=\"320\" height=\"30\" class=\"as-svg__warm\"/><line x1=\"0\" y1=\"170\" x2=\"320\" y2=\"170\" class=\"as-svg__ink\" stroke-width=\"2\"/><circle cx=\"160\" cy=\"92\" r=\"6\" class=\"as-svg__ink\" stroke-dasharray=\"3 3\"/><line x1=\"160\" y1=\"100\" x2=\"160\" y2=\"168\" class=\"as-svg__ink\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><text x=\"160\" y=\"190\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">sur</text><text x=\"160\" y=\"70\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">polo sur celeste</text><polygon points=\"42.4,52 43.9,55.5 47.6,55.8 44.7,58.2 45.6,61.8 42.4,59.9 39.3,61.8 40.1,58.2 37.3,55.8 41,55.5\" class=\"as-svg__sun\"/><polygon points=\"42.4,52 43.9,55.5 47.6,55.8 44.7,58.2 45.6,61.8 42.4,59.9 39.3,61.8 40.1,58.2 37.3,55.8 41,55.5\" class=\"as-svg__ink\"/><polygon points=\"76.1,75.2 77.8,79.2 82.1,79.6 78.8,82.4 79.8,86.6 76.1,84.4 72.4,86.6 73.4,82.4 70.1,79.6 74.4,79.2\" class=\"as-svg__sun\"/><polygon points=\"76.1,75.2 77.8,79.2 82.1,79.6 78.8,82.4 79.8,86.6 76.1,84.4 72.4,86.6 73.4,82.4 70.1,79.6 74.4,79.2\" class=\"as-svg__ink\"/><polygon points=\"50.7,74.5 52.1,78 55.8,78.3 53,80.7 53.9,84.3 50.7,82.4 47.5,84.3 48.4,80.7 45.5,78.3 49.3,78\" class=\"as-svg__sun\"/><polygon points=\"50.7,74.5 52.1,78 55.8,78.3 53,80.7 53.9,84.3 50.7,82.4 47.5,84.3 48.4,80.7 45.5,78.3 49.3,78\" class=\"as-svg__ink\"/><polygon points=\"62.4,52.8 63.6,55.7 66.7,56 64.3,58 65.1,61 62.4,59.4 59.8,61 60.5,58 58.1,56 61.2,55.7\" class=\"as-svg__sun\"/><polygon points=\"62.4,52.8 63.6,55.7 66.7,56 64.3,58 65.1,61 62.4,59.4 59.8,61 60.5,58 58.1,56 61.2,55.7\" class=\"as-svg__ink\"/><polygon points=\"69.5,65.9 70.4,67.9 72.5,68.1 70.9,69.5 71.4,71.6 69.5,70.5 67.7,71.6 68.2,69.5 66.5,68.1 68.7,67.9\" class=\"as-svg__sun\"/><polygon points=\"69.5,65.9 70.4,67.9 72.5,68.1 70.9,69.5 71.4,71.6 69.5,70.5 67.7,71.6 68.2,69.5 66.5,68.1 68.7,67.9\" class=\"as-svg__ink\"/><line x1=\"76\" y1=\"82\" x2=\"148\" y2=\"90\" class=\"as-svg__ink\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\"/><polygon points=\"279.6,52 281,55.5 284.7,55.8 281.9,58.2 282.7,61.8 279.6,59.9 276.4,61.8 277.3,58.2 274.4,55.8 278.1,55.5\" class=\"as-svg__sun\"/><polygon points=\"279.6,52 281,55.5 284.7,55.8 281.9,58.2 282.7,61.8 279.6,59.9 276.4,61.8 277.3,58.2 274.4,55.8 278.1,55.5\" class=\"as-svg__ink\"/><polygon points=\"245.9,75.2 247.6,79.2 251.9,79.6 248.6,82.4 249.6,86.6 245.9,84.4 242.2,86.6 243.2,82.4 239.9,79.6 244.2,79.2\" class=\"as-svg__sun\"/><polygon points=\"245.9,75.2 247.6,79.2 251.9,79.6 248.6,82.4 249.6,86.6 245.9,84.4 242.2,86.6 243.2,82.4 239.9,79.6 244.2,79.2\" class=\"as-svg__ink\"/><polygon points=\"255.6,52.6 257,56 260.7,56.3 257.9,58.7 258.8,62.3 255.6,60.4 252.4,62.3 253.3,58.7 250.5,56.3 254.2,56\" class=\"as-svg__sun\"/><polygon points=\"255.6,52.6 257,56 260.7,56.3 257.9,58.7 258.8,62.3 255.6,60.4 252.4,62.3 253.3,58.7 250.5,56.3 254.2,56\" class=\"as-svg__ink\"/><polygon points=\"273.2,71.9 274.4,74.7 277.5,75 275.1,77 275.8,80 273.2,78.4 270.6,80 271.3,77 268.9,75 272,74.7\" class=\"as-svg__sun\"/><polygon points=\"273.2,71.9 274.4,74.7 277.5,75 275.1,77 275.8,80 273.2,78.4 270.6,80 271.3,77 268.9,75 272,74.7\" class=\"as-svg__ink\"/><polygon points=\"259.8,76.2 260.6,78.2 262.8,78.3 261.2,79.8 261.7,81.9 259.8,80.7 258,81.9 258.5,79.8 256.8,78.3 259,78.2\" class=\"as-svg__sun\"/><polygon points=\"259.8,76.2 260.6,78.2 262.8,78.3 261.2,79.8 261.7,81.9 259.8,80.7 258,81.9 258.5,79.8 256.8,78.3 259,78.2\" class=\"as-svg__ink\"/><line x1=\"246\" y1=\"82\" x2=\"172\" y2=\"90\" class=\"as-svg__ink\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\"/><text x=\"60\" y=\"130\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">otra época</text><text x=\"262\" y=\"130\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">otra época</text></svg>"
+    },
+    {
+      "id": "c4",
+      "tipo": "pregunta",
+      "pregunta": "Para llegar al polo sur celeste se prolonga el eje largo de la Cruz, de la cabeza al pie. ¿Cuántas veces su largo?",
+      "correctaId": "b",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Media vez",
+          "retro": "No: hay que ir bastante más lejos, unas cuatro veces y media el largo de la Cruz."
+        },
+        {
+          "id": "b",
+          "texto": "Unas cuatro veces y media",
+          "retro": "¡Exacto! Ese punto, en una zona oscura del cielo, es el polo sur celeste."
+        },
+        {
+          "id": "c",
+          "texto": "Unas cuarenta veces",
+          "retro": "No tanto: basta con unas cuatro veces y media el largo de la Cruz."
+        }
+      ],
+      "fuenteIds": [
+        "teara-cruz"
+      ]
+    },
+    {
+      "id": "c5",
+      "tipo": "idea",
+      "titulo": "Del cielo al horizonte",
+      "texto": "Desde el polo sur celeste, imagina una línea vertical que baja hasta el horizonte. Ahí está el sur.",
+      "fuenteIds": [
+        "teara-cruz",
+        "abc-sur"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Se prolonga el eje largo de la Cruz, de la cabeza al pie, unas cuatro veces y media hasta el polo sur celeste, y desde ahí se baja una línea vertical al horizonte: ahí está el sur</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"cruz-del-sur-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><rect x=\"0\" y=\"172\" width=\"320\" height=\"28\" class=\"as-svg__warm\"/><line x1=\"0\" y1=\"172\" x2=\"320\" y2=\"172\" class=\"as-svg__ink\" stroke-width=\"2\"/><polygon points=\"51.2,21.5 52.3,24.1 55.2,24.4 53,26.3 53.7,29.1 51.2,27.6 48.8,29.1 49.4,26.3 47.2,24.4 50.1,24.1\" class=\"as-svg__sun\"/><polygon points=\"51.2,21.5 52.3,24.1 55.2,24.4 53,26.3 53.7,29.1 51.2,27.6 48.8,29.1 49.4,26.3 47.2,24.4 50.1,24.1\" class=\"as-svg__ink\"/><polygon points=\"68,48.2 69.3,51.3 72.7,51.6 70.1,53.8 70.9,57.1 68,55.3 65.2,57.1 66,53.8 63.4,51.6 66.8,51.3\" class=\"as-svg__sun\"/><polygon points=\"68,48.2 69.3,51.3 72.7,51.6 70.1,53.8 70.9,57.1 68,55.3 65.2,57.1 66,53.8 63.4,51.6 66.8,51.3\" class=\"as-svg__ink\"/><polygon points=\"50.3,40.1 51.4,42.8 54.3,43 52.1,44.9 52.8,47.7 50.3,46.2 47.8,47.7 48.5,44.9 46.3,43 49.2,42.8\" class=\"as-svg__sun\"/><polygon points=\"50.3,40.1 51.4,42.8 54.3,43 52.1,44.9 52.8,47.7 50.3,46.2 47.8,47.7 48.5,44.9 46.3,43 49.2,42.8\" class=\"as-svg__ink\"/><polygon points=\"65.6,28.2 66.5,30.4 68.9,30.6 67.1,32.1 67.6,34.5 65.6,33.2 63.5,34.5 64.1,32.1 62.2,30.6 64.6,30.4\" class=\"as-svg__sun\"/><polygon points=\"65.6,28.2 66.5,30.4 68.9,30.6 67.1,32.1 67.6,34.5 65.6,33.2 63.5,34.5 64.1,32.1 62.2,30.6 64.6,30.4\" class=\"as-svg__ink\"/><polygon points=\"67.1,39.8 67.8,41.3 69.4,41.5 68.2,42.6 68.5,44.2 67.1,43.3 65.7,44.2 66.1,42.6 64.8,41.5 66.5,41.3\" class=\"as-svg__sun\"/><polygon points=\"67.1,39.8 67.8,41.3 69.4,41.5 68.2,42.6 68.5,44.2 67.1,43.3 65.7,44.2 66.1,42.6 64.8,41.5 66.5,41.3\" class=\"as-svg__ink\"/><line x1=\"68\" y1=\"54\" x2=\"200\" y2=\"128\" class=\"as-svg__ink\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><circle cx=\"204\" cy=\"130\" r=\"6\" class=\"as-svg__ink\" stroke-dasharray=\"3 3\"/><line x1=\"204\" y1=\"138\" x2=\"204\" y2=\"168\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"2\" marker-end=\"url(#cruz-del-sur-ah)\"/><text x=\"204\" y=\"192\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">sur</text><text x=\"110\" y=\"126\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">4,5 veces</text><text x=\"258\" y=\"120\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">polo sur</text><text x=\"258\" y=\"138\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">celeste</text></svg>"
+    },
+    {
+      "id": "c6",
+      "tipo": "pregunta",
+      "pregunta": "¿Desde dónde se puede ver la Cruz del Sur?",
+      "correctaId": "b",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Solo desde la Antártica",
+          "retro": "No: se ve desde mucho más lejos, desde el sur de unos 30° de latitud norte."
+        },
+        {
+          "id": "b",
+          "texto": "Desde el sur de unos 30° de latitud norte, como el norte de África o Florida",
+          "retro": "¡Así es! Chile está mucho más al sur de esa latitud, así que desde aquí se puede ver."
+        },
+        {
+          "id": "c",
+          "texto": "Desde cualquier lugar de la Tierra",
+          "retro": "No: solo se ve desde el sur de unos 30° de latitud norte, como el norte de África o Florida."
+        }
+      ],
+      "fuenteIds": [
+        "brit-crux"
+      ]
+    },
+    {
+      "id": "c7",
+      "tipo": "revelar",
+      "titulo": "Otro método: las Punteras",
+      "texto": "Junto a la Cruz brillan dos estrellas llamadas las Punteras. ¿Cómo ayudan a encontrar el sur?",
+      "revelado": "Se imagina una línea entre las dos Punteras y, desde su mitad, otra en ángulo recto. Donde esa línea corta el eje largo de la Cruz está, más o menos, el polo sur celeste.",
+      "fuenteIds": [
+        "teara-cruz",
+        "abc-sur"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Las dos Punteras se unen con una línea; desde su mitad sale otra en ángulo recto que corta el eje de la Cruz cerca del polo sur celeste</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"cruz-del-sur-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><polygon points=\"70,36 71.3,39.1 74.6,39.3 72.1,41.5 72.8,44.7 70,43 67.2,44.7 67.9,41.5 65.4,39.3 68.7,39.1\" class=\"as-svg__sun\"/><polygon points=\"70,36 71.3,39.1 74.6,39.3 72.1,41.5 72.8,44.7 70,43 67.2,44.7 67.9,41.5 65.4,39.3 68.7,39.1\" class=\"as-svg__ink\"/><polygon points=\"70,72 71.5,75.6 75.3,75.9 72.4,78.4 73.3,82.1 70,80.1 66.7,82.1 67.6,78.4 64.7,75.9 68.5,75.6\" class=\"as-svg__sun\"/><polygon points=\"70,72 71.5,75.6 75.3,75.9 72.4,78.4 73.3,82.1 70,80.1 66.7,82.1 67.6,78.4 64.7,75.9 68.5,75.6\" class=\"as-svg__ink\"/><polygon points=\"58,53.6 59.3,56.7 62.6,56.9 60.1,59.1 60.8,62.3 58,60.6 55.2,62.3 55.9,59.1 53.4,56.9 56.7,56.7\" class=\"as-svg__sun\"/><polygon points=\"58,53.6 59.3,56.7 62.6,56.9 60.1,59.1 60.8,62.3 58,60.6 55.2,62.3 55.9,59.1 53.4,56.9 56.7,56.7\" class=\"as-svg__ink\"/><polygon points=\"80.4,51.2 81.5,53.7 84.2,54 82.1,55.8 82.8,58.4 80.4,57 78,58.4 78.7,55.8 76.6,54 79.3,53.7\" class=\"as-svg__sun\"/><polygon points=\"80.4,51.2 81.5,53.7 84.2,54 82.1,55.8 82.8,58.4 80.4,57 78,58.4 78.7,55.8 76.6,54 79.3,53.7\" class=\"as-svg__ink\"/><polygon points=\"75.6,63.6 76.3,65.4 78.3,65.5 76.8,66.8 77.2,68.7 75.6,67.7 74,68.7 74.4,66.8 72.9,65.5 74.9,65.4\" class=\"as-svg__sun\"/><polygon points=\"75.6,63.6 76.3,65.4 78.3,65.5 76.8,66.8 77.2,68.7 75.6,67.7 74,68.7 74.4,66.8 72.9,65.5 74.9,65.4\" class=\"as-svg__ink\"/><line x1=\"70\" y1=\"78\" x2=\"70\" y2=\"168\" class=\"as-svg__ink\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><polygon points=\"239.7,34.6 241.3,38.4 245.4,38.7 242.3,41.4 243.2,45.5 239.7,43.3 236.2,45.5 237.1,41.4 234,38.7 238.1,38.4\" class=\"as-svg__sun\"/><polygon points=\"239.7,34.6 241.3,38.4 245.4,38.7 242.3,41.4 243.2,45.5 239.7,43.3 236.2,45.5 237.1,41.4 234,38.7 238.1,38.4\" class=\"as-svg__ink\"/><polygon points=\"260.3,74.4 261.6,77.6 265.1,77.9 262.4,80.1 263.2,83.4 260.3,81.7 257.4,83.4 258.2,80.1 255.5,77.9 259,77.6\" class=\"as-svg__sun\"/><polygon points=\"260.3,74.4 261.6,77.6 265.1,77.9 262.4,80.1 263.2,83.4 260.3,81.7 257.4,83.4 258.2,80.1 255.5,77.9 259,77.6\" class=\"as-svg__ink\"/><line x1=\"239.7\" y1=\"40.6\" x2=\"260.3\" y2=\"79.4\" class=\"as-svg__ink\" /><line x1=\"250\" y1=\"60\" x2=\"76.2\" y2=\"151.7\" class=\"as-svg__ink\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><circle cx=\"70\" cy=\"155\" r=\"6\" class=\"as-svg__ink\" stroke-dasharray=\"3 3\"/><text x=\"268\" y=\"112\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">Punteras</text><text x=\"176\" y=\"180\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">polo sur celeste</text><text x=\"108\" y=\"36\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">Cruz</text></svg>"
+    },
+    {
+      "id": "c8",
+      "tipo": "dato",
+      "texto": "La Cruz del Sur aparece en las banderas de Australia, Brasil, Nueva Zelanda, Papúa Nueva Guinea y Samoa.",
+      "fuenteIds": [
+        "brit-crux"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>La Cruz del Sur aparece en las banderas de cinco países: Australia, Brasil, Nueva Zelanda, Papúa Nueva Guinea y Samoa</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><rect x=\"14\" y=\"60\" width=\"52\" height=\"36\" rx=\"2\" class=\"as-svg__soft\"/><rect x=\"14\" y=\"60\" width=\"52\" height=\"36\" rx=\"2\" class=\"as-svg__ink\"/><polygon points=\"40,68.4 40.5,69.6 41.8,69.7 40.8,70.6 41.1,71.9 40,71.2 38.9,71.9 39.2,70.6 38.2,69.7 39.5,69.6\" class=\"as-svg__sun\"/><polygon points=\"40,68.4 40.5,69.6 41.8,69.7 40.8,70.6 41.1,71.9 40,71.2 38.9,71.9 39.2,70.6 38.2,69.7 39.5,69.6\" class=\"as-svg__ink\"/><polygon points=\"40,82.8 40.6,84.2 42.1,84.3 41,85.4 41.3,86.9 40,86 38.7,86.9 39,85.4 37.9,84.3 39.4,84.2\" class=\"as-svg__sun\"/><polygon points=\"40,82.8 40.6,84.2 42.1,84.3 41,85.4 41.3,86.9 40,86 38.7,86.9 39,85.4 37.9,84.3 39.4,84.2\" class=\"as-svg__ink\"/><polygon points=\"35.2,75.4 35.7,76.7 37,76.8 36,77.6 36.3,78.9 35.2,78.2 34.1,78.9 34.4,77.6 33.4,76.8 34.7,76.7\" class=\"as-svg__sun\"/><polygon points=\"35.2,75.4 35.7,76.7 37,76.8 36,77.6 36.3,78.9 35.2,78.2 34.1,78.9 34.4,77.6 33.4,76.8 34.7,76.7\" class=\"as-svg__ink\"/><polygon points=\"44.2,74.5 44.6,75.5 45.7,75.6 44.8,76.3 45.1,77.4 44.2,76.8 43.2,77.4 43.5,76.3 42.6,75.6 43.7,75.5\" class=\"as-svg__sun\"/><polygon points=\"44.2,74.5 44.6,75.5 45.7,75.6 44.8,76.3 45.1,77.4 44.2,76.8 43.2,77.4 43.5,76.3 42.6,75.6 43.7,75.5\" class=\"as-svg__ink\"/><polygon points=\"42.2,79.4 42.5,80.2 43.3,80.2 42.7,80.7 42.9,81.5 42.2,81.1 41.6,81.5 41.8,80.7 41.2,80.2 41.9,80.2\" class=\"as-svg__sun\"/><polygon points=\"42.2,79.4 42.5,80.2 43.3,80.2 42.7,80.7 42.9,81.5 42.2,81.1 41.6,81.5 41.8,80.7 41.2,80.2 41.9,80.2\" class=\"as-svg__ink\"/><rect x=\"74\" y=\"60\" width=\"52\" height=\"36\" rx=\"2\" class=\"as-svg__soft\"/><rect x=\"74\" y=\"60\" width=\"52\" height=\"36\" rx=\"2\" class=\"as-svg__ink\"/><polygon points=\"100,68.4 100.5,69.6 101.8,69.7 100.8,70.6 101.1,71.9 100,71.2 98.9,71.9 99.2,70.6 98.2,69.7 99.5,69.6\" class=\"as-svg__sun\"/><polygon points=\"100,68.4 100.5,69.6 101.8,69.7 100.8,70.6 101.1,71.9 100,71.2 98.9,71.9 99.2,70.6 98.2,69.7 99.5,69.6\" class=\"as-svg__ink\"/><polygon points=\"100,82.8 100.6,84.2 102.1,84.3 101,85.4 101.3,86.9 100,86 98.7,86.9 99,85.4 97.9,84.3 99.4,84.2\" class=\"as-svg__sun\"/><polygon points=\"100,82.8 100.6,84.2 102.1,84.3 101,85.4 101.3,86.9 100,86 98.7,86.9 99,85.4 97.9,84.3 99.4,84.2\" class=\"as-svg__ink\"/><polygon points=\"95.2,75.4 95.7,76.7 97,76.8 96,77.6 96.3,78.9 95.2,78.2 94.1,78.9 94.4,77.6 93.4,76.8 94.7,76.7\" class=\"as-svg__sun\"/><polygon points=\"95.2,75.4 95.7,76.7 97,76.8 96,77.6 96.3,78.9 95.2,78.2 94.1,78.9 94.4,77.6 93.4,76.8 94.7,76.7\" class=\"as-svg__ink\"/><polygon points=\"104.2,74.5 104.6,75.5 105.7,75.6 104.8,76.3 105.1,77.4 104.2,76.8 103.2,77.4 103.5,76.3 102.6,75.6 103.7,75.5\" class=\"as-svg__sun\"/><polygon points=\"104.2,74.5 104.6,75.5 105.7,75.6 104.8,76.3 105.1,77.4 104.2,76.8 103.2,77.4 103.5,76.3 102.6,75.6 103.7,75.5\" class=\"as-svg__ink\"/><polygon points=\"102.2,79.4 102.5,80.2 103.3,80.2 102.7,80.7 102.9,81.5 102.2,81.1 101.6,81.5 101.8,80.7 101.2,80.2 101.9,80.2\" class=\"as-svg__sun\"/><polygon points=\"102.2,79.4 102.5,80.2 103.3,80.2 102.7,80.7 102.9,81.5 102.2,81.1 101.6,81.5 101.8,80.7 101.2,80.2 101.9,80.2\" class=\"as-svg__ink\"/><rect x=\"134\" y=\"60\" width=\"52\" height=\"36\" rx=\"2\" class=\"as-svg__soft\"/><rect x=\"134\" y=\"60\" width=\"52\" height=\"36\" rx=\"2\" class=\"as-svg__ink\"/><polygon points=\"160,68.4 160.5,69.6 161.8,69.7 160.8,70.6 161.1,71.9 160,71.2 158.9,71.9 159.2,70.6 158.2,69.7 159.5,69.6\" class=\"as-svg__sun\"/><polygon points=\"160,68.4 160.5,69.6 161.8,69.7 160.8,70.6 161.1,71.9 160,71.2 158.9,71.9 159.2,70.6 158.2,69.7 159.5,69.6\" class=\"as-svg__ink\"/><polygon points=\"160,82.8 160.6,84.2 162.1,84.3 161,85.4 161.3,86.9 160,86 158.7,86.9 159,85.4 157.9,84.3 159.4,84.2\" class=\"as-svg__sun\"/><polygon points=\"160,82.8 160.6,84.2 162.1,84.3 161,85.4 161.3,86.9 160,86 158.7,86.9 159,85.4 157.9,84.3 159.4,84.2\" class=\"as-svg__ink\"/><polygon points=\"155.2,75.4 155.7,76.7 157,76.8 156,77.6 156.3,78.9 155.2,78.2 154.1,78.9 154.4,77.6 153.4,76.8 154.7,76.7\" class=\"as-svg__sun\"/><polygon points=\"155.2,75.4 155.7,76.7 157,76.8 156,77.6 156.3,78.9 155.2,78.2 154.1,78.9 154.4,77.6 153.4,76.8 154.7,76.7\" class=\"as-svg__ink\"/><polygon points=\"164.2,74.5 164.6,75.5 165.7,75.6 164.8,76.3 165.1,77.4 164.2,76.8 163.2,77.4 163.5,76.3 162.6,75.6 163.7,75.5\" class=\"as-svg__sun\"/><polygon points=\"164.2,74.5 164.6,75.5 165.7,75.6 164.8,76.3 165.1,77.4 164.2,76.8 163.2,77.4 163.5,76.3 162.6,75.6 163.7,75.5\" class=\"as-svg__ink\"/><polygon points=\"162.2,79.4 162.5,80.2 163.3,80.2 162.7,80.7 162.9,81.5 162.2,81.1 161.6,81.5 161.8,80.7 161.2,80.2 161.9,80.2\" class=\"as-svg__sun\"/><polygon points=\"162.2,79.4 162.5,80.2 163.3,80.2 162.7,80.7 162.9,81.5 162.2,81.1 161.6,81.5 161.8,80.7 161.2,80.2 161.9,80.2\" class=\"as-svg__ink\"/><rect x=\"194\" y=\"60\" width=\"52\" height=\"36\" rx=\"2\" class=\"as-svg__soft\"/><rect x=\"194\" y=\"60\" width=\"52\" height=\"36\" rx=\"2\" class=\"as-svg__ink\"/><polygon points=\"220,68.4 220.5,69.6 221.8,69.7 220.8,70.6 221.1,71.9 220,71.2 218.9,71.9 219.2,70.6 218.2,69.7 219.5,69.6\" class=\"as-svg__sun\"/><polygon points=\"220,68.4 220.5,69.6 221.8,69.7 220.8,70.6 221.1,71.9 220,71.2 218.9,71.9 219.2,70.6 218.2,69.7 219.5,69.6\" class=\"as-svg__ink\"/><polygon points=\"220,82.8 220.6,84.2 222.1,84.3 221,85.4 221.3,86.9 220,86 218.7,86.9 219,85.4 217.9,84.3 219.4,84.2\" class=\"as-svg__sun\"/><polygon points=\"220,82.8 220.6,84.2 222.1,84.3 221,85.4 221.3,86.9 220,86 218.7,86.9 219,85.4 217.9,84.3 219.4,84.2\" class=\"as-svg__ink\"/><polygon points=\"215.2,75.4 215.7,76.7 217,76.8 216,77.6 216.3,78.9 215.2,78.2 214.1,78.9 214.4,77.6 213.4,76.8 214.7,76.7\" class=\"as-svg__sun\"/><polygon points=\"215.2,75.4 215.7,76.7 217,76.8 216,77.6 216.3,78.9 215.2,78.2 214.1,78.9 214.4,77.6 213.4,76.8 214.7,76.7\" class=\"as-svg__ink\"/><polygon points=\"224.2,74.5 224.6,75.5 225.7,75.6 224.8,76.3 225.1,77.4 224.2,76.8 223.2,77.4 223.5,76.3 222.6,75.6 223.7,75.5\" class=\"as-svg__sun\"/><polygon points=\"224.2,74.5 224.6,75.5 225.7,75.6 224.8,76.3 225.1,77.4 224.2,76.8 223.2,77.4 223.5,76.3 222.6,75.6 223.7,75.5\" class=\"as-svg__ink\"/><polygon points=\"222.2,79.4 222.5,80.2 223.3,80.2 222.7,80.7 222.9,81.5 222.2,81.1 221.6,81.5 221.8,80.7 221.2,80.2 221.9,80.2\" class=\"as-svg__sun\"/><polygon points=\"222.2,79.4 222.5,80.2 223.3,80.2 222.7,80.7 222.9,81.5 222.2,81.1 221.6,81.5 221.8,80.7 221.2,80.2 221.9,80.2\" class=\"as-svg__ink\"/><rect x=\"254\" y=\"60\" width=\"52\" height=\"36\" rx=\"2\" class=\"as-svg__soft\"/><rect x=\"254\" y=\"60\" width=\"52\" height=\"36\" rx=\"2\" class=\"as-svg__ink\"/><polygon points=\"280,68.4 280.5,69.6 281.8,69.7 280.8,70.6 281.1,71.9 280,71.2 278.9,71.9 279.2,70.6 278.2,69.7 279.5,69.6\" class=\"as-svg__sun\"/><polygon points=\"280,68.4 280.5,69.6 281.8,69.7 280.8,70.6 281.1,71.9 280,71.2 278.9,71.9 279.2,70.6 278.2,69.7 279.5,69.6\" class=\"as-svg__ink\"/><polygon points=\"280,82.8 280.6,84.2 282.1,84.3 281,85.4 281.3,86.9 280,86 278.7,86.9 279,85.4 277.9,84.3 279.4,84.2\" class=\"as-svg__sun\"/><polygon points=\"280,82.8 280.6,84.2 282.1,84.3 281,85.4 281.3,86.9 280,86 278.7,86.9 279,85.4 277.9,84.3 279.4,84.2\" class=\"as-svg__ink\"/><polygon points=\"275.2,75.4 275.7,76.7 277,76.8 276,77.6 276.3,78.9 275.2,78.2 274.1,78.9 274.4,77.6 273.4,76.8 274.7,76.7\" class=\"as-svg__sun\"/><polygon points=\"275.2,75.4 275.7,76.7 277,76.8 276,77.6 276.3,78.9 275.2,78.2 274.1,78.9 274.4,77.6 273.4,76.8 274.7,76.7\" class=\"as-svg__ink\"/><polygon points=\"284.2,74.5 284.6,75.5 285.7,75.6 284.8,76.3 285.1,77.4 284.2,76.8 283.2,77.4 283.5,76.3 282.6,75.6 283.7,75.5\" class=\"as-svg__sun\"/><polygon points=\"284.2,74.5 284.6,75.5 285.7,75.6 284.8,76.3 285.1,77.4 284.2,76.8 283.2,77.4 283.5,76.3 282.6,75.6 283.7,75.5\" class=\"as-svg__ink\"/><polygon points=\"282.2,79.4 282.5,80.2 283.3,80.2 282.7,80.7 282.9,81.5 282.2,81.1 281.6,81.5 281.8,80.7 281.2,80.2 281.9,80.2\" class=\"as-svg__sun\"/><polygon points=\"282.2,79.4 282.5,80.2 283.3,80.2 282.7,80.7 282.9,81.5 282.2,81.1 281.6,81.5 281.8,80.7 281.2,80.2 281.9,80.2\" class=\"as-svg__ink\"/><text x=\"160\" y=\"130\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">en 5 banderas</text><text x=\"160\" y=\"156\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">Australia, Brasil, Nueva Zelanda,</text><text x=\"160\" y=\"176\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">Papúa Nueva Guinea y Samoa</text></svg>"
+    }
+  ],
+  "resumen": {
+    "titulo": "La Cruz del Sur",
+    "puntos": [
+      "Es una constelación de cinco estrellas brillantes del cielo austral.",
+      "Prolongando su eje largo unas cuatro veces y media se llega al polo sur celeste.",
+      "Desde ese punto, una línea vertical hasta el horizonte marca el sur."
+    ]
+  },
+  "fuentes": [
+    {
+      "id": "brit-crux",
+      "entidad": "Encyclopaedia Britannica",
+      "titulo": "Crux (constellation)",
+      "url": "https://www.britannica.com/place/Crux",
+      "ubicacion": "Texto principal",
+      "afirmaciones": [
+        "Crux es una constelación del cielo austral, visible solo desde el sur de unos 30° de latitud norte (la latitud del norte de África y Florida)",
+        "Aparece en las banderas de Australia, Brasil, Nueva Zelanda, Papúa Nueva Guinea y Samoa",
+        "Tiene cinco estrellas brillantes, una mal ubicada desde el punto de vista de la simetría, por lo que la forma de la cruz es algo irregular",
+        "También se la llama Cruz del Sur (Southern Cross)"
+      ],
+      "respalda": [
+        "c1",
+        "c2",
+        "c6",
+        "c8"
+      ],
+      "consultadaEl": "2026-12-02"
+    },
+    {
+      "id": "teara-cruz",
+      "entidad": "Te Ara, Enciclopedia de Nueva Zelanda (Ministerio de Cultura y Patrimonio)",
+      "titulo": "Navigating by the Southern Cross",
+      "url": "https://teara.govt.nz/en/diagram/7486/navigating-by-the-southern-cross",
+      "ubicacion": "Texto del diagrama",
+      "afirmaciones": [
+        "Método 1: trazar una línea imaginaria de la parte superior a la inferior de la cruz y extenderla 4,5 veces; ese punto es el polo sur celeste; bajar una línea vertical hasta el horizonte: ahí está el sur",
+        "Método 3: imaginar una línea que une las Punteras; desde su mitad, trazar otra en ángulo recto hasta que corte la línea del eje largo de la Cruz; el cruce es la ubicación aproximada del polo sur celeste"
+      ],
+      "respalda": [
+        "c4",
+        "c5",
+        "c7"
+      ],
+      "consultadaEl": "2026-12-02"
+    },
+    {
+      "id": "abc-sur",
+      "entidad": "ABC Science (Australian Broadcasting Corporation)",
+      "titulo": "Find south using the stars",
+      "url": "https://www.abc.net.au/science/archive/articles/2009/07/27/3169018.htm",
+      "ubicacion": "Texto completo",
+      "afirmaciones": [
+        "El polo sur celeste es un punto imaginario del cielo situado directamente sobre el sur",
+        "Desde el polo sur celeste se mira hacia abajo, al horizonte, y se encuentra el sur",
+        "Las Punteras son estrellas de la constelación vecina, Centauro; la línea perpendicular desde la mitad de la línea que las une corta el eje de la Cruz en el polo sur celeste",
+        "Aunque la Cruz del Sur se mueve por el cielo durante el año, su pie siempre apunta al polo sur celeste, lo que es útil si se perdió la brújula"
+      ],
+      "respalda": [
+        "c1",
+        "c3",
+        "c5",
+        "c7"
+      ],
+      "consultadaEl": "2026-12-02"
+    }
+  ],
+  "controlEditorial": {
+    "estado": "borrador",
+    "revisadoPor": null,
+    "fechaRevision": null
+  }
+}
