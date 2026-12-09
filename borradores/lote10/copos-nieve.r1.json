@@ -1,0 +1,188 @@
+{
+  "schemaVersion": "2.0",
+  "id": "copos-nieve",
+  "revision": 1,
+  "idioma": "es-CL",
+  "disciplina": "Física cotidiana",
+  "familia": "fisica",
+  "titulo": "¿Por qué los copos de nieve tienen seis puntas?",
+  "subtitulo": "Las moléculas del hielo se unen en forma de hexágono.",
+  "minutosEstimados": 5,
+  "tarjetas": [
+    {
+      "id": "c1",
+      "tipo": "portada",
+      "titulo": "¿Por qué los copos de nieve tienen seis puntas?",
+      "texto": "Todos los copos de nieve tienen seis lados o puntas. ¿Por qué justo seis?",
+      "fuenteIds": [
+        "met-copo"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Un copo de nieve con seis puntas</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><circle cx=\"100\" cy=\"100\" r=\"74\" class=\"as-svg__cool\"/><line x1=\"100\" y1=\"100\" x2=\"100\" y2=\"34\" class=\"as-svg__ink\" stroke-width=\"2.5\"/><line x1=\"100\" y1=\"71.4\" x2=\"89\" y2=\"60.4\" class=\"as-svg__ink\" stroke-width=\"2.0\"/><line x1=\"100\" y1=\"71.4\" x2=\"111\" y2=\"60.4\" class=\"as-svg__ink\" stroke-width=\"2.0\"/><line x1=\"100\" y1=\"49.4\" x2=\"91.4\" y2=\"40.8\" class=\"as-svg__ink\" stroke-width=\"2.0\"/><line x1=\"100\" y1=\"49.4\" x2=\"108.6\" y2=\"40.8\" class=\"as-svg__ink\" stroke-width=\"2.0\"/><line x1=\"100\" y1=\"100\" x2=\"157.2\" y2=\"67\" class=\"as-svg__ink\" stroke-width=\"2.5\"/><line x1=\"124.8\" y1=\"85.7\" x2=\"128.8\" y2=\"70.7\" class=\"as-svg__ink\" stroke-width=\"2.0\"/><line x1=\"124.8\" y1=\"85.7\" x2=\"139.7\" y2=\"89.7\" class=\"as-svg__ink\" stroke-width=\"2.0\"/><line x1=\"143.8\" y1=\"74.7\" x2=\"147\" y2=\"62.9\" class=\"as-svg__ink\" stroke-width=\"2.0\"/><line x1=\"143.8\" y1=\"74.7\" x2=\"155.6\" y2=\"77.9\" class=\"as-svg__ink\" stroke-width=\"2.0\"/><line x1=\"100\" y1=\"100\" x2=\"157.2\" y2=\"133\" class=\"as-svg__ink\" stroke-width=\"2.5\"/><line x1=\"124.8\" y1=\"114.3\" x2=\"139.7\" y2=\"110.3\" class=\"as-svg__ink\" stroke-width=\"2.0\"/><line x1=\"124.8\" y1=\"114.3\" x2=\"128.8\" y2=\"129.3\" class=\"as-svg__ink\" stroke-width=\"2.0\"/><line x1=\"143.8\" y1=\"125.3\" x2=\"155.6\" y2=\"122.1\" class=\"as-svg__ink\" stroke-width=\"2.0\"/><line x1=\"143.8\" y1=\"125.3\" x2=\"147\" y2=\"137.1\" class=\"as-svg__ink\" stroke-width=\"2.0\"/><line x1=\"100\" y1=\"100\" x2=\"100\" y2=\"166\" class=\"as-svg__ink\" stroke-width=\"2.5\"/><line x1=\"100\" y1=\"128.6\" x2=\"111\" y2=\"139.6\" class=\"as-svg__ink\" stroke-width=\"2.0\"/><line x1=\"100\" y1=\"128.6\" x2=\"89\" y2=\"139.6\" class=\"as-svg__ink\" stroke-width=\"2.0\"/><line x1=\"100\" y1=\"150.6\" x2=\"108.6\" y2=\"159.2\" class=\"as-svg__ink\" stroke-width=\"2.0\"/><line x1=\"100\" y1=\"150.6\" x2=\"91.4\" y2=\"159.2\" class=\"as-svg__ink\" stroke-width=\"2.0\"/><line x1=\"100\" y1=\"100\" x2=\"42.8\" y2=\"133\" class=\"as-svg__ink\" stroke-width=\"2.5\"/><line x1=\"75.2\" y1=\"114.3\" x2=\"71.2\" y2=\"129.3\" class=\"as-svg__ink\" stroke-width=\"2.0\"/><line x1=\"75.2\" y1=\"114.3\" x2=\"60.3\" y2=\"110.3\" class=\"as-svg__ink\" stroke-width=\"2.0\"/><line x1=\"56.2\" y1=\"125.3\" x2=\"53\" y2=\"137.1\" class=\"as-svg__ink\" stroke-width=\"2.0\"/><line x1=\"56.2\" y1=\"125.3\" x2=\"44.4\" y2=\"122.1\" class=\"as-svg__ink\" stroke-width=\"2.0\"/><line x1=\"100\" y1=\"100\" x2=\"42.8\" y2=\"67\" class=\"as-svg__ink\" stroke-width=\"2.5\"/><line x1=\"75.2\" y1=\"85.7\" x2=\"60.3\" y2=\"89.7\" class=\"as-svg__ink\" stroke-width=\"2.0\"/><line x1=\"75.2\" y1=\"85.7\" x2=\"71.2\" y2=\"70.7\" class=\"as-svg__ink\" stroke-width=\"2.0\"/><line x1=\"56.2\" y1=\"74.7\" x2=\"44.4\" y2=\"77.9\" class=\"as-svg__ink\" stroke-width=\"2.0\"/><line x1=\"56.2\" y1=\"74.7\" x2=\"53\" y2=\"62.9\" class=\"as-svg__ink\" stroke-width=\"2.0\"/><text x=\"240\" y=\"90\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"18\">6 lados</text><text x=\"240\" y=\"116\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">o puntas</text><text x=\"240\" y=\"150\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">¿por qué seis?</text></svg>"
+    },
+    {
+      "id": "c2",
+      "tipo": "idea",
+      "titulo": "Nace en una nube",
+      "texto": "Un copo empieza como una gotita de agua muy fría que se congela en el cielo y forma un cristal de hielo. A veces se forma alrededor de una partícula de polvo o de polen.",
+      "fuenteIds": [
+        "met-copo"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>En una nube, una gotita de agua muy fría se congela y forma un cristal de hielo; a veces alrededor de una partícula de polvo o de polen</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"copos-nieve-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><path d=\"M40 86.8 Q25.6 60.4 59.2 58 Q68.8 29.2 100 38.8 Q128.8 22 145.6 55.6 Q174.4 60.4 160 86.8 Z\" class=\"as-svg__soft\"/><path d=\"M40 86.8 Q25.6 60.4 59.2 58 Q68.8 29.2 100 38.8 Q128.8 22 145.6 55.6 Q174.4 60.4 160 86.8 Z\" class=\"as-svg__ink\"/><circle cx=\"72\" cy=\"64\" r=\"9\" class=\"as-svg__cool\"/><circle cx=\"72\" cy=\"64\" r=\"9\" class=\"as-svg__ink\"/><text x=\"60\" y=\"116\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">gotita fría</text><circle cx=\"124\" cy=\"64\" r=\"4\" class=\"as-svg__label\"/><text x=\"156\" y=\"116\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">polvo o polen</text><line x1=\"186\" y1=\"60\" x2=\"226\" y2=\"60\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"2\" marker-end=\"url(#copos-nieve-ah)\"/><polygon points=\"290,60 277,82.5 251,82.5 238,60 251,37.5 277,37.5\" class=\"as-svg__cool\"/><polygon points=\"290,60 277,82.5 251,82.5 238,60 251,37.5 277,37.5\" class=\"as-svg__ink\"/><text x=\"264\" y=\"112\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">cristal de hielo</text><text x=\"160\" y=\"168\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">se congela en el cielo</text></svg>"
+    },
+    {
+      "id": "c3",
+      "tipo": "idea",
+      "titulo": "Moléculas en hexágono",
+      "texto": "En el hielo, las moléculas de agua se unen entre sí formando una estructura de seis lados: un hexágono. Por eso cada cara del cristal también tiene seis lados.",
+      "fuenteIds": [
+        "met-copo",
+        "noaa-copo"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Las moléculas de agua del hielo se unen formando un hexágono, por eso el cristal tiene seis caras</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><polygon points=\"156,100 128,148.5 72,148.5 44,100 72,51.5 128,51.5\" class=\"as-svg__soft\"/><polygon points=\"156,100 128,148.5 72,148.5 44,100 72,51.5 128,51.5\" class=\"as-svg__ink\"/><circle cx=\"156\" cy=\"100\" r=\"9\" class=\"as-svg__fill\"/><circle cx=\"156\" cy=\"100\" r=\"9\" class=\"as-svg__ink\"/><circle cx=\"128\" cy=\"148.5\" r=\"9\" class=\"as-svg__fill\"/><circle cx=\"128\" cy=\"148.5\" r=\"9\" class=\"as-svg__ink\"/><circle cx=\"72\" cy=\"148.5\" r=\"9\" class=\"as-svg__fill\"/><circle cx=\"72\" cy=\"148.5\" r=\"9\" class=\"as-svg__ink\"/><circle cx=\"44\" cy=\"100\" r=\"9\" class=\"as-svg__fill\"/><circle cx=\"44\" cy=\"100\" r=\"9\" class=\"as-svg__ink\"/><circle cx=\"72\" cy=\"51.5\" r=\"9\" class=\"as-svg__fill\"/><circle cx=\"72\" cy=\"51.5\" r=\"9\" class=\"as-svg__ink\"/><circle cx=\"128\" cy=\"51.5\" r=\"9\" class=\"as-svg__fill\"/><circle cx=\"128\" cy=\"51.5\" r=\"9\" class=\"as-svg__ink\"/><text x=\"236\" y=\"76\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">moléculas</text><text x=\"236\" y=\"96\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">de agua</text><text x=\"236\" y=\"136\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">se unen en</text><text x=\"236\" y=\"156\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">un hexágono</text></svg>"
+    },
+    {
+      "id": "c4",
+      "tipo": "pregunta",
+      "pregunta": "¿Por qué un copo de nieve tiene seis puntas?",
+      "correctaId": "b",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Porque el viento lo corta en seis partes",
+          "retro": "No: viene de cómo se unen las moléculas de agua en el hielo, en forma de hexágono."
+        },
+        {
+          "id": "b",
+          "texto": "Porque las moléculas del hielo se unen en forma de hexágono",
+          "retro": "¡Exacto! La forma de seis lados del hielo se repite en todo el copo."
+        },
+        {
+          "id": "c",
+          "texto": "Es pura casualidad",
+          "retro": "No: todos los copos tienen seis lados o puntas, por cómo se unen las moléculas del hielo."
+        }
+      ],
+      "fuenteIds": [
+        "met-copo"
+      ]
+    },
+    {
+      "id": "c5",
+      "tipo": "idea",
+      "titulo": "Le crecen brazos",
+      "texto": "Mientras el cristal cae, el vapor de agua del aire se deposita sobre él. Como el vapor se pega a lo primero que toca, al cristal le crecen ramas.",
+      "fuenteIds": [
+        "met-copo",
+        "noaa-copo"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Mientras cae, el vapor de agua se pega al cristal y le crecen ramas</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"copos-nieve-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><polygon points=\"120,100 110,117.3 90,117.3 80,100 90,82.7 110,82.7\" class=\"as-svg__cool\"/><polygon points=\"120,100 110,117.3 90,117.3 80,100 90,82.7 110,82.7\" class=\"as-svg__ink\"/><line x1=\"100\" y1=\"100\" x2=\"164\" y2=\"100\" class=\"as-svg__ink\" stroke-width=\"2\"/><line x1=\"138.4\" y1=\"100\" x2=\"147.9\" y2=\"90.5\" class=\"as-svg__ink\" stroke-width=\"1.6\"/><line x1=\"138.4\" y1=\"100\" x2=\"147.9\" y2=\"109.5\" class=\"as-svg__ink\" stroke-width=\"1.6\"/><line x1=\"100\" y1=\"100\" x2=\"132\" y2=\"155.4\" class=\"as-svg__ink\" stroke-width=\"2\"/><line x1=\"119.2\" y1=\"133.3\" x2=\"132.2\" y2=\"136.7\" class=\"as-svg__ink\" stroke-width=\"1.6\"/><line x1=\"119.2\" y1=\"133.3\" x2=\"115.7\" y2=\"146.2\" class=\"as-svg__ink\" stroke-width=\"1.6\"/><line x1=\"100\" y1=\"100\" x2=\"68\" y2=\"155.4\" class=\"as-svg__ink\" stroke-width=\"2\"/><line x1=\"80.8\" y1=\"133.3\" x2=\"84.3\" y2=\"146.2\" class=\"as-svg__ink\" stroke-width=\"1.6\"/><line x1=\"80.8\" y1=\"133.3\" x2=\"67.8\" y2=\"136.7\" class=\"as-svg__ink\" stroke-width=\"1.6\"/><line x1=\"100\" y1=\"100\" x2=\"36\" y2=\"100\" class=\"as-svg__ink\" stroke-width=\"2\"/><line x1=\"61.6\" y1=\"100\" x2=\"52.1\" y2=\"109.5\" class=\"as-svg__ink\" stroke-width=\"1.6\"/><line x1=\"61.6\" y1=\"100\" x2=\"52.1\" y2=\"90.5\" class=\"as-svg__ink\" stroke-width=\"1.6\"/><line x1=\"100\" y1=\"100\" x2=\"68\" y2=\"44.6\" class=\"as-svg__ink\" stroke-width=\"2\"/><line x1=\"80.8\" y1=\"66.7\" x2=\"67.8\" y2=\"63.3\" class=\"as-svg__ink\" stroke-width=\"1.6\"/><line x1=\"80.8\" y1=\"66.7\" x2=\"84.3\" y2=\"53.8\" class=\"as-svg__ink\" stroke-width=\"1.6\"/><line x1=\"100\" y1=\"100\" x2=\"132\" y2=\"44.6\" class=\"as-svg__ink\" stroke-width=\"2\"/><line x1=\"119.2\" y1=\"66.7\" x2=\"115.7\" y2=\"53.8\" class=\"as-svg__ink\" stroke-width=\"1.6\"/><line x1=\"119.2\" y1=\"66.7\" x2=\"132.2\" y2=\"63.3\" class=\"as-svg__ink\" stroke-width=\"1.6\"/><circle cx=\"170.2\" cy=\"138.4\" r=\"3\" class=\"as-svg__label\"/><circle cx=\"105.7\" cy=\"179.8\" r=\"3\" class=\"as-svg__label\"/><circle cx=\"31.4\" cy=\"141.2\" r=\"3\" class=\"as-svg__label\"/><circle cx=\"32.2\" cy=\"57.6\" r=\"3\" class=\"as-svg__label\"/><circle cx=\"107\" cy=\"20.3\" r=\"3\" class=\"as-svg__label\"/><circle cx=\"170.8\" cy=\"62.8\" r=\"3\" class=\"as-svg__label\"/><line x1=\"196\" y1=\"40\" x2=\"196\" y2=\"160\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"2\" marker-end=\"url(#copos-nieve-ah)\"/><text x=\"214\" y=\"100\" text-anchor=\"start\" class=\"as-svg__label\" font-size=\"16\">cae</text><text x=\"262\" y=\"60\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">vapor de</text><text x=\"262\" y=\"78\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">agua</text><text x=\"262\" y=\"140\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">crecen</text><text x=\"262\" y=\"158\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">ramas</text></svg>"
+    },
+    {
+      "id": "c6",
+      "tipo": "pregunta",
+      "pregunta": "¿Qué cambia la forma que toma un copo?",
+      "correctaId": "a",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "La temperatura y la cantidad de agua en el aire",
+          "retro": "¡Así es! Cambios casi imperceptibles en ambas cambian cómo se pegan las moléculas."
+        },
+        {
+          "id": "b",
+          "texto": "El color de la nube",
+          "retro": "No: lo que cambia su forma es la temperatura y la cantidad de agua en el aire."
+        },
+        {
+          "id": "c",
+          "texto": "La hora del día",
+          "retro": "No: lo que cambia su forma es la temperatura y la cantidad de agua en el aire."
+        }
+      ],
+      "fuenteIds": [
+        "noaa-copo"
+      ]
+    },
+    {
+      "id": "c7",
+      "tipo": "revelar",
+      "titulo": "¿Hay dos copos iguales?",
+      "texto": "¿Existen dos copos de nieve idénticos?",
+      "revelado": "Como regla general, no: el más mínimo cambio en el ambiente donde se formó cada copo cambia su forma.",
+      "fuenteIds": [
+        "met-copo",
+        "noaa-copo"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Dos copos distintos: el más mínimo cambio del ambiente cambia su forma</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><line x1=\"76\" y1=\"90\" x2=\"76\" y2=\"38\" class=\"as-svg__ink\" stroke-width=\"2.5\"/><line x1=\"76\" y1=\"67.5\" x2=\"67.4\" y2=\"58.8\" class=\"as-svg__ink\" stroke-width=\"2.0\"/><line x1=\"76\" y1=\"67.5\" x2=\"84.6\" y2=\"58.8\" class=\"as-svg__ink\" stroke-width=\"2.0\"/><line x1=\"76\" y1=\"50.1\" x2=\"69.2\" y2=\"43.3\" class=\"as-svg__ink\" stroke-width=\"2.0\"/><line x1=\"76\" y1=\"50.1\" x2=\"82.8\" y2=\"43.3\" class=\"as-svg__ink\" stroke-width=\"2.0\"/><line x1=\"76\" y1=\"90\" x2=\"121\" y2=\"64\" class=\"as-svg__ink\" stroke-width=\"2.5\"/><line x1=\"95.5\" y1=\"78.7\" x2=\"98.7\" y2=\"66.9\" class=\"as-svg__ink\" stroke-width=\"2.0\"/><line x1=\"95.5\" y1=\"78.7\" x2=\"107.3\" y2=\"81.9\" class=\"as-svg__ink\" stroke-width=\"2.0\"/><line x1=\"110.5\" y1=\"70.1\" x2=\"113\" y2=\"60.8\" class=\"as-svg__ink\" stroke-width=\"2.0\"/><line x1=\"110.5\" y1=\"70.1\" x2=\"119.8\" y2=\"72.6\" class=\"as-svg__ink\" stroke-width=\"2.0\"/><line x1=\"76\" y1=\"90\" x2=\"121\" y2=\"116\" class=\"as-svg__ink\" stroke-width=\"2.5\"/><line x1=\"95.5\" y1=\"101.3\" x2=\"107.3\" y2=\"98.1\" class=\"as-svg__ink\" stroke-width=\"2.0\"/><line x1=\"95.5\" y1=\"101.3\" x2=\"98.7\" y2=\"113.1\" class=\"as-svg__ink\" stroke-width=\"2.0\"/><line x1=\"110.5\" y1=\"109.9\" x2=\"119.8\" y2=\"107.4\" class=\"as-svg__ink\" stroke-width=\"2.0\"/><line x1=\"110.5\" y1=\"109.9\" x2=\"113\" y2=\"119.2\" class=\"as-svg__ink\" stroke-width=\"2.0\"/><line x1=\"76\" y1=\"90\" x2=\"76\" y2=\"142\" class=\"as-svg__ink\" stroke-width=\"2.5\"/><line x1=\"76\" y1=\"112.5\" x2=\"84.6\" y2=\"121.2\" class=\"as-svg__ink\" stroke-width=\"2.0\"/><line x1=\"76\" y1=\"112.5\" x2=\"67.4\" y2=\"121.2\" class=\"as-svg__ink\" stroke-width=\"2.0\"/><line x1=\"76\" y1=\"129.9\" x2=\"82.8\" y2=\"136.7\" class=\"as-svg__ink\" stroke-width=\"2.0\"/><line x1=\"76\" y1=\"129.9\" x2=\"69.2\" y2=\"136.7\" class=\"as-svg__ink\" stroke-width=\"2.0\"/><line x1=\"76\" y1=\"90\" x2=\"31\" y2=\"116\" class=\"as-svg__ink\" stroke-width=\"2.5\"/><line x1=\"56.5\" y1=\"101.3\" x2=\"53.3\" y2=\"113.1\" class=\"as-svg__ink\" stroke-width=\"2.0\"/><line x1=\"56.5\" y1=\"101.3\" x2=\"44.7\" y2=\"98.1\" class=\"as-svg__ink\" stroke-width=\"2.0\"/><line x1=\"41.5\" y1=\"109.9\" x2=\"39\" y2=\"119.2\" class=\"as-svg__ink\" stroke-width=\"2.0\"/><line x1=\"41.5\" y1=\"109.9\" x2=\"32.2\" y2=\"107.4\" class=\"as-svg__ink\" stroke-width=\"2.0\"/><line x1=\"76\" y1=\"90\" x2=\"31\" y2=\"64\" class=\"as-svg__ink\" stroke-width=\"2.5\"/><line x1=\"56.5\" y1=\"78.7\" x2=\"44.7\" y2=\"81.9\" class=\"as-svg__ink\" stroke-width=\"2.0\"/><line x1=\"56.5\" y1=\"78.7\" x2=\"53.3\" y2=\"66.9\" class=\"as-svg__ink\" stroke-width=\"2.0\"/><line x1=\"41.5\" y1=\"70.1\" x2=\"32.2\" y2=\"72.6\" class=\"as-svg__ink\" stroke-width=\"2.0\"/><line x1=\"41.5\" y1=\"70.1\" x2=\"39\" y2=\"60.8\" class=\"as-svg__ink\" stroke-width=\"2.0\"/><line x1=\"244\" y1=\"90\" x2=\"244\" y2=\"38\" class=\"as-svg__ink\" stroke-width=\"3.5\"/><line x1=\"244\" y1=\"58.8\" x2=\"236.3\" y2=\"51.1\" class=\"as-svg__ink\" stroke-width=\"2.8000000000000003\"/><line x1=\"244\" y1=\"58.8\" x2=\"251.7\" y2=\"51.1\" class=\"as-svg__ink\" stroke-width=\"2.8000000000000003\"/><line x1=\"244\" y1=\"90\" x2=\"289\" y2=\"64\" class=\"as-svg__ink\" stroke-width=\"3.5\"/><line x1=\"271\" y1=\"74.4\" x2=\"273.8\" y2=\"63.9\" class=\"as-svg__ink\" stroke-width=\"2.8000000000000003\"/><line x1=\"271\" y1=\"74.4\" x2=\"281.6\" y2=\"77.2\" class=\"as-svg__ink\" stroke-width=\"2.8000000000000003\"/><line x1=\"244\" y1=\"90\" x2=\"289\" y2=\"116\" class=\"as-svg__ink\" stroke-width=\"3.5\"/><line x1=\"271\" y1=\"105.6\" x2=\"281.6\" y2=\"102.8\" class=\"as-svg__ink\" stroke-width=\"2.8000000000000003\"/><line x1=\"271\" y1=\"105.6\" x2=\"273.8\" y2=\"116.1\" class=\"as-svg__ink\" stroke-width=\"2.8000000000000003\"/><line x1=\"244\" y1=\"90\" x2=\"244\" y2=\"142\" class=\"as-svg__ink\" stroke-width=\"3.5\"/><line x1=\"244\" y1=\"121.2\" x2=\"251.7\" y2=\"128.9\" class=\"as-svg__ink\" stroke-width=\"2.8000000000000003\"/><line x1=\"244\" y1=\"121.2\" x2=\"236.3\" y2=\"128.9\" class=\"as-svg__ink\" stroke-width=\"2.8000000000000003\"/><line x1=\"244\" y1=\"90\" x2=\"199\" y2=\"116\" class=\"as-svg__ink\" stroke-width=\"3.5\"/><line x1=\"217\" y1=\"105.6\" x2=\"214.2\" y2=\"116.1\" class=\"as-svg__ink\" stroke-width=\"2.8000000000000003\"/><line x1=\"217\" y1=\"105.6\" x2=\"206.4\" y2=\"102.8\" class=\"as-svg__ink\" stroke-width=\"2.8000000000000003\"/><line x1=\"244\" y1=\"90\" x2=\"199\" y2=\"64\" class=\"as-svg__ink\" stroke-width=\"3.5\"/><line x1=\"217\" y1=\"74.4\" x2=\"206.4\" y2=\"77.2\" class=\"as-svg__ink\" stroke-width=\"2.8000000000000003\"/><line x1=\"217\" y1=\"74.4\" x2=\"214.2\" y2=\"63.9\" class=\"as-svg__ink\" stroke-width=\"2.8000000000000003\"/><line x1=\"150\" y1=\"82\" x2=\"170\" y2=\"82\" class=\"as-svg__ink\" stroke-width=\"3\"/><line x1=\"150\" y1=\"98\" x2=\"170\" y2=\"98\" class=\"as-svg__ink\" stroke-width=\"3\"/><line x1=\"154\" y1=\"110\" x2=\"166\" y2=\"70\" class=\"as-svg__ink\" stroke-width=\"3\"/><text x=\"160\" y=\"176\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">cada uno es distinto</text></svg>"
+    },
+    {
+      "id": "c8",
+      "tipo": "dato",
+      "texto": "Los copos con forma de arbolito se llaman dendritas. Se forman con temperaturas muy bajas, de −20 a −25 °C, cuando el aire tiene mucha humedad.",
+      "fuenteIds": [
+        "met-copo"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Los copos con forma de arbolito, las dendritas, se forman entre 20 y 25 grados bajo cero con mucha humedad</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><line x1=\"84\" y1=\"100\" x2=\"84\" y2=\"30\" class=\"as-svg__ink\" stroke-width=\"2\"/><line x1=\"84\" y1=\"75.5\" x2=\"71.7\" y2=\"63.2\" class=\"as-svg__ink\" stroke-width=\"1.6\"/><line x1=\"84\" y1=\"75.5\" x2=\"96.3\" y2=\"63.2\" class=\"as-svg__ink\" stroke-width=\"1.6\"/><line x1=\"84\" y1=\"58\" x2=\"73.6\" y2=\"47.6\" class=\"as-svg__ink\" stroke-width=\"1.6\"/><line x1=\"84\" y1=\"58\" x2=\"94.4\" y2=\"47.6\" class=\"as-svg__ink\" stroke-width=\"1.6\"/><line x1=\"84\" y1=\"40.5\" x2=\"75.5\" y2=\"32\" class=\"as-svg__ink\" stroke-width=\"1.6\"/><line x1=\"84\" y1=\"40.5\" x2=\"92.5\" y2=\"32\" class=\"as-svg__ink\" stroke-width=\"1.6\"/><line x1=\"84\" y1=\"100\" x2=\"144.6\" y2=\"65\" class=\"as-svg__ink\" stroke-width=\"2\"/><line x1=\"105.2\" y1=\"87.8\" x2=\"109.7\" y2=\"71\" class=\"as-svg__ink\" stroke-width=\"1.6\"/><line x1=\"105.2\" y1=\"87.8\" x2=\"122\" y2=\"92.2\" class=\"as-svg__ink\" stroke-width=\"1.6\"/><line x1=\"120.4\" y1=\"79\" x2=\"124.2\" y2=\"64.8\" class=\"as-svg__ink\" stroke-width=\"1.6\"/><line x1=\"120.4\" y1=\"79\" x2=\"134.6\" y2=\"82.8\" class=\"as-svg__ink\" stroke-width=\"1.6\"/><line x1=\"135.5\" y1=\"70.2\" x2=\"138.7\" y2=\"58.6\" class=\"as-svg__ink\" stroke-width=\"1.6\"/><line x1=\"135.5\" y1=\"70.2\" x2=\"147.2\" y2=\"73.4\" class=\"as-svg__ink\" stroke-width=\"1.6\"/><line x1=\"84\" y1=\"100\" x2=\"144.6\" y2=\"135\" class=\"as-svg__ink\" stroke-width=\"2\"/><line x1=\"105.2\" y1=\"112.2\" x2=\"122\" y2=\"107.8\" class=\"as-svg__ink\" stroke-width=\"1.6\"/><line x1=\"105.2\" y1=\"112.2\" x2=\"109.7\" y2=\"129\" class=\"as-svg__ink\" stroke-width=\"1.6\"/><line x1=\"120.4\" y1=\"121\" x2=\"134.6\" y2=\"117.2\" class=\"as-svg__ink\" stroke-width=\"1.6\"/><line x1=\"120.4\" y1=\"121\" x2=\"124.2\" y2=\"135.2\" class=\"as-svg__ink\" stroke-width=\"1.6\"/><line x1=\"135.5\" y1=\"129.8\" x2=\"147.2\" y2=\"126.6\" class=\"as-svg__ink\" stroke-width=\"1.6\"/><line x1=\"135.5\" y1=\"129.8\" x2=\"138.7\" y2=\"141.4\" class=\"as-svg__ink\" stroke-width=\"1.6\"/><line x1=\"84\" y1=\"100\" x2=\"84\" y2=\"170\" class=\"as-svg__ink\" stroke-width=\"2\"/><line x1=\"84\" y1=\"124.5\" x2=\"96.3\" y2=\"136.8\" class=\"as-svg__ink\" stroke-width=\"1.6\"/><line x1=\"84\" y1=\"124.5\" x2=\"71.7\" y2=\"136.8\" class=\"as-svg__ink\" stroke-width=\"1.6\"/><line x1=\"84\" y1=\"142\" x2=\"94.4\" y2=\"152.4\" class=\"as-svg__ink\" stroke-width=\"1.6\"/><line x1=\"84\" y1=\"142\" x2=\"73.6\" y2=\"152.4\" class=\"as-svg__ink\" stroke-width=\"1.6\"/><line x1=\"84\" y1=\"159.5\" x2=\"92.5\" y2=\"168\" class=\"as-svg__ink\" stroke-width=\"1.6\"/><line x1=\"84\" y1=\"159.5\" x2=\"75.5\" y2=\"168\" class=\"as-svg__ink\" stroke-width=\"1.6\"/><line x1=\"84\" y1=\"100\" x2=\"23.4\" y2=\"135\" class=\"as-svg__ink\" stroke-width=\"2\"/><line x1=\"62.8\" y1=\"112.3\" x2=\"58.3\" y2=\"129\" class=\"as-svg__ink\" stroke-width=\"1.6\"/><line x1=\"62.8\" y1=\"112.3\" x2=\"46\" y2=\"107.8\" class=\"as-svg__ink\" stroke-width=\"1.6\"/><line x1=\"47.6\" y1=\"121\" x2=\"43.8\" y2=\"135.2\" class=\"as-svg__ink\" stroke-width=\"1.6\"/><line x1=\"47.6\" y1=\"121\" x2=\"33.4\" y2=\"117.2\" class=\"as-svg__ink\" stroke-width=\"1.6\"/><line x1=\"32.5\" y1=\"129.8\" x2=\"29.3\" y2=\"141.4\" class=\"as-svg__ink\" stroke-width=\"1.6\"/><line x1=\"32.5\" y1=\"129.8\" x2=\"20.8\" y2=\"126.6\" class=\"as-svg__ink\" stroke-width=\"1.6\"/><line x1=\"84\" y1=\"100\" x2=\"23.4\" y2=\"65\" class=\"as-svg__ink\" stroke-width=\"2\"/><line x1=\"62.8\" y1=\"87.8\" x2=\"46\" y2=\"92.2\" class=\"as-svg__ink\" stroke-width=\"1.6\"/><line x1=\"62.8\" y1=\"87.8\" x2=\"58.3\" y2=\"71\" class=\"as-svg__ink\" stroke-width=\"1.6\"/><line x1=\"47.6\" y1=\"79\" x2=\"33.4\" y2=\"82.8\" class=\"as-svg__ink\" stroke-width=\"1.6\"/><line x1=\"47.6\" y1=\"79\" x2=\"43.8\" y2=\"64.8\" class=\"as-svg__ink\" stroke-width=\"1.6\"/><line x1=\"32.5\" y1=\"70.2\" x2=\"20.8\" y2=\"73.4\" class=\"as-svg__ink\" stroke-width=\"1.6\"/><line x1=\"32.5\" y1=\"70.2\" x2=\"29.3\" y2=\"58.6\" class=\"as-svg__ink\" stroke-width=\"1.6\"/><text x=\"230\" y=\"56\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">dendrita</text><text x=\"230\" y=\"100\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">−20 a −25 °C</text><text x=\"230\" y=\"140\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">mucha humedad</text></svg>"
+    }
+  ],
+  "resumen": {
+    "titulo": "El copo de nieve",
+    "puntos": [
+      "Nace cuando una gotita de agua muy fría se congela en una nube.",
+      "Las moléculas del hielo se unen en forma de hexágono: por eso tiene seis puntas.",
+      "La temperatura y la humedad del aire cambian la forma de cada copo."
+    ]
+  },
+  "fuentes": [
+    {
+      "id": "met-copo",
+      "entidad": "Met Office (servicio meteorológico del Reino Unido)",
+      "titulo": "How do snowflakes form?",
+      "url": "https://www.metoffice.gov.uk/learning/snow/snowflake",
+      "ubicacion": "Texto completo",
+      "afirmaciones": [
+        "Un copo de nieve comienza como una gotita de agua sobreenfriada que se congela en el cielo y crea un cristal de hielo; en nubes más cálidas pueden formarse alrededor de un núcleo como una partícula de polvo o de polen",
+        "Todos los copos tienen seis lados o puntas por la forma en que se forman",
+        "Las moléculas de los cristales de hielo se unen entre sí en una estructura hexagonal",
+        "Al caer, las moléculas de agua del aire se depositan sobre el cristal de hielo",
+        "Que todos los copos son únicos es, como regla general, completamente cierto, por el más mínimo cambio en el ambiente donde se formó",
+        "Las dendritas (nombre que significa 'parecido a un árbol') se forman a temperaturas muy bajas, de −20 a −25 °C, cuando la atmósfera tiene abundante humedad"
+      ],
+      "respalda": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5",
+        "c7",
+        "c8"
+      ],
+      "consultadaEl": "2026-12-09"
+    },
+    {
+      "id": "noaa-copo",
+      "entidad": "NOAA NESDIS (con NASA Space Place)",
+      "titulo": "How Do Snowflakes Form?",
+      "url": "https://www.nesdis.noaa.gov/about/k-12-education/ice-snow/how-do-snowflakes-form",
+      "ubicacion": "Texto completo",
+      "afirmaciones": [
+        "La estructura cristalina del hielo congelado es de seis lados; por eso cada faceta helada también tiene seis lados",
+        "Se forman ramas porque el vapor de agua se condensa en lo primero que toca",
+        "Cambios casi imperceptibles en la temperatura y en la cantidad de agua del aire cambian cómo actúan y se condensan las moléculas",
+        "Por eso nunca se encontrarán dos copos realmente idénticos"
+      ],
+      "respalda": [
+        "c3",
+        "c5",
+        "c6",
+        "c7"
+      ],
+      "consultadaEl": "2026-12-09"
+    }
+  ],
+  "controlEditorial": {
+    "estado": "borrador",
+    "revisadoPor": null,
+    "fechaRevision": null
+  }
+}

@@ -1,0 +1,187 @@
+{
+  "schemaVersion": "2.0",
+  "id": "refrigerador",
+  "revision": 1,
+  "idioma": "es-CL",
+  "disciplina": "Tecnología",
+  "familia": "tecnologia",
+  "titulo": "¿Cómo funciona un refrigerador?",
+  "subtitulo": "No fabrica frío: saca el calor de adentro y lo lleva afuera.",
+  "minutosEstimados": 5,
+  "tarjetas": [
+    {
+      "id": "c1",
+      "tipo": "portada",
+      "titulo": "¿Cómo funciona un refrigerador?",
+      "texto": "Un refrigerador no fabrica frío. Lo que hace es sacar el calor de adentro y empujarlo hacia la cocina. ¿Cómo?",
+      "fuenteIds": [
+        "psu-refri"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>El refrigerador saca el calor de adentro y lo empuja hacia la cocina</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"refrigerador-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><rect x=\"40\" y=\"26\" width=\"90\" height=\"150\" rx=\"8\" class=\"as-svg__soft\"/><rect x=\"40\" y=\"26\" width=\"90\" height=\"150\" rx=\"8\" class=\"as-svg__ink\"/><line x1=\"40\" y1=\"80\" x2=\"130\" y2=\"80\" class=\"as-svg__ink\" /><line x1=\"116\" y1=\"40\" x2=\"116\" y2=\"62\" class=\"as-svg__ink\" stroke-width=\"3\"/><line x1=\"116\" y1=\"94\" x2=\"116\" y2=\"124\" class=\"as-svg__ink\" stroke-width=\"3\"/><text x=\"85\" y=\"120\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">adentro</text><path d=\"M140 92 L220 92 L220 80 L248 100 L220 120 L220 108 L140 108 Z\" class=\"as-svg__fill\"/><path d=\"M140 92 L220 92 L220 80 L248 100 L220 120 L220 108 L140 108 Z\" class=\"as-svg__ink\"/><text x=\"190\" y=\"66\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">calor</text><text x=\"270\" y=\"150\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">cocina</text><text x=\"200\" y=\"180\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">no fabrica frío</text></svg>"
+    },
+    {
+      "id": "c2",
+      "tipo": "idea",
+      "titulo": "Evaporarse enfría",
+      "texto": "Cuando un líquido se evapora rápido, toma energía de lo que lo rodea, y eso lo enfría.",
+      "fuenteIds": [
+        "brit-refri",
+        "psu-refri"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Un líquido que se evapora toma calor de lo que lo rodea y lo enfría</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"refrigerador-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><ellipse cx=\"160\" cy=\"150\" rx=\"80\" ry=\"16\" class=\"as-svg__cool\"/><ellipse cx=\"160\" cy=\"150\" rx=\"80\" ry=\"16\" class=\"as-svg__ink\"/><path d=\"M130 130 L133.5 127.5 L135 125 L133.5 122.5 L130 120 L126.5 117.5 L125 115 L126.5 112.5 L130 110 L133.5 107.5 L135 105 L133.5 102.5 L130 100 L126.5 97.5 L125 95 L126.5 92.5 L130 90 L133.5 87.5 L135 85 L133.5 82.5 L130 80 L126.5 77.5 L125 75 L126.5 72.5 L130 70\" class=\"as-svg__ink\" stroke-width=\"2\"/><path d=\"M160 130 L163.5 127.1 L165 124.2 L163.5 121.2 L160 118.3 L156.5 115.4 L155 112.5 L156.5 109.6 L160 106.7 L163.5 103.8 L165 100.8 L163.5 97.9 L160 95 L156.5 92.1 L155 89.2 L156.5 86.2 L160 83.3 L163.5 80.4 L165 77.5 L163.5 74.6 L160 71.7 L156.5 68.8 L155 65.8 L156.5 62.9 L160 60\" class=\"as-svg__ink\" stroke-width=\"2\"/><path d=\"M190 130 L193.5 127.5 L195 125 L193.5 122.5 L190 120 L186.5 117.5 L185 115 L186.5 112.5 L190 110 L193.5 107.5 L195 105 L193.5 102.5 L190 100 L186.5 97.5 L185 95 L186.5 92.5 L190 90 L193.5 87.5 L195 85 L193.5 82.5 L190 80 L186.5 77.5 L185 75 L186.5 72.5 L190 70\" class=\"as-svg__ink\" stroke-width=\"2\"/><line x1=\"40\" y1=\"110\" x2=\"96\" y2=\"140\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"2\" marker-end=\"url(#refrigerador-ah)\"/><line x1=\"280\" y1=\"110\" x2=\"224\" y2=\"140\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"2\" marker-end=\"url(#refrigerador-ah)\"/><text x=\"48\" y=\"92\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">calor</text><text x=\"272\" y=\"92\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">calor</text><text x=\"160\" y=\"40\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">se evapora</text><text x=\"160\" y=\"190\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">y enfría lo que lo rodea</text></svg>"
+    },
+    {
+      "id": "c3",
+      "tipo": "idea",
+      "titulo": "Adentro: el evaporador",
+      "texto": "Por unos tubos dentro del refrigerador, el evaporador, pasa un líquido muy frío: el refrigerante. Ahí se evapora y le roba calor al aire y a los alimentos.",
+      "fuenteIds": [
+        "psu-refri"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Adentro, en el evaporador, el refrigerante muy frío se evapora y roba calor al aire y a los alimentos</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"refrigerador-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><rect x=\"20\" y=\"24\" width=\"170\" height=\"152\" rx=\"8\" class=\"as-svg__soft\"/><rect x=\"20\" y=\"24\" width=\"170\" height=\"152\" rx=\"8\" class=\"as-svg__ink\"/><path d=\"M36 74 L44.6 84 L61.9 64 L79.1 84 L96.4 64 L113.6 84 L130.9 64 L148.1 84 L165.4 64 L174 74\" class=\"as-svg__ink\" stroke-width=\"2.5\"/><text x=\"105\" y=\"50\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">evaporador</text><rect x=\"42\" y=\"124\" width=\"40\" height=\"36\" rx=\"4\" class=\"as-svg__warm\"/><rect x=\"42\" y=\"124\" width=\"40\" height=\"36\" rx=\"4\" class=\"as-svg__ink\"/><rect x=\"98\" y=\"130\" width=\"48\" height=\"30\" rx=\"4\" class=\"as-svg__warm\"/><rect x=\"98\" y=\"130\" width=\"48\" height=\"30\" rx=\"4\" class=\"as-svg__ink\"/><line x1=\"62\" y1=\"120\" x2=\"62\" y2=\"90\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"2\" marker-end=\"url(#refrigerador-ah)\"/><line x1=\"122\" y1=\"126\" x2=\"122\" y2=\"90\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"2\" marker-end=\"url(#refrigerador-ah)\"/><text x=\"254\" y=\"60\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">refrigerante</text><text x=\"254\" y=\"78\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">se evapora</text><text x=\"254\" y=\"130\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">roba calor a</text><text x=\"254\" y=\"148\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">los alimentos</text></svg>"
+    },
+    {
+      "id": "c4",
+      "tipo": "pregunta",
+      "pregunta": "Después, el refrigerante en forma de gas llega al compresor. ¿Qué hace el compresor?",
+      "correctaId": "a",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Lo aprieta y sube mucho su presión y su temperatura",
+          "retro": "¡Exacto! Así el gas queda más caliente que la cocina."
+        },
+        {
+          "id": "b",
+          "texto": "Lo convierte en hielo",
+          "retro": "No: el compresor aprieta el gas y sube mucho su presión y su temperatura."
+        },
+        {
+          "id": "c",
+          "texto": "Lo enfría",
+          "retro": "Al revés: el compresor aprieta el gas y lo calienta."
+        }
+      ],
+      "fuenteIds": [
+        "psu-refri"
+      ]
+    },
+    {
+      "id": "c5",
+      "tipo": "idea",
+      "titulo": "Afuera: el condensador",
+      "texto": "El gas caliente pasa por otros tubos, fuera del compartimiento. El calor sale hacia la cocina y el refrigerante vuelve a ser líquido, listo para repetir el ciclo.",
+      "fuenteIds": [
+        "psu-refri"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>En el condensador, afuera del compartimiento, el calor sale a la cocina y el refrigerante vuelve a ser líquido</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"refrigerador-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><rect x=\"20\" y=\"26\" width=\"90\" height=\"150\" rx=\"8\" class=\"as-svg__soft\"/><rect x=\"20\" y=\"26\" width=\"90\" height=\"150\" rx=\"8\" class=\"as-svg__ink\"/><line x1=\"20\" y1=\"80\" x2=\"110\" y2=\"80\" class=\"as-svg__ink\" /><line x1=\"96\" y1=\"40\" x2=\"96\" y2=\"62\" class=\"as-svg__ink\" stroke-width=\"3\"/><line x1=\"96\" y1=\"94\" x2=\"96\" y2=\"124\" class=\"as-svg__ink\" stroke-width=\"3\"/><rect x=\"130\" y=\"40\" width=\"70\" height=\"120\" rx=\"6\" class=\"as-svg__warm\"/><rect x=\"130\" y=\"40\" width=\"70\" height=\"120\" rx=\"6\" class=\"as-svg__ink\"/><path d=\"M140 60 L144.2 68 L152.5 52 L160.8 68 L169.2 52 L177.5 68 L185.8 52 L190 60\" class=\"as-svg__ink\" stroke-width=\"2.5\"/><path d=\"M140 100 L144.2 108 L152.5 92 L160.8 108 L169.2 92 L177.5 108 L185.8 92 L190 100\" class=\"as-svg__ink\" stroke-width=\"2.5\"/><path d=\"M140 140 L144.2 148 L152.5 132 L160.8 148 L169.2 132 L177.5 148 L185.8 132 L190 140\" class=\"as-svg__ink\" stroke-width=\"2.5\"/><text x=\"165\" y=\"186\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">condensador</text><line x1=\"208\" y1=\"66\" x2=\"250\" y2=\"66\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"2\" marker-end=\"url(#refrigerador-ah)\"/><text x=\"270\" y=\"96\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">calor</text><text x=\"270\" y=\"114\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">a la cocina</text><text x=\"270\" y=\"150\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">gas →</text><text x=\"270\" y=\"168\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">líquido</text></svg>"
+    },
+    {
+      "id": "c6",
+      "tipo": "pregunta",
+      "pregunta": "El líquido pasa por un tubo angosto y llega a una zona de baja presión. ¿Qué le pasa?",
+      "correctaId": "b",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Se calienta",
+          "retro": "No: al expandirse de golpe, su temperatura baja."
+        },
+        {
+          "id": "b",
+          "texto": "Se expande de golpe y su temperatura baja",
+          "retro": "¡Así es! Así vuelve frío al evaporador y el ciclo sigue."
+        },
+        {
+          "id": "c",
+          "texto": "Se convierte en sólido",
+          "retro": "No: al expandirse de golpe, su temperatura baja y vuelve al evaporador."
+        }
+      ],
+      "fuenteIds": [
+        "psu-refri",
+        "brit-refri"
+      ]
+    },
+    {
+      "id": "c7",
+      "tipo": "revelar",
+      "titulo": "Calor cerca del refrigerador",
+      "texto": "¿De dónde viene el calor que a veces se siente cerca del refrigerador?",
+      "revelado": "Es el calor que se sacó de tus alimentos, más la energía que usa el compresor.",
+      "fuenteIds": [
+        "psu-refri"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>El calor que se siente cerca del refrigerador es el calor sacado de los alimentos más la energía del compresor</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><rect x=\"30\" y=\"26\" width=\"90\" height=\"150\" rx=\"8\" class=\"as-svg__soft\"/><rect x=\"30\" y=\"26\" width=\"90\" height=\"150\" rx=\"8\" class=\"as-svg__ink\"/><line x1=\"30\" y1=\"80\" x2=\"120\" y2=\"80\" class=\"as-svg__ink\" /><line x1=\"106\" y1=\"40\" x2=\"106\" y2=\"62\" class=\"as-svg__ink\" stroke-width=\"3\"/><line x1=\"106\" y1=\"94\" x2=\"106\" y2=\"124\" class=\"as-svg__ink\" stroke-width=\"3\"/><path d=\"M140 150 L143.5 145.4 L145 140.8 L143.5 136.2 L140 131.7 L136.5 127.1 L135 122.5 L136.5 117.9 L140 113.3 L143.5 108.8 L145 104.2 L143.5 99.6 L140 95 L136.5 90.4 L135 85.8 L136.5 81.2 L140 76.7 L143.5 72.1 L145 67.5 L143.5 62.9 L140 58.3 L136.5 53.8 L135 49.2 L136.5 44.6 L140 40\" class=\"as-svg__ink\" stroke-width=\"2\"/><path d=\"M162 150 L165.5 145.8 L167 141.7 L165.5 137.5 L162 133.3 L158.5 129.2 L157 125 L158.5 120.8 L162 116.7 L165.5 112.5 L167 108.3 L165.5 104.2 L162 100 L158.5 95.8 L157 91.7 L158.5 87.5 L162 83.3 L165.5 79.2 L167 75 L165.5 70.8 L162 66.7 L158.5 62.5 L157 58.3 L158.5 54.2 L162 50\" class=\"as-svg__ink\" stroke-width=\"2\"/><rect x=\"190\" y=\"40\" width=\"116\" height=\"48\" rx=\"6\" class=\"as-svg__warm\"/><rect x=\"190\" y=\"40\" width=\"116\" height=\"48\" rx=\"6\" class=\"as-svg__ink\"/><text x=\"248\" y=\"60\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">calor de los</text><text x=\"248\" y=\"78\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">alimentos</text><text x=\"248\" y=\"112\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"18\">+</text><rect x=\"190\" y=\"124\" width=\"116\" height=\"48\" rx=\"6\" class=\"as-svg__fill\"/><rect x=\"190\" y=\"124\" width=\"116\" height=\"48\" rx=\"6\" class=\"as-svg__ink\"/><text x=\"248\" y=\"144\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">energía del</text><text x=\"248\" y=\"162\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">compresor</text></svg>"
+    },
+    {
+      "id": "c8",
+      "tipo": "dato",
+      "texto": "Hasta comienzos del siglo XX, el hielo almacenado era la principal forma de refrigerar. Los griegos y los romanos enfriaban su comida con hielo traído de las montañas.",
+      "fuenteIds": [
+        "brit-refri"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Hasta comienzos del siglo veinte, el hielo almacenado era la principal forma de refrigerar; griegos y romanos usaban hielo traído de las montañas</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"refrigerador-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><path d=\"M20 150 L80 60 L110 100 L130 76 L190 150 Z\" class=\"as-svg__soft\"/><path d=\"M20 150 L80 60 L110 100 L130 76 L190 150 Z\" class=\"as-svg__ink\"/><path d=\"M68 78 L80 60 L92 78 Z\" class=\"as-svg__cool\"/><path d=\"M68 78 L80 60 L92 78 Z\" class=\"as-svg__ink\"/><line x1=\"170\" y1=\"120\" x2=\"222\" y2=\"120\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"2\" marker-end=\"url(#refrigerador-ah)\"/><rect x=\"232\" y=\"96\" width=\"56\" height=\"48\" rx=\"4\" class=\"as-svg__cool\"/><rect x=\"232\" y=\"96\" width=\"56\" height=\"48\" rx=\"4\" class=\"as-svg__ink\"/><text x=\"260\" y=\"170\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">hielo</text><text x=\"104\" y=\"178\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">montañas</text><text x=\"214\" y=\"44\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">griegos y romanos</text><text x=\"214\" y=\"70\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">hasta inicios del s. XX</text></svg>"
+    }
+  ],
+  "resumen": {
+    "titulo": "El refrigerador",
+    "puntos": [
+      "No fabrica frío: saca el calor de adentro y lo lleva a la cocina.",
+      "Adentro, el refrigerante se evapora y le roba calor a los alimentos.",
+      "El compresor lo calienta y, afuera, el refrigerante suelta ese calor y vuelve a ser líquido."
+    ]
+  },
+  "fuentes": [
+    {
+      "id": "psu-refri",
+      "entidad": "Penn State University (curso EGEE 102)",
+      "titulo": "6.4 Refrigerators",
+      "url": "https://courses.ems.psu.edu/egee102/node/2402",
+      "ubicacion": "Texto y transcripción de la animación",
+      "afirmaciones": [
+        "Su trabajo es extraer energía térmica del interior frío y empujarla hacia la cocina, más cálida: mueve el calor de adentro hacia afuera",
+        "La evaporación requiere energía; el refrigerante roba esa energía como calor del aire y de los alimentos dentro del refrigerador",
+        "El refrigerante frío y de baja presión fluye por los tubos del evaporador y se evapora (pasa de líquido a gas)",
+        "El compresor aprieta el gas refrigerante, aumentando mucho su presión y su temperatura",
+        "El calor sale de los tubos hacia la habitación y el refrigerante se condensa de nuevo en líquido, listo para repetir el ciclo",
+        "El líquido refrigerante a alta presión pasa por un tubo angosto (capilar) y se expande de golpe en una zona de baja presión; cuando un fluido se expande rápido, su temperatura baja",
+        "El calor que a veces se siente cerca del refrigerador es el calor sacado de los alimentos más la energía usada por el compresor"
+      ],
+      "respalda": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5",
+        "c6",
+        "c7"
+      ],
+      "consultadaEl": "2026-12-09"
+    },
+    {
+      "id": "brit-refri",
+      "entidad": "Encyclopaedia Britannica",
+      "titulo": "Refrigeration",
+      "url": "https://www.britannica.com/technology/refrigeration",
+      "ubicacion": "Introducción e historia",
+      "afirmaciones": [
+        "Si un líquido se vaporiza rápidamente, se expande con rapidez; gran parte de esa energía se toma del entorno inmediato del vapor, que por lo tanto se enfría",
+        "El vapor enfriado pasa por una válvula de expansión a una zona de presión mucho menor",
+        "El hielo almacenado fue el principal medio de refrigeración hasta comienzos del siglo XX",
+        "Pueblos antiguos, entre ellos griegos y romanos, enfriaban su comida con hielo transportado desde las montañas"
+      ],
+      "respalda": [
+        "c2",
+        "c6",
+        "c8"
+      ],
+      "consultadaEl": "2026-12-09"
+    }
+  ],
+  "controlEditorial": {
+    "estado": "borrador",
+    "revisadoPor": null,
+    "fechaRevision": null
+  }
+}

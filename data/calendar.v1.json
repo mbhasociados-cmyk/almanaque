@@ -291,6 +291,41 @@
       "fecha": "2026-12-15",
       "id": "volcan-forma",
       "revision": 1
+    },
+    {
+      "fecha": "2026-12-16",
+      "id": "audifonos-ruido",
+      "revision": 1
+    },
+    {
+      "fecha": "2026-12-17",
+      "id": "neruda-poesia",
+      "revision": 1
+    },
+    {
+      "fecha": "2026-12-18",
+      "id": "copos-nieve",
+      "revision": 1
+    },
+    {
+      "fecha": "2026-12-19",
+      "id": "sal-hielo",
+      "revision": 1
+    },
+    {
+      "fecha": "2026-12-20",
+      "id": "refrigerador",
+      "revision": 1
+    },
+    {
+      "fecha": "2026-12-21",
+      "id": "eclipse-sol",
+      "revision": 1
+    },
+    {
+      "fecha": "2026-12-22",
+      "id": "seguro-funciona",
+      "revision": 1
     }
   ]
 }

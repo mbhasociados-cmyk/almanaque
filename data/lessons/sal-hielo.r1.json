@@ -1,0 +1,203 @@
+{
+  "schemaVersion": "2.0",
+  "id": "sal-hielo",
+  "revision": 1,
+  "idioma": "es-CL",
+  "disciplina": "Química cotidiana",
+  "familia": "quimica",
+  "titulo": "¿Por qué la sal derrite el hielo de los caminos?",
+  "subtitulo": "La sal hace que al agua le cueste más congelarse.",
+  "minutosEstimados": 5,
+  "tarjetas": [
+    {
+      "id": "c1",
+      "tipo": "portada",
+      "titulo": "¿Por qué la sal derrite el hielo de los caminos?",
+      "texto": "En los caminos con hielo se suele echar sal. ¿Por qué ayuda a que haya menos hielo?",
+      "fuenteIds": [
+        "brit-sal",
+        "pbs-sal"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Un camino con hielo al que se le echa sal</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"sal-hielo-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><rect x=\"0\" y=\"120\" width=\"320\" height=\"80\" class=\"as-svg__warm\"/><line x1=\"0\" y1=\"120\" x2=\"320\" y2=\"120\" class=\"as-svg__ink\" stroke-width=\"2\"/><rect x=\"30\" y=\"104\" width=\"260\" height=\"16\" rx=\"4\" class=\"as-svg__cool\"/><rect x=\"30\" y=\"104\" width=\"260\" height=\"16\" rx=\"4\" class=\"as-svg__ink\"/><text x=\"76\" y=\"160\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">hielo</text><rect x=\"150\" y=\"70\" width=\"6\" height=\"6\" class=\"as-svg__sun\"/><rect x=\"150\" y=\"70\" width=\"6\" height=\"6\" class=\"as-svg__ink\"/><rect x=\"166\" y=\"74\" width=\"6\" height=\"6\" class=\"as-svg__sun\"/><rect x=\"166\" y=\"74\" width=\"6\" height=\"6\" class=\"as-svg__ink\"/><rect x=\"182\" y=\"70\" width=\"6\" height=\"6\" class=\"as-svg__sun\"/><rect x=\"182\" y=\"70\" width=\"6\" height=\"6\" class=\"as-svg__ink\"/><rect x=\"198\" y=\"74\" width=\"6\" height=\"6\" class=\"as-svg__sun\"/><rect x=\"198\" y=\"74\" width=\"6\" height=\"6\" class=\"as-svg__ink\"/><rect x=\"214\" y=\"70\" width=\"6\" height=\"6\" class=\"as-svg__sun\"/><rect x=\"214\" y=\"70\" width=\"6\" height=\"6\" class=\"as-svg__ink\"/><rect x=\"230\" y=\"74\" width=\"6\" height=\"6\" class=\"as-svg__sun\"/><rect x=\"230\" y=\"74\" width=\"6\" height=\"6\" class=\"as-svg__ink\"/><rect x=\"246\" y=\"70\" width=\"6\" height=\"6\" class=\"as-svg__sun\"/><rect x=\"246\" y=\"70\" width=\"6\" height=\"6\" class=\"as-svg__ink\"/><rect x=\"262\" y=\"74\" width=\"6\" height=\"6\" class=\"as-svg__sun\"/><rect x=\"262\" y=\"74\" width=\"6\" height=\"6\" class=\"as-svg__ink\"/><line x1=\"200\" y1=\"40\" x2=\"200\" y2=\"64\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"2\" marker-end=\"url(#sal-hielo-ah)\"/><text x=\"120\" y=\"50\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">sal</text><text x=\"250\" y=\"170\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">¿por qué?</text></svg>"
+    },
+    {
+      "id": "c2",
+      "tipo": "idea",
+      "titulo": "A 0 °C, un tira y afloja",
+      "texto": "El agua se congela a 0 °C. A esa temperatura, sobre el hielo hay una capa delgada de agua: el agua derrite algo de hielo y, a la vez, el hielo congela algo de agua.",
+      "fuenteIds": [
+        "brit-sal"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>A 0 grados, sobre el hielo hay una capa delgada de agua: el agua derrite algo de hielo y el hielo congela algo de agua</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"sal-hielo-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><rect x=\"16\" y=\"100\" width=\"124\" height=\"70\" rx=\"4\" class=\"as-svg__cool\"/><rect x=\"16\" y=\"100\" width=\"124\" height=\"70\" rx=\"4\" class=\"as-svg__ink\"/><text x=\"78\" y=\"142\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">hielo</text><rect x=\"16\" y=\"76\" width=\"124\" height=\"24\" rx=\"4\" class=\"as-svg__soft\"/><rect x=\"16\" y=\"76\" width=\"124\" height=\"24\" rx=\"4\" class=\"as-svg__ink\"/><text x=\"78\" y=\"94\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">capa de agua</text><line x1=\"154\" y1=\"124\" x2=\"154\" y2=\"84\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"2\" marker-end=\"url(#sal-hielo-ah)\"/><text x=\"164\" y=\"110\" text-anchor=\"start\" class=\"as-svg__label\" font-size=\"15\">agua derrite hielo</text><line x1=\"154\" y1=\"40\" x2=\"154\" y2=\"80\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"2\" marker-end=\"url(#sal-hielo-ah)\"/><text x=\"164\" y=\"58\" text-anchor=\"start\" class=\"as-svg__label\" font-size=\"15\">hielo congela agua</text><text x=\"60\" y=\"46\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"18\">a 0 °C</text></svg>"
+    },
+    {
+      "id": "c3",
+      "tipo": "idea",
+      "titulo": "La sal estorba",
+      "texto": "La sal disuelta hace más difícil que las moléculas de agua se unan en la estructura rígida del hielo. Así, el punto de congelación del agua baja.",
+      "fuenteIds": [
+        "brit-sal",
+        "pbs-sal"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>La sal disuelta separa las moléculas de agua y les cuesta unirse en la estructura rígida del hielo</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><circle cx=\"40\" cy=\"60\" r=\"8\" class=\"as-svg__cool\"/><circle cx=\"40\" cy=\"60\" r=\"8\" class=\"as-svg__ink\"/><circle cx=\"80\" cy=\"60\" r=\"8\" class=\"as-svg__cool\"/><circle cx=\"80\" cy=\"60\" r=\"8\" class=\"as-svg__ink\"/><circle cx=\"120\" cy=\"60\" r=\"8\" class=\"as-svg__cool\"/><circle cx=\"120\" cy=\"60\" r=\"8\" class=\"as-svg__ink\"/><circle cx=\"160\" cy=\"60\" r=\"8\" class=\"as-svg__cool\"/><circle cx=\"160\" cy=\"60\" r=\"8\" class=\"as-svg__ink\"/><circle cx=\"200\" cy=\"60\" r=\"8\" class=\"as-svg__cool\"/><circle cx=\"200\" cy=\"60\" r=\"8\" class=\"as-svg__ink\"/><circle cx=\"240\" cy=\"60\" r=\"8\" class=\"as-svg__cool\"/><circle cx=\"240\" cy=\"60\" r=\"8\" class=\"as-svg__ink\"/><circle cx=\"40\" cy=\"100\" r=\"8\" class=\"as-svg__cool\"/><circle cx=\"40\" cy=\"100\" r=\"8\" class=\"as-svg__ink\"/><circle cx=\"80\" cy=\"100\" r=\"8\" class=\"as-svg__cool\"/><circle cx=\"80\" cy=\"100\" r=\"8\" class=\"as-svg__ink\"/><circle cx=\"120\" cy=\"100\" r=\"8\" class=\"as-svg__cool\"/><circle cx=\"120\" cy=\"100\" r=\"8\" class=\"as-svg__ink\"/><circle cx=\"160\" cy=\"100\" r=\"8\" class=\"as-svg__cool\"/><circle cx=\"160\" cy=\"100\" r=\"8\" class=\"as-svg__ink\"/><circle cx=\"200\" cy=\"100\" r=\"8\" class=\"as-svg__cool\"/><circle cx=\"200\" cy=\"100\" r=\"8\" class=\"as-svg__ink\"/><circle cx=\"240\" cy=\"100\" r=\"8\" class=\"as-svg__cool\"/><circle cx=\"240\" cy=\"100\" r=\"8\" class=\"as-svg__ink\"/><circle cx=\"40\" cy=\"140\" r=\"8\" class=\"as-svg__cool\"/><circle cx=\"40\" cy=\"140\" r=\"8\" class=\"as-svg__ink\"/><circle cx=\"80\" cy=\"140\" r=\"8\" class=\"as-svg__cool\"/><circle cx=\"80\" cy=\"140\" r=\"8\" class=\"as-svg__ink\"/><circle cx=\"120\" cy=\"140\" r=\"8\" class=\"as-svg__cool\"/><circle cx=\"120\" cy=\"140\" r=\"8\" class=\"as-svg__ink\"/><circle cx=\"160\" cy=\"140\" r=\"8\" class=\"as-svg__cool\"/><circle cx=\"160\" cy=\"140\" r=\"8\" class=\"as-svg__ink\"/><circle cx=\"200\" cy=\"140\" r=\"8\" class=\"as-svg__cool\"/><circle cx=\"200\" cy=\"140\" r=\"8\" class=\"as-svg__ink\"/><circle cx=\"240\" cy=\"140\" r=\"8\" class=\"as-svg__cool\"/><circle cx=\"240\" cy=\"140\" r=\"8\" class=\"as-svg__ink\"/><rect x=\"56\" y=\"76\" width=\"9\" height=\"9\" class=\"as-svg__sun\"/><rect x=\"56\" y=\"76\" width=\"9\" height=\"9\" class=\"as-svg__ink\"/><rect x=\"96\" y=\"76\" width=\"9\" height=\"9\" class=\"as-svg__sun\"/><rect x=\"96\" y=\"76\" width=\"9\" height=\"9\" class=\"as-svg__ink\"/><rect x=\"136\" y=\"76\" width=\"9\" height=\"9\" class=\"as-svg__sun\"/><rect x=\"136\" y=\"76\" width=\"9\" height=\"9\" class=\"as-svg__ink\"/><rect x=\"176\" y=\"76\" width=\"9\" height=\"9\" class=\"as-svg__sun\"/><rect x=\"176\" y=\"76\" width=\"9\" height=\"9\" class=\"as-svg__ink\"/><rect x=\"216\" y=\"76\" width=\"9\" height=\"9\" class=\"as-svg__sun\"/><rect x=\"216\" y=\"76\" width=\"9\" height=\"9\" class=\"as-svg__ink\"/><rect x=\"56\" y=\"116\" width=\"9\" height=\"9\" class=\"as-svg__sun\"/><rect x=\"56\" y=\"116\" width=\"9\" height=\"9\" class=\"as-svg__ink\"/><rect x=\"96\" y=\"116\" width=\"9\" height=\"9\" class=\"as-svg__sun\"/><rect x=\"96\" y=\"116\" width=\"9\" height=\"9\" class=\"as-svg__ink\"/><rect x=\"136\" y=\"116\" width=\"9\" height=\"9\" class=\"as-svg__sun\"/><rect x=\"136\" y=\"116\" width=\"9\" height=\"9\" class=\"as-svg__ink\"/><rect x=\"176\" y=\"116\" width=\"9\" height=\"9\" class=\"as-svg__sun\"/><rect x=\"176\" y=\"116\" width=\"9\" height=\"9\" class=\"as-svg__ink\"/><rect x=\"216\" y=\"116\" width=\"9\" height=\"9\" class=\"as-svg__sun\"/><rect x=\"216\" y=\"116\" width=\"9\" height=\"9\" class=\"as-svg__ink\"/><text x=\"70\" y=\"30\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">agua</text><text x=\"230\" y=\"30\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">sal</text><text x=\"160\" y=\"190\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">les cuesta unirse en hielo</text></svg>"
+    },
+    {
+      "id": "c4",
+      "tipo": "pregunta",
+      "pregunta": "Con sal, a 0 °C, el hielo ya no congela la capa de agua. ¿Qué pasa entonces?",
+      "correctaId": "a",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "El agua sigue derritiendo hielo, y queda menos hielo",
+          "retro": "¡Exacto! El agua aún puede derretir el hielo, pero el hielo ya no congela el agua."
+        },
+        {
+          "id": "b",
+          "texto": "Se forma todavía más hielo",
+          "retro": "No: con sal el hielo ya no congela el agua, pero el agua sigue derritiendo el hielo. Queda menos hielo."
+        },
+        {
+          "id": "c",
+          "texto": "No pasa nada distinto",
+          "retro": "No: el agua sigue derritiendo hielo y el hielo ya no congela el agua. Queda menos hielo."
+        }
+      ],
+      "fuenteIds": [
+        "brit-sal"
+      ]
+    },
+    {
+      "id": "c5",
+      "tipo": "idea",
+      "titulo": "Más sal, más baja",
+      "texto": "Mientras más sal se disuelve en el agua, más baja su punto de congelación. Según cuánta sal tenga, el agua puede congelarse recién a −4 °C.",
+      "fuenteIds": [
+        "pbs-sal",
+        "fsu-sal"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Sin sal el agua se congela a 0 grados; según cuánta sal tenga, recién a 4 grados bajo cero</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><line x1=\"40\" y1=\"60\" x2=\"290\" y2=\"60\" class=\"as-svg__ink\" stroke-dasharray=\"4 4\"/><text x=\"28\" y=\"64\" text-anchor=\"end\" class=\"as-svg__label\" font-size=\"15\">0 °C</text><rect x=\"102\" y=\"30\" width=\"16\" height=\"110\" rx=\"8\" class=\"as-svg__soft\"/><rect x=\"102\" y=\"30\" width=\"16\" height=\"110\" rx=\"8\" class=\"as-svg__ink\"/><rect x=\"106\" y=\"60\" width=\"8\" height=\"80\" class=\"as-svg__fill\"/><circle cx=\"110\" cy=\"146\" r=\"11\" class=\"as-svg__fill\"/><circle cx=\"110\" cy=\"146\" r=\"11\" class=\"as-svg__ink\"/><text x=\"110\" y=\"176\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">sin sal</text><rect x=\"212\" y=\"30\" width=\"16\" height=\"110\" rx=\"8\" class=\"as-svg__soft\"/><rect x=\"212\" y=\"30\" width=\"16\" height=\"110\" rx=\"8\" class=\"as-svg__ink\"/><rect x=\"216\" y=\"96\" width=\"8\" height=\"44\" class=\"as-svg__fill\"/><circle cx=\"220\" cy=\"146\" r=\"11\" class=\"as-svg__fill\"/><circle cx=\"220\" cy=\"146\" r=\"11\" class=\"as-svg__ink\"/><text x=\"220\" y=\"176\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">con sal</text><text x=\"270\" y=\"100\" text-anchor=\"start\" class=\"as-svg__label\" font-size=\"16\">−4 °C</text><line x1=\"232\" y1=\"96\" x2=\"264\" y2=\"96\" class=\"as-svg__ink\" stroke-width=\"2\"/><text x=\"200\" y=\"26\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">más sal, más baja</text></svg>"
+    },
+    {
+      "id": "c6",
+      "tipo": "pregunta",
+      "pregunta": "¿Existe un límite para el agua con sal común?",
+      "correctaId": "b",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "No: se mantiene líquida a cualquier temperatura",
+          "retro": "No: hay un límite. La temperatura más baja para el agua con sal común en estado líquido es −21,1 °C."
+        },
+        {
+          "id": "b",
+          "texto": "Sí: bajo −21,1 °C ya no puede seguir líquida",
+          "retro": "¡Así es! Esa es la temperatura más baja posible para el agua con sal común en estado líquido."
+        },
+        {
+          "id": "c",
+          "texto": "Sí: solo funciona sobre 0 °C",
+          "retro": "No: funciona bajo 0 °C. El límite para el agua con sal común en estado líquido es −21,1 °C."
+        }
+      ],
+      "fuenteIds": [
+        "fsu-sal"
+      ]
+    },
+    {
+      "id": "c7",
+      "tipo": "revelar",
+      "titulo": "¿Solo sirve la sal común?",
+      "texto": "¿Hay otras sales que funcionen?",
+      "revelado": "Sí. La sal común es cloruro de sodio. El cloruro de calcio y el de magnesio se separan en tres partículas (iones) al disolverse y bajan aún más el punto de congelación.",
+      "fuenteIds": [
+        "brit-sal",
+        "pbs-sal"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>La sal común es cloruro de sodio; el cloruro de calcio y el de magnesio se separan en tres iones y bajan aún más el punto de congelación</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><rect x=\"14\" y=\"40\" width=\"90\" height=\"70\" rx=\"6\" class=\"as-svg__soft\"/><rect x=\"14\" y=\"40\" width=\"90\" height=\"70\" rx=\"6\" class=\"as-svg__ink\"/><text x=\"59\" y=\"68\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">cloruro</text><text x=\"59\" y=\"86\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">de sodio</text><text x=\"59\" y=\"134\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">sal común</text><rect x=\"115\" y=\"40\" width=\"90\" height=\"70\" rx=\"6\" class=\"as-svg__warm\"/><rect x=\"115\" y=\"40\" width=\"90\" height=\"70\" rx=\"6\" class=\"as-svg__ink\"/><text x=\"160\" y=\"68\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">cloruro</text><text x=\"160\" y=\"86\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">de calcio</text><rect x=\"216\" y=\"40\" width=\"90\" height=\"70\" rx=\"6\" class=\"as-svg__warm\"/><rect x=\"216\" y=\"40\" width=\"90\" height=\"70\" rx=\"6\" class=\"as-svg__ink\"/><text x=\"261\" y=\"68\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">cloruro de</text><text x=\"261\" y=\"86\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">magnesio</text><circle cx=\"142\" cy=\"132\" r=\"6\" class=\"as-svg__fill\"/><circle cx=\"142\" cy=\"132\" r=\"6\" class=\"as-svg__ink\"/><circle cx=\"243\" cy=\"132\" r=\"6\" class=\"as-svg__fill\"/><circle cx=\"243\" cy=\"132\" r=\"6\" class=\"as-svg__ink\"/><circle cx=\"160\" cy=\"132\" r=\"6\" class=\"as-svg__fill\"/><circle cx=\"160\" cy=\"132\" r=\"6\" class=\"as-svg__ink\"/><circle cx=\"261\" cy=\"132\" r=\"6\" class=\"as-svg__fill\"/><circle cx=\"261\" cy=\"132\" r=\"6\" class=\"as-svg__ink\"/><circle cx=\"178\" cy=\"132\" r=\"6\" class=\"as-svg__fill\"/><circle cx=\"178\" cy=\"132\" r=\"6\" class=\"as-svg__ink\"/><circle cx=\"279\" cy=\"132\" r=\"6\" class=\"as-svg__fill\"/><circle cx=\"279\" cy=\"132\" r=\"6\" class=\"as-svg__ink\"/><text x=\"210\" y=\"170\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">3 iones: bajan más</text></svg>"
+    },
+    {
+      "id": "c8",
+      "tipo": "dato",
+      "texto": "No solo la sal: el azúcar y el alcohol disueltos en agua también bajan su punto de congelación.",
+      "fuenteIds": [
+        "fsu-sal"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>El azúcar y el alcohol también bajan el punto de congelación del agua</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><rect x=\"40\" y=\"70\" width=\"50\" height=\"50\" rx=\"4\" class=\"as-svg__soft\"/><rect x=\"40\" y=\"70\" width=\"50\" height=\"50\" rx=\"4\" class=\"as-svg__ink\"/><text x=\"65\" y=\"146\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">azúcar</text><path d=\"M150 50 L170 50 L170 70 Q184 78 184 96 L184 130 L136 130 L136 96 Q136 78 150 70 Z\" class=\"as-svg__cool\"/><path d=\"M150 50 L170 50 L170 70 Q184 78 184 96 L184 130 L136 130 L136 96 Q136 78 150 70 Z\" class=\"as-svg__ink\"/><text x=\"160\" y=\"152\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">alcohol</text><text x=\"250\" y=\"80\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">también bajan</text><text x=\"250\" y=\"100\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">el punto de</text><text x=\"250\" y=\"120\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">congelación</text></svg>"
+    }
+  ],
+  "resumen": {
+    "titulo": "La sal y el hielo",
+    "puntos": [
+      "A 0 °C, el hielo y el agua se derriten y se congelan a la vez.",
+      "La sal hace más difícil que el agua forme hielo: baja su punto de congelación.",
+      "Mientras más sal, más baja ese punto, pero con sal común hay un límite: −21,1 °C."
+    ]
+  },
+  "fuentes": [
+    {
+      "id": "brit-sal",
+      "entidad": "Encyclopaedia Britannica",
+      "titulo": "Why Does Salt Melt Ice?",
+      "url": "https://www.britannica.com/story/why-does-salt-melt-ice",
+      "ubicacion": "Texto completo",
+      "afirmaciones": [
+        "32 °F (0 °C) es el punto de congelación del agua",
+        "Sobre el hielo hay una capa delgada de agua que constantemente derrite algo del hielo, mientras el hielo de abajo congela algo del agua",
+        "La sal baja el punto de congelación del agua: el hielo ya no puede congelar esa capa de agua a 32 °F, pero el agua aún puede derretir el hielo",
+        "La sal hace más difícil que las moléculas de agua se unan en su estructura rígida",
+        "La sal de mesa es cloruro de sodio; el cloruro de calcio es más eficaz porque puede separarse en tres iones"
+      ],
+      "respalda": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c7"
+      ],
+      "consultadaEl": "2026-12-09"
+    },
+    {
+      "id": "pbs-sal",
+      "entidad": "PBS NewsHour",
+      "titulo": "How Does Salt Battle Road Ice?",
+      "url": "https://www.pbs.org/newshour/science/why-does-salt-melt-road-ice",
+      "ubicacion": "Texto completo (18-01-2011)",
+      "afirmaciones": [
+        "Al agregar sal, el punto de congelación baja",
+        "Mientras más sal se disuelve en el agua, más baja el punto de congelación; el agua puede congelarse a −4 °C, según cuánta sal tenga disuelta",
+        "Se usa comúnmente el cloruro de sodio; el cloruro de magnesio y el de calcio se separan en tres iones y bajan aún más el punto de congelación"
+      ],
+      "respalda": [
+        "c1",
+        "c3",
+        "c5",
+        "c7"
+      ],
+      "consultadaEl": "2026-12-09"
+    },
+    {
+      "id": "fsu-sal",
+      "entidad": "Frostburg State University (Fred Senese, General Chemistry Online)",
+      "titulo": "Why does salt melt ice?",
+      "url": "https://antoine.frostburg.edu/chem/senese/101/solutions/faq/why-salt-melts-ice.shtml",
+      "ubicacion": "Texto completo",
+      "afirmaciones": [
+        "Mientras mayor es la concentración de sal, mayor es el descenso del punto de congelación",
+        "La temperatura más baja posible para una solución líquida de sal es −21,1 °C",
+        "El azúcar, el alcohol u otras sales también bajan el punto de congelación"
+      ],
+      "respalda": [
+        "c5",
+        "c6",
+        "c8"
+      ],
+      "consultadaEl": "2026-12-09"
+    }
+  ],
+  "controlEditorial": {
+    "estado": "borrador",
+    "revisadoPor": null,
+    "fechaRevision": null
+  }
+}

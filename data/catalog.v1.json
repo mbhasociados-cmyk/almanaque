@@ -853,6 +853,90 @@
       "estado": "publicado",
       "archivo": "data/lessons/volcan-forma.r1.json",
       "sha256": "8901fa453860782a7e1e5b0eadfc488f96b874de8e65ae7b8f808c645f6fd752"
+    },
+    {
+      "id": "audifonos-ruido",
+      "revision": 1,
+      "schemaVersion": "2.0",
+      "titulo": "¿Cómo funcionan los audífonos con cancelación de ruido?",
+      "disciplina": "Tecnología",
+      "familia": "tecnologia",
+      "minutosEstimados": 5,
+      "estado": "publicado",
+      "archivo": "data/lessons/audifonos-ruido.r1.json",
+      "sha256": "ca1c280ffc91b049a9190182718041f1cae7849ba55edb299bf807dbf28be89c"
+    },
+    {
+      "id": "neruda-poesia",
+      "revision": 1,
+      "schemaVersion": "2.0",
+      "titulo": "¿Qué distingue la poesía de Pablo Neruda?",
+      "disciplina": "Literatura",
+      "familia": "literatura",
+      "minutosEstimados": 5,
+      "estado": "publicado",
+      "archivo": "data/lessons/neruda-poesia.r1.json",
+      "sha256": "a47d24b8a662275c8f5208fcbba4e58be8003e725851a3612405bf7e37235220"
+    },
+    {
+      "id": "copos-nieve",
+      "revision": 1,
+      "schemaVersion": "2.0",
+      "titulo": "¿Por qué los copos de nieve tienen seis puntas?",
+      "disciplina": "Física cotidiana",
+      "familia": "fisica",
+      "minutosEstimados": 5,
+      "estado": "publicado",
+      "archivo": "data/lessons/copos-nieve.r1.json",
+      "sha256": "3a406362e9321122c6a897ab6ea19a86150148d0db91f1b405f4806c6d77e1fc"
+    },
+    {
+      "id": "sal-hielo",
+      "revision": 1,
+      "schemaVersion": "2.0",
+      "titulo": "¿Por qué la sal derrite el hielo de los caminos?",
+      "disciplina": "Química cotidiana",
+      "familia": "quimica",
+      "minutosEstimados": 5,
+      "estado": "publicado",
+      "archivo": "data/lessons/sal-hielo.r1.json",
+      "sha256": "1f1f0c18347caf6c8d1cf474b6d5b2e93907f7b3721e603fde4a7e6d1436aaa2"
+    },
+    {
+      "id": "refrigerador",
+      "revision": 1,
+      "schemaVersion": "2.0",
+      "titulo": "¿Cómo funciona un refrigerador?",
+      "disciplina": "Tecnología",
+      "familia": "tecnologia",
+      "minutosEstimados": 5,
+      "estado": "publicado",
+      "archivo": "data/lessons/refrigerador.r1.json",
+      "sha256": "f1ed006d3106a332ea99d2ebb6c42879302bab7de6ad66ffc2f8593804b95177"
+    },
+    {
+      "id": "eclipse-sol",
+      "revision": 1,
+      "schemaVersion": "2.0",
+      "titulo": "¿Qué es un eclipse de Sol?",
+      "disciplina": "Astronomía",
+      "familia": "astronomia",
+      "minutosEstimados": 5,
+      "estado": "publicado",
+      "archivo": "data/lessons/eclipse-sol.r1.json",
+      "sha256": "96315468785ee3315932c6043654264e9dd694973ffa4759257e44439aaf8b75"
+    },
+    {
+      "id": "seguro-funciona",
+      "revision": 1,
+      "schemaVersion": "2.0",
+      "titulo": "¿Cómo funciona un seguro?",
+      "disciplina": "Economía cotidiana",
+      "familia": "economia",
+      "minutosEstimados": 5,
+      "estado": "publicado",
+      "archivo": "data/lessons/seguro-funciona.r1.json",
+      "sha256": "cb6ff10e724bc82cdc88e34c499728b80fa12ef00edfd1b02fd8005ec68c8c05"
     }
   ]
 }

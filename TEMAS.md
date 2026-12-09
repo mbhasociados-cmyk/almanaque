@@ -56,13 +56,13 @@ Una lección por día. Al publicar un tema, márcalo como [x] y anota id y fecha
 - [x] 13-12 ¿Por qué la cebolla nos hace llorar? — cebolla-llorar r1 (lote 9)
 - [x] 14-12 ¿Qué hace un banco central? — banco-central r1 (lote 9)
 - [x] 15-12 ¿Cómo se forma un volcán? — volcan-forma r1 (lote 9)
-- [ ] ¿Cómo funcionan los audífonos con cancelación de ruido?
-- [ ] ¿Qué distingue la poesía de Pablo Neruda?
-- [ ] ¿Por qué los copos de nieve tienen seis puntas?
-- [ ] ¿Por qué la sal derrite el hielo de los caminos?
-- [ ] ¿Cómo funciona un refrigerador?
-- [ ] ¿Qué es un eclipse de Sol?
-- [ ] ¿Cómo funciona un seguro?
+- [x] 16-12 ¿Cómo funcionan los audífonos con cancelación de ruido? — audifonos-ruido r1 (lote 10)
+- [x] 17-12 ¿Qué distingue la poesía de Pablo Neruda? — neruda-poesia r1 (lote 10)
+- [x] 18-12 ¿Por qué los copos de nieve tienen seis puntas? — copos-nieve r1 (lote 10)
+- [x] 19-12 ¿Por qué la sal derrite el hielo de los caminos? — sal-hielo r1 (lote 10)
+- [x] 20-12 ¿Cómo funciona un refrigerador? — refrigerador r1 (lote 10)
+- [x] 21-12 ¿Qué es un eclipse de Sol? — eclipse-sol r1 (lote 10)
+- [x] 22-12 ¿Cómo funciona un seguro? — seguro-funciona r1 (lote 10)
 - [ ] ¿Cómo se forman las olas del mar?
 - [ ] ¿Por qué los gatos ven en la oscuridad?
 - [ ] ¿Cómo se fabrica el vidrio?
@@ -75,6 +75,14 @@ Una lección por día. Al publicar un tema, márcalo como [x] y anota id y fecha
 - [ ] ¿Qué es la UTM y para qué se usa?
 - [ ] ¿Cómo lee un código de barras la caja del supermercado?
 - [ ] ¿Qué fue la Primera Junta Nacional de Gobierno de 1810?
+- [ ] ¿Por qué se forma el rocío en las mañanas?
+- [ ] ¿Qué son El Niño y La Niña?
+- [ ] ¿Por qué brillan las luciérnagas?
+- [ ] ¿Cómo funciona un panel solar?
+- [ ] ¿Por qué el aceite y el agua no se mezclan?
+- [ ] ¿Qué mide el PIB?
+- [ ] ¿Qué distingue la pintura de Roberto Matta?
+- [ ] ¿Por qué hay mareas?
 
 Cuando queden menos de 14 temas pendientes, la producción agrega nuevos temas cotidianos de cualquier disciplina, sin repetir los ya publicados, y los anota aquí.
 
@@ -87,3 +95,5 @@ Ampliado el 18-11-2026 (lote 7): se agregaron ocho temas nuevos porque quedaban 
 Ampliado el 25-11-2026 (lote 8): se agregaron ocho temas nuevos porque quedaban menos de 14 pendientes.
 
 Ampliado el 02-12-2026 (lote 9): se agregaron ocho temas nuevos porque quedaban menos de 14 pendientes.
+
+Ampliado el 09-12-2026 (lote 10): se agregaron ocho temas nuevos porque quedaban menos de 14 pendientes.

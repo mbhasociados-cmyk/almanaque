@@ -1,0 +1,208 @@
+{
+  "schemaVersion": "2.0",
+  "id": "neruda-poesia",
+  "revision": 1,
+  "idioma": "es-CL",
+  "disciplina": "Literatura",
+  "familia": "literatura",
+  "titulo": "¿Qué distingue la poesía de Pablo Neruda?",
+  "subtitulo": "Del amor a la historia de América y a las cosas de todos los días.",
+  "minutosEstimados": 5,
+  "tarjetas": [
+    {
+      "id": "c1",
+      "tipo": "portada",
+      "titulo": "¿Qué distingue la poesía de Pablo Neruda?",
+      "texto": "Pablo Neruda nació en Parral en 1904 y recibió el Premio Nobel de Literatura en 1971. ¿Sobre qué escribió?",
+      "fuenteIds": [
+        "bcn-neruda"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Pablo Neruda nació en Parral en 1904 y recibió el Premio Nobel de Literatura en 1971</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><rect x=\"30\" y=\"60\" width=\"70\" height=\"100\" rx=\"4\" class=\"as-svg__warm\"/><rect x=\"30\" y=\"60\" width=\"70\" height=\"100\" rx=\"4\" class=\"as-svg__ink\"/><line x1=\"38\" y1=\"60\" x2=\"38\" y2=\"160\" class=\"as-svg__ink\" /><rect x=\"60\" y=\"44\" width=\"70\" height=\"100\" rx=\"4\" class=\"as-svg__soft\"/><rect x=\"60\" y=\"44\" width=\"70\" height=\"100\" rx=\"4\" class=\"as-svg__ink\"/><line x1=\"68\" y1=\"44\" x2=\"68\" y2=\"144\" class=\"as-svg__ink\" /><rect x=\"90\" y=\"30\" width=\"70\" height=\"100\" rx=\"4\" class=\"as-svg__fill\"/><rect x=\"90\" y=\"30\" width=\"70\" height=\"100\" rx=\"4\" class=\"as-svg__ink\"/><line x1=\"98\" y1=\"30\" x2=\"98\" y2=\"130\" class=\"as-svg__ink\" /><text x=\"240\" y=\"70\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">Parral, 1904</text><text x=\"240\" y=\"118\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">Premio Nobel</text><text x=\"240\" y=\"140\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">de Literatura, 1971</text></svg>"
+    },
+    {
+      "id": "c2",
+      "tipo": "idea",
+      "titulo": "Un nombre nuevo",
+      "texto": "Se llamaba Ricardo Eliecer Neftalí Reyes Basoalto. En 1920 adoptó el seudónimo Pablo Neruda, para evitar preocupaciones familiares: a su padre no le agradaba la poesía.",
+      "fuenteIds": [
+        "bcn-neruda",
+        "mc-neruda"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>El nombre Ricardo Eliecer Neftalí Reyes Basoalto cambia en 1920 al seudónimo Pablo Neruda</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"neruda-poesia-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><rect x=\"16\" y=\"30\" width=\"288\" height=\"56\" rx=\"6\" class=\"as-svg__soft\"/><rect x=\"16\" y=\"30\" width=\"288\" height=\"56\" rx=\"6\" class=\"as-svg__ink\"/><text x=\"160\" y=\"54\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">Ricardo Eliecer Neftalí</text><text x=\"160\" y=\"74\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">Reyes Basoalto</text><line x1=\"160\" y1=\"92\" x2=\"160\" y2=\"116\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"2\" marker-end=\"url(#neruda-poesia-ah)\"/><text x=\"214\" y=\"110\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">1920</text><rect x=\"70\" y=\"124\" width=\"180\" height=\"44\" rx=\"6\" class=\"as-svg__fill\"/><rect x=\"70\" y=\"124\" width=\"180\" height=\"44\" rx=\"6\" class=\"as-svg__ink\"/><text x=\"160\" y=\"152\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"18\">Pablo Neruda</text></svg>"
+    },
+    {
+      "id": "c3",
+      "tipo": "idea",
+      "titulo": "Amor a los 19 años",
+      "texto": "En 1924, a los 19 años, publicó Veinte poemas de amor y una canción desesperada, un libro lleno de erotismo y romanticismo. Lo hizo conocido como uno de los escritores más prodigiosos del país.",
+      "fuenteIds": [
+        "mc-neruda",
+        "bcn-neruda"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>En 1924, a los 19 años, publicó Veinte poemas de amor y una canción desesperada</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><rect x=\"30\" y=\"30\" width=\"120\" height=\"140\" rx=\"4\" class=\"as-svg__warm\"/><rect x=\"30\" y=\"30\" width=\"120\" height=\"140\" rx=\"4\" class=\"as-svg__ink\"/><line x1=\"38\" y1=\"30\" x2=\"38\" y2=\"170\" class=\"as-svg__ink\" /><text x=\"94.0\" y=\"58\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">Veinte</text><text x=\"94.0\" y=\"76\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">poemas</text><text x=\"94.0\" y=\"94\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">de amor</text><path d=\"M94 132 C80 118 76 108 86 102 C92 98 94 104 94 106 C94 104 96 98 102 102 C112 108 108 118 94 132 Z\" class=\"as-svg__fill\"/><path d=\"M94 132 C80 118 76 108 86 102 C92 98 94 104 94 106 C94 104 96 98 102 102 C112 108 108 118 94 132 Z\" class=\"as-svg__ink\"/><text x=\"236\" y=\"80\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"18\">1924</text><text x=\"236\" y=\"120\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">a los 19 años</text></svg>"
+    },
+    {
+      "id": "c4",
+      "tipo": "pregunta",
+      "pregunta": "¿Qué libro de Neruda es una creación poética sobre la historia y la identidad de América Latina?",
+      "correctaId": "a",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Canto general",
+          "retro": "¡Exacto! Canto general recorre la historia y la identidad latinoamericana."
+        },
+        {
+          "id": "b",
+          "texto": "Veinte poemas de amor y una canción desesperada",
+          "retro": "No: ese libro trata del amor. El de la historia latinoamericana es Canto general."
+        },
+        {
+          "id": "c",
+          "texto": "Odas elementales",
+          "retro": "No: las odas tratan de cosas cotidianas. El de la historia latinoamericana es Canto general."
+        }
+      ],
+      "fuenteIds": [
+        "mc-neruda"
+      ]
+    },
+    {
+      "id": "c5",
+      "tipo": "idea",
+      "titulo": "Un libro escrito a escondidas",
+      "texto": "Canto general apareció en México en 1950. Neruda lo escribió mientras permanecía oculto en Chile.",
+      "fuenteIds": [
+        "mc-neruda",
+        "uch-neruda"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Canto general apareció en México en 1950; trata la historia y la identidad latinoamericana y lo escribió oculto en Chile</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><rect x=\"24\" y=\"30\" width=\"110\" height=\"140\" rx=\"4\" class=\"as-svg__fill\"/><rect x=\"24\" y=\"30\" width=\"110\" height=\"140\" rx=\"4\" class=\"as-svg__ink\"/><line x1=\"32\" y1=\"30\" x2=\"32\" y2=\"170\" class=\"as-svg__ink\" /><text x=\"83.0\" y=\"58\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">Canto</text><text x=\"83.0\" y=\"76\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">general</text><text x=\"226\" y=\"50\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">México, 1950</text><text x=\"226\" y=\"92\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">historia e identidad</text><text x=\"226\" y=\"110\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">latinoamericana</text><text x=\"226\" y=\"152\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">escrito oculto</text><text x=\"226\" y=\"170\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">en Chile</text></svg>"
+    },
+    {
+      "id": "c6",
+      "tipo": "pregunta",
+      "pregunta": "En Odas elementales, publicadas en 1954, ¿qué convierte Neruda en poesía?",
+      "correctaId": "b",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Solo grandes batallas",
+          "retro": "No: en las odas, Neruda poetiza el mundo cotidiano."
+        },
+        {
+          "id": "b",
+          "texto": "Objetos y elementos de todos los días",
+          "retro": "¡Así es! En las odas, las cosas cotidianas adquieren estatus poético."
+        },
+        {
+          "id": "c",
+          "texto": "Únicamente paisajes de otros países",
+          "retro": "No: en las odas, Neruda poetiza el mundo cotidiano."
+        }
+      ],
+      "fuenteIds": [
+        "mc-neruda"
+      ]
+    },
+    {
+      "id": "c7",
+      "tipo": "revelar",
+      "titulo": "Sus grandes premios",
+      "texto": "¿Qué premios recibió Neruda?",
+      "revelado": "En 1945, el Premio Nacional de Literatura. En 1971, el Premio Nobel de Literatura: fue el sexto escritor de habla hispana y el tercer latinoamericano en recibirlo.",
+      "fuenteIds": [
+        "mc-neruda",
+        "uch-neruda"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Dos premios: el Premio Nacional de Literatura en 1945 y el Premio Nobel de Literatura en 1971</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><path d=\"M80 60 L86 86 L94 86 L100 60 Z\" class=\"as-svg__warm\"/><path d=\"M80 60 L86 86 L94 86 L100 60 Z\" class=\"as-svg__ink\"/><circle cx=\"90\" cy=\"100\" r=\"18\" class=\"as-svg__sun\"/><circle cx=\"90\" cy=\"100\" r=\"18\" class=\"as-svg__ink\"/><text x=\"90\" y=\"106\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">1945</text><text x=\"90\" y=\"146\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">Premio</text><text x=\"90\" y=\"166\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">Nacional</text><path d=\"M220 60 L226 86 L234 86 L240 60 Z\" class=\"as-svg__warm\"/><path d=\"M220 60 L226 86 L234 86 L240 60 Z\" class=\"as-svg__ink\"/><circle cx=\"230\" cy=\"100\" r=\"18\" class=\"as-svg__fill\"/><circle cx=\"230\" cy=\"100\" r=\"18\" class=\"as-svg__ink\"/><text x=\"230\" y=\"106\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">1971</text><text x=\"230\" y=\"146\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">Premio</text><text x=\"230\" y=\"166\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">Nobel</text></svg>"
+    },
+    {
+      "id": "c8",
+      "tipo": "dato",
+      "texto": "Residencia en la tierra, escrito en sus viajes por Oriente y Europa, se convirtió a ojos de la crítica en una de sus obras cumbre.",
+      "fuenteIds": [
+        "mc-neruda"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Residencia en la tierra, escrito en sus viajes por Oriente y Europa, es para la crítica una de sus obras cumbre</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><rect x=\"24\" y=\"30\" width=\"110\" height=\"140\" rx=\"4\" class=\"as-svg__soft\"/><rect x=\"24\" y=\"30\" width=\"110\" height=\"140\" rx=\"4\" class=\"as-svg__ink\"/><line x1=\"32\" y1=\"30\" x2=\"32\" y2=\"170\" class=\"as-svg__ink\" /><text x=\"83.0\" y=\"58\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">Residencia</text><text x=\"83.0\" y=\"76\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">en la</text><text x=\"83.0\" y=\"94\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">tierra</text><text x=\"228\" y=\"60\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">escrito en viajes</text><text x=\"228\" y=\"80\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">por Oriente y Europa</text><path d=\"M228 112 L236 130 L256 132 L240 144 L246 164 L228 152 L210 164 L216 144 L200 132 L220 130 Z\" class=\"as-svg__sun\"/><path d=\"M228 112 L236 130 L256 132 L240 144 L246 164 L228 152 L210 164 L216 144 L200 132 L220 130 Z\" class=\"as-svg__ink\"/><text x=\"228\" y=\"188\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">una obra cumbre</text></svg>"
+    }
+  ],
+  "resumen": {
+    "titulo": "La poesía de Neruda",
+    "puntos": [
+      "Con Veinte poemas de amor, publicado en 1924, se hizo conocido muy joven.",
+      "Canto general (1950) es una creación poética sobre la historia y la identidad latinoamericana.",
+      "En Odas elementales convirtió en poesía las cosas de todos los días."
+    ]
+  },
+  "fuentes": [
+    {
+      "id": "mc-neruda",
+      "entidad": "Memoria Chilena, Biblioteca Nacional de Chile",
+      "titulo": "Pablo Neruda (1904-1973)",
+      "url": "https://www.memoriachilena.gob.cl/602/w3-article-3638.html",
+      "ubicacion": "Presentación del minisitio",
+      "afirmaciones": [
+        "Adoptó el seudónimo con el fin de evitar las preocupaciones familiares; la poesía no fue del agrado de su padre",
+        "En 1924 la Editorial Nascimento publicó Veinte poemas de amor y una canción desesperada, texto fundamental plagado de erotismo y romanticismo, que lo catapultó como uno de los escritores más prodigiosos del ámbito nacional",
+        "Residencia en la tierra, libro escrito en sus viajes por oriente y Europa, se convertirá a ojos de la crítica en una de sus obras cumbres",
+        "En 1950 aparece en México su Canto General, una creación poética y literaria de la historia e identidad latinoamericana",
+        "En 1954 publica Las uvas y el viento y Odas elementales, que buscan poetizar el mundo cotidiano: objetos y elementos cotidianos adquieren estatus poético",
+        "En 1945 fue galardonado con el Premio Nacional de Literatura",
+        "En 1971 recibió el Premio Nobel de Literatura, siendo el sexto escritor de habla hispana y el tercer latinoamericano"
+      ],
+      "respalda": [
+        "c2",
+        "c3",
+        "c4",
+        "c5",
+        "c6",
+        "c7",
+        "c8"
+      ],
+      "consultadaEl": "2026-12-09"
+    },
+    {
+      "id": "bcn-neruda",
+      "entidad": "Biblioteca del Congreso Nacional de Chile",
+      "titulo": "Reseña biográfica parlamentaria: Pablo Neruda",
+      "url": "https://www.bcn.cl/historiapolitica/resenas_parlamentarias/wiki/Pablo_Neruda",
+      "ubicacion": "Ficha y biografía",
+      "afirmaciones": [
+        "Nombre: Ricardo Eliecer Neftalí Reyes Basoalto; nació el 12 de julio de 1904 en Parral",
+        "Octubre de 1920: adoptó el seudónimo de Pablo Neruda",
+        "Veinte poemas de amor fue editado en junio de 1924",
+        "21 de octubre de 1971: obtuvo el Premio Nobel de Literatura",
+        "Cálculo propio: entre el 12 de julio de 1904 y junio de 1924 hay 19 años cumplidos"
+      ],
+      "respalda": [
+        "c1",
+        "c2",
+        "c3"
+      ],
+      "consultadaEl": "2026-12-09"
+    },
+    {
+      "id": "uch-neruda",
+      "entidad": "Universidad de Chile",
+      "titulo": "Pablo Neruda — Premio Nacional de Literatura 1945",
+      "url": "https://uchile.cl/presentacion/historia/grandes-figuras/premios-nacionales/literatura/pablo-neruda",
+      "ubicacion": "Texto biográfico",
+      "afirmaciones": [
+        "Premio Nacional de Literatura 1945",
+        "Desde esa fecha permaneció oculto en Chile, escribiendo el Canto General",
+        "En 1950 apareció en México Canto General",
+        "En octubre de 1971 recibió el Premio Nobel de Literatura"
+      ],
+      "respalda": [
+        "c5",
+        "c7"
+      ],
+      "consultadaEl": "2026-12-09"
+    }
+  ],
+  "controlEditorial": {
+    "estado": "borrador",
+    "revisadoPor": null,
+    "fechaRevision": null
+  }
+}

@@ -1,0 +1,205 @@
+{
+  "schemaVersion": "2.0",
+  "id": "seguro-funciona",
+  "revision": 1,
+  "idioma": "es-CL",
+  "disciplina": "Economía cotidiana",
+  "familia": "economia",
+  "titulo": "¿Cómo funciona un seguro?",
+  "subtitulo": "Pagas una prima y, si ocurre algo cubierto, la compañía te indemniza.",
+  "minutosEstimados": 5,
+  "tarjetas": [
+    {
+      "id": "c1",
+      "tipo": "portada",
+      "titulo": "¿Cómo funciona un seguro?",
+      "texto": "Si ocurre un siniestro cubierto por la póliza, la compañía de seguros paga una indemnización. ¿Qué significan esas palabras?",
+      "fuenteIds": [
+        "cmf-deberes"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Si ocurre un siniestro cubierto por la póliza, la compañía paga una indemnización</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"seguro-funciona-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><path d=\"M30 40 L92 40 L110 58 L110 150 L30 150 Z\" class=\"as-svg__soft\"/><path d=\"M30 40 L92 40 L110 58 L110 150 L30 150 Z\" class=\"as-svg__ink\"/><line x1=\"40\" y1=\"70\" x2=\"98\" y2=\"70\" class=\"as-svg__ink\" /><line x1=\"40\" y1=\"84\" x2=\"98\" y2=\"84\" class=\"as-svg__ink\" /><line x1=\"40\" y1=\"98\" x2=\"98\" y2=\"98\" class=\"as-svg__ink\" /><line x1=\"40\" y1=\"112\" x2=\"98\" y2=\"112\" class=\"as-svg__ink\" /><text x=\"70\" y=\"172\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">póliza</text><line x1=\"124\" y1=\"96\" x2=\"186\" y2=\"96\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"2\" marker-end=\"url(#seguro-funciona-ah)\"/><text x=\"155\" y=\"80\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">siniestro</text><text x=\"155\" y=\"120\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">cubierto</text><ellipse cx=\"244\" cy=\"120\" rx=\"18\" ry=\"6\" class=\"as-svg__sun\"/><ellipse cx=\"244\" cy=\"120\" rx=\"18\" ry=\"6\" class=\"as-svg__ink\"/><ellipse cx=\"244\" cy=\"112\" rx=\"18\" ry=\"6\" class=\"as-svg__sun\"/><ellipse cx=\"244\" cy=\"112\" rx=\"18\" ry=\"6\" class=\"as-svg__ink\"/><ellipse cx=\"244\" cy=\"104\" rx=\"18\" ry=\"6\" class=\"as-svg__sun\"/><ellipse cx=\"244\" cy=\"104\" rx=\"18\" ry=\"6\" class=\"as-svg__ink\"/><ellipse cx=\"244\" cy=\"96\" rx=\"18\" ry=\"6\" class=\"as-svg__sun\"/><ellipse cx=\"244\" cy=\"96\" rx=\"18\" ry=\"6\" class=\"as-svg__ink\"/><text x=\"250\" y=\"160\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">indemnización</text></svg>"
+    },
+    {
+      "id": "c2",
+      "tipo": "idea",
+      "titulo": "La póliza",
+      "texto": "La póliza es el contrato del seguro. Contiene los derechos y las obligaciones de cada una de las partes.",
+      "fuenteIds": [
+        "cmf-poliza"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>La póliza es el contrato del seguro, con los derechos y obligaciones de cada parte</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><path d=\"M110 20 L192 20 L210 38 L210 180 L110 180 Z\" class=\"as-svg__soft\"/><path d=\"M110 20 L192 20 L210 38 L210 180 L110 180 Z\" class=\"as-svg__ink\"/><text x=\"160\" y=\"50\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">póliza</text><line x1=\"160\" y1=\"64\" x2=\"160\" y2=\"168\" class=\"as-svg__ink\" /><text x=\"135\" y=\"84\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">dere-</text><text x=\"135\" y=\"102\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">chos</text><text x=\"185\" y=\"84\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">obliga-</text><text x=\"185\" y=\"102\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">ciones</text><text x=\"56\" y=\"100\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">contrato</text><text x=\"264\" y=\"100\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">cada parte</text></svg>"
+    },
+    {
+      "id": "c3",
+      "tipo": "idea",
+      "titulo": "La prima",
+      "texto": "La prima es lo que el asegurado paga a la compañía, en la forma y plazo convenidos. Si no la paga, la aseguradora puede quedar liberada de indemnizar.",
+      "fuenteIds": [
+        "cmf-deberes"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>El asegurado paga la prima a la compañía en la forma y plazo convenidos</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"seguro-funciona-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><circle cx=\"60\" cy=\"70\" r=\"20\" class=\"as-svg__soft\"/><circle cx=\"60\" cy=\"70\" r=\"20\" class=\"as-svg__ink\"/><path d=\"M30 150 Q30 100 60 100 Q90 100 90 150 Z\" class=\"as-svg__soft\"/><path d=\"M30 150 Q30 100 60 100 Q90 100 90 150 Z\" class=\"as-svg__ink\"/><text x=\"60\" y=\"176\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">asegurado</text><ellipse cx=\"150\" cy=\"104\" rx=\"18\" ry=\"6\" class=\"as-svg__sun\"/><ellipse cx=\"150\" cy=\"104\" rx=\"18\" ry=\"6\" class=\"as-svg__ink\"/><ellipse cx=\"150\" cy=\"96\" rx=\"18\" ry=\"6\" class=\"as-svg__sun\"/><ellipse cx=\"150\" cy=\"96\" rx=\"18\" ry=\"6\" class=\"as-svg__ink\"/><ellipse cx=\"150\" cy=\"88\" rx=\"18\" ry=\"6\" class=\"as-svg__sun\"/><ellipse cx=\"150\" cy=\"88\" rx=\"18\" ry=\"6\" class=\"as-svg__ink\"/><line x1=\"112\" y1=\"90\" x2=\"188\" y2=\"90\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"2\" marker-end=\"url(#seguro-funciona-ah)\"/><text x=\"150\" y=\"60\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">prima</text><path d=\"M214 80 L260.0 54 L306 80 Z\" class=\"as-svg__fill\"/><path d=\"M214 80 L260.0 54 L306 80 Z\" class=\"as-svg__ink\"/><rect x=\"220\" y=\"80\" width=\"80\" height=\"90\" rx=\"2\" class=\"as-svg__warm\"/><rect x=\"220\" y=\"80\" width=\"80\" height=\"90\" rx=\"2\" class=\"as-svg__ink\"/><line x1=\"234\" y1=\"92\" x2=\"234\" y2=\"162\" class=\"as-svg__ink\" stroke-width=\"3\"/><line x1=\"260\" y1=\"92\" x2=\"260\" y2=\"162\" class=\"as-svg__ink\" stroke-width=\"3\"/><line x1=\"286\" y1=\"92\" x2=\"286\" y2=\"162\" class=\"as-svg__ink\" stroke-width=\"3\"/><text x=\"260\" y=\"192\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">compañía</text><text x=\"150\" y=\"140\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">en plazo</text></svg>"
+    },
+    {
+      "id": "c4",
+      "tipo": "pregunta",
+      "pregunta": "Si ocurre un siniestro, ¿qué debe hacer el asegurado?",
+      "correctaId": "a",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Denunciarlo a la aseguradora, dentro del plazo de la póliza",
+          "retro": "¡Exacto! Debe informar el siniestro, sus causas y consecuencias, en el plazo previsto."
+        },
+        {
+          "id": "b",
+          "texto": "Esperar a que la compañía se entere sola",
+          "retro": "No: el asegurado debe denunciar el siniestro a la aseguradora, en el plazo de la póliza."
+        },
+        {
+          "id": "c",
+          "texto": "Nada: la indemnización llega sola",
+          "retro": "No: debe denunciar el siniestro a la aseguradora, en el plazo de la póliza."
+        }
+      ],
+      "fuenteIds": [
+        "cmf-deberes"
+      ]
+    },
+    {
+      "id": "c5",
+      "tipo": "idea",
+      "titulo": "El deducible",
+      "texto": "El deducible es una cantidad o porcentaje fijado en la póliza que corre siempre por cuenta del asegurado. La compañía indemniza solo lo que exceda ese monto.",
+      "fuenteIds": [
+        "cmf-deducible"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Con un deducible de 5 UF y daños por 60 UF, el asegurado paga 5 UF y la compañía paga los 55 UF que exceden</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><text x=\"160\" y=\"40\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">daños: 60 UF</text><rect x=\"20\" y=\"60\" width=\"36\" height=\"50\" rx=\"4\" class=\"as-svg__fill\"/><rect x=\"20\" y=\"60\" width=\"36\" height=\"50\" rx=\"4\" class=\"as-svg__ink\"/><rect x=\"56\" y=\"60\" width=\"244\" height=\"50\" rx=\"4\" class=\"as-svg__warm\"/><rect x=\"56\" y=\"60\" width=\"244\" height=\"50\" rx=\"4\" class=\"as-svg__ink\"/><text x=\"38\" y=\"132\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">5 UF</text><text x=\"38\" y=\"150\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">deducible</text><text x=\"178\" y=\"92\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">55 UF</text><text x=\"178\" y=\"150\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">la compañía paga</text><text x=\"178\" y=\"168\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">lo que excede</text></svg>"
+    },
+    {
+      "id": "c6",
+      "tipo": "pregunta",
+      "pregunta": "Un seguro de auto tiene un deducible de 5 UF. La reparación cuesta 60 UF. ¿Cuánto paga la compañía?",
+      "correctaId": "c",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "60 UF",
+          "retro": "No: los primeros 5 UF son el deducible y los paga el asegurado. La compañía paga 55 UF."
+        },
+        {
+          "id": "b",
+          "texto": "5 UF",
+          "retro": "No: 5 UF es el deducible, que paga el asegurado. La compañía paga el resto: 55 UF."
+        },
+        {
+          "id": "c",
+          "texto": "55 UF",
+          "retro": "¡Así es! La compañía solo indemniza la parte que excede el deducible: 60 − 5 = 55 UF."
+        }
+      ],
+      "fuenteIds": [
+        "cmf-vehiculo"
+      ]
+    },
+    {
+      "id": "c7",
+      "tipo": "revelar",
+      "titulo": "Decir la verdad",
+      "texto": "¿Importa lo que se declara al contratar un seguro?",
+      "revelado": "Sí. Hay que declarar sinceramente los riesgos que se quieren asegurar. No cumplir los deberes del asegurado podría significar el rechazo del pago o el término anticipado del contrato.",
+      "fuenteIds": [
+        "cmf-deberes"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Al contratar hay que declarar sinceramente los riesgos; no cumplir puede significar el rechazo del pago o el término del contrato</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><path d=\"M40 30 L112 30 L130 48 L130 160 L40 160 Z\" class=\"as-svg__soft\"/><path d=\"M40 30 L112 30 L130 48 L130 160 L40 160 Z\" class=\"as-svg__ink\"/><line x1=\"50\" y1=\"60\" x2=\"118\" y2=\"60\" class=\"as-svg__ink\" /><line x1=\"50\" y1=\"74\" x2=\"118\" y2=\"74\" class=\"as-svg__ink\" /><line x1=\"50\" y1=\"88\" x2=\"118\" y2=\"88\" class=\"as-svg__ink\" /><line x1=\"50\" y1=\"102\" x2=\"118\" y2=\"102\" class=\"as-svg__ink\" /><path d=\"M73 140 L81 148.4 L97 130.4\" class=\"as-svg__ink\" stroke-width=\"3\"/><text x=\"85\" y=\"186\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">declarar</text><text x=\"236\" y=\"70\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">con sinceridad</text><text x=\"236\" y=\"120\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">si no: rechazo</text><text x=\"236\" y=\"138\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">del pago o término</text><text x=\"236\" y=\"156\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">del contrato</text></svg>"
+    },
+    {
+      "id": "c8",
+      "tipo": "dato",
+      "texto": "Ante un reclamo con una aseguradora, la CMF puede actuar como árbitro si el monto no supera 120 UF, o 500 UF en los seguros obligatorios.",
+      "fuenteIds": [
+        "cmf-deberes"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>La CMF puede actuar como árbitro en reclamos de hasta 120 UF, o 500 UF en seguros obligatorios</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><line x1=\"110\" y1=\"40\" x2=\"110\" y2=\"150\" class=\"as-svg__ink\" stroke-width=\"3\"/><line x1=\"50\" y1=\"60\" x2=\"170\" y2=\"60\" class=\"as-svg__ink\" stroke-width=\"3\"/><path d=\"M30 100 L50 60 L70 100 Z\" class=\"as-svg__ink\"/><path d=\"M150 100 L170 60 L190 100 Z\" class=\"as-svg__ink\"/><path d=\"M28 100 Q50 116 72 100 Z\" class=\"as-svg__fill\"/><path d=\"M148 100 Q170 116 192 100 Z\" class=\"as-svg__fill\"/><rect x=\"80\" y=\"150\" width=\"60\" height=\"14\" rx=\"3\" class=\"as-svg__warm\"/><rect x=\"80\" y=\"150\" width=\"60\" height=\"14\" rx=\"3\" class=\"as-svg__ink\"/><text x=\"110\" y=\"30\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">árbitro: CMF</text><text x=\"256\" y=\"90\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">hasta 120 UF</text><text x=\"256\" y=\"130\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">500 UF en</text><text x=\"256\" y=\"148\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">obligatorios</text></svg>"
+    }
+  ],
+  "resumen": {
+    "titulo": "El seguro",
+    "puntos": [
+      "La póliza es el contrato: ahí están los derechos y obligaciones de cada parte.",
+      "El asegurado paga la prima; si ocurre un siniestro cubierto, recibe una indemnización.",
+      "El deducible siempre lo paga el asegurado: la compañía cubre lo que lo excede."
+    ]
+  },
+  "fuentes": [
+    {
+      "id": "cmf-poliza",
+      "entidad": "Comisión para el Mercado Financiero (CMF Educa)",
+      "titulo": "Partes de una póliza de seguro",
+      "url": "https://www.cmfchile.cl/educa/600/w3-article-1100.html",
+      "ubicacion": "Texto completo",
+      "afirmaciones": [
+        "La póliza es el contrato del seguro, que contiene los derechos y obligaciones de cada una de las partes"
+      ],
+      "respalda": [
+        "c2"
+      ],
+      "consultadaEl": "2026-12-09"
+    },
+    {
+      "id": "cmf-deberes",
+      "entidad": "Comisión para el Mercado Financiero (CMF Educa)",
+      "titulo": "Deberes y derechos de los asegurados",
+      "url": "https://www.cmfchile.cl/educa/621/w3-article-1099.html",
+      "ubicacion": "Derechos y deberes del asegurado",
+      "afirmaciones": [
+        "Derecho al pago de la indemnización en caso de ocurrir un siniestro que se encuentre cubierto por la póliza",
+        "Deber de pagar la prima del seguro en la forma y plazo convenido con la compañía; su incumplimiento puede liberar a la aseguradora de su obligación de indemnizar el siniestro",
+        "Deber de informar o declarar sinceramente los riesgos que desea asegurar",
+        "Deber de informar o denunciar el siniestro, indicando sus causas y consecuencias, en la aseguradora y en el plazo previsto en la póliza",
+        "El incumplimiento podría significar el rechazo del pago de la indemnización o el término anticipado del contrato de seguro",
+        "La CMF puede actuar como árbitro cuando el monto reclamado no sea superior a 120 UF, o 500 UF para los seguros obligatorios"
+      ],
+      "respalda": [
+        "c1",
+        "c3",
+        "c4",
+        "c7",
+        "c8"
+      ],
+      "consultadaEl": "2026-12-09"
+    },
+    {
+      "id": "cmf-deducible",
+      "entidad": "Comisión para el Mercado Financiero (CMF Educa)",
+      "titulo": "¿Qué es el deducible en una póliza?",
+      "url": "https://www.cmfchile.cl/educa/621/w3-article-953.html",
+      "ubicacion": "Respuesta",
+      "afirmaciones": [
+        "El deducible es una cantidad o porcentaje establecido en la póliza que corre siempre por cuenta del asegurado; el asegurador indemniza solo la cifra o porcentaje que exceda ese monto"
+      ],
+      "respalda": [
+        "c5"
+      ],
+      "consultadaEl": "2026-12-09"
+    },
+    {
+      "id": "cmf-vehiculo",
+      "entidad": "Comisión para el Mercado Financiero (CMF Educa)",
+      "titulo": "¿En qué consiste el deducible, en el seguro de vehículos motorizados?",
+      "url": "https://www.cmfchile.cl/educa/621/w3-article-78822.html",
+      "ubicacion": "Respuesta",
+      "afirmaciones": [
+        "Si la póliza contempla un deducible de 5 UF, la compañía solo indemniza la parte de los daños que excede esa cifra; si la reparación asciende a 60 UF, la compañía paga 55 UF"
+      ],
+      "respalda": [
+        "c6"
+      ],
+      "consultadaEl": "2026-12-09"
+    }
+  ],
+  "controlEditorial": {
+    "estado": "borrador",
+    "revisadoPor": null,
+    "fechaRevision": null
+  }
+}
