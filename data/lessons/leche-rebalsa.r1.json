@@ -1,0 +1,206 @@
+{
+  "schemaVersion": "2.0",
+  "id": "leche-rebalsa",
+  "revision": 1,
+  "idioma": "es-CL",
+  "disciplina": "Ciencia de la cocina",
+  "familia": "cocina",
+  "titulo": "¿Por qué la leche se rebalsa al hervir y el agua no?",
+  "subtitulo": "Burbujas que no se revientan a tiempo.",
+  "minutosEstimados": 5,
+  "tarjetas": [
+    {
+      "id": "c1",
+      "tipo": "portada",
+      "titulo": "¿Por qué la leche se rebalsa al hervir y el agua no?",
+      "texto": "Dejas la leche al fuego, te das vuelta un segundo y ya está en la cocina. Con el agua sola no suele pasar. ¿Qué tiene la leche?",
+      "fuenteIds": [
+        "uiuc-leche",
+        "conv-leche"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Una olla de leche que se rebalsa y una olla de agua que hierve sin rebalsarse</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><path d=\"M36 76 L128 76 L128 142 Q128 150 120 150 L44 150 Q36 150 36 142 Z\" class=\"as-svg__soft\"/><path d=\"M36 76 L128 76 L128 142 Q128 150 120 150 L44 150 Q36 150 36 142 Z\" class=\"as-svg__ink\"/><path d=\"M36 76.0 L128 76.0 L128 142 Q128 150 120 150 L44 150 Q36 150 36 142 Z\" class=\"as-svg__warm\"/><path d=\"M36 76.0 L128 76.0 L128 142 Q128 150 120 150 L44 150 Q36 150 36 142 Z\" class=\"as-svg__ink\"/><line x1=\"20\" y1=\"90\" x2=\"36\" y2=\"90\" class=\"as-svg__ink\" stroke-width=\"5\"/><line x1=\"128\" y1=\"90\" x2=\"144\" y2=\"90\" class=\"as-svg__ink\" stroke-width=\"5\"/><circle cx=\"40\" cy=\"72\" r=\"10\" class=\"as-svg__warm\"/><circle cx=\"40\" cy=\"72\" r=\"10\" class=\"as-svg__ink\"/><circle cx=\"56\" cy=\"64\" r=\"10\" class=\"as-svg__warm\"/><circle cx=\"56\" cy=\"64\" r=\"10\" class=\"as-svg__ink\"/><circle cx=\"74\" cy=\"60\" r=\"10\" class=\"as-svg__warm\"/><circle cx=\"74\" cy=\"60\" r=\"10\" class=\"as-svg__ink\"/><circle cx=\"92\" cy=\"62\" r=\"10\" class=\"as-svg__warm\"/><circle cx=\"92\" cy=\"62\" r=\"10\" class=\"as-svg__ink\"/><circle cx=\"110\" cy=\"66\" r=\"10\" class=\"as-svg__warm\"/><circle cx=\"110\" cy=\"66\" r=\"10\" class=\"as-svg__ink\"/><circle cx=\"126\" cy=\"74\" r=\"10\" class=\"as-svg__warm\"/><circle cx=\"126\" cy=\"74\" r=\"10\" class=\"as-svg__ink\"/><circle cx=\"134\" cy=\"90\" r=\"10\" class=\"as-svg__warm\"/><circle cx=\"134\" cy=\"90\" r=\"10\" class=\"as-svg__ink\"/><circle cx=\"30\" cy=\"90\" r=\"10\" class=\"as-svg__warm\"/><circle cx=\"30\" cy=\"90\" r=\"10\" class=\"as-svg__ink\"/><circle cx=\"136\" cy=\"108\" r=\"10\" class=\"as-svg__warm\"/><circle cx=\"136\" cy=\"108\" r=\"10\" class=\"as-svg__ink\"/><path d=\"M194 76 L286 76 L286 142 Q286 150 278 150 L202 150 Q194 150 194 142 Z\" class=\"as-svg__soft\"/><path d=\"M194 76 L286 76 L286 142 Q286 150 278 150 L202 150 Q194 150 194 142 Z\" class=\"as-svg__ink\"/><path d=\"M194 101.9 L286 101.9 L286 142 Q286 150 278 150 L202 150 Q194 150 194 142 Z\" class=\"as-svg__cool\"/><path d=\"M194 101.9 L286 101.9 L286 142 Q286 150 278 150 L202 150 Q194 150 194 142 Z\" class=\"as-svg__ink\"/><line x1=\"178\" y1=\"90\" x2=\"194\" y2=\"90\" class=\"as-svg__ink\" stroke-width=\"5\"/><line x1=\"286\" y1=\"90\" x2=\"302\" y2=\"90\" class=\"as-svg__ink\" stroke-width=\"5\"/><circle cx=\"216\" cy=\"130\" r=\"5\" class=\"as-svg__soft\"/><circle cx=\"216\" cy=\"130\" r=\"5\" class=\"as-svg__ink\"/><circle cx=\"238\" cy=\"118\" r=\"5\" class=\"as-svg__soft\"/><circle cx=\"238\" cy=\"118\" r=\"5\" class=\"as-svg__ink\"/><circle cx=\"262\" cy=\"132\" r=\"5\" class=\"as-svg__soft\"/><circle cx=\"262\" cy=\"132\" r=\"5\" class=\"as-svg__ink\"/><circle cx=\"250\" cy=\"138\" r=\"5\" class=\"as-svg__soft\"/><circle cx=\"250\" cy=\"138\" r=\"5\" class=\"as-svg__ink\"/><text x=\"82\" y=\"178\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">leche</text><text x=\"240\" y=\"178\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">agua</text></svg>"
+    },
+    {
+      "id": "c2",
+      "tipo": "idea",
+      "titulo": "Casi todo es agua",
+      "texto": "Más del 90 % de la leche es agua. La diferencia está en lo demás: entre otras cosas, proteínas y grasa.",
+      "fuenteIds": [
+        "conv-leche",
+        "uiuc-leche"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>La leche es más de 90 % agua; el resto son otras sustancias, como proteínas y grasa</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><path d=\"M70 36 L150 36 L142 168 L78 168 Z\" class=\"as-svg__cool\"/><path d=\"M70 36 L150 36 L142 168 L78 168 Z\" class=\"as-svg__ink\"/><path d=\"M70 36 L150 36 L149 50 L71 50 Z\" class=\"as-svg__sun\"/><path d=\"M70 36 L150 36 L149 50 L71 50 Z\" class=\"as-svg__ink\"/><text x=\"110\" y=\"108\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">agua</text><text x=\"236\" y=\"108\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">más de 90 %</text><text x=\"232\" y=\"40\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">proteínas, grasa</text><text x=\"232\" y=\"60\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">y otras</text><line x1=\"152\" y1=\"43\" x2=\"168\" y2=\"43\" class=\"as-svg__ink\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/></svg>"
+    },
+    {
+      "id": "c3",
+      "tipo": "idea",
+      "titulo": "Burbujas con abrigo",
+      "texto": "Al hervir se forman burbujas de vapor. En la leche, las proteínas las rodean y las vuelven estables. Muchas burbujas estables juntas forman espuma.",
+      "fuenteIds": [
+        "conv-leche",
+        "atk-leche"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Las proteínas rodean la burbuja de vapor y la mantienen estable</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"leche-rebalsa-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><circle cx=\"110\" cy=\"100\" r=\"46\" class=\"as-svg__soft\"/><circle cx=\"110\" cy=\"100\" r=\"46\" class=\"as-svg__ink\"/><text x=\"110\" y=\"106\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">vapor</text><circle cx=\"164\" cy=\"100\" r=\"7\" class=\"as-svg__fill\"/><circle cx=\"164\" cy=\"100\" r=\"7\" class=\"as-svg__ink\"/><circle cx=\"156.8\" cy=\"127\" r=\"7\" class=\"as-svg__fill\"/><circle cx=\"156.8\" cy=\"127\" r=\"7\" class=\"as-svg__ink\"/><circle cx=\"137\" cy=\"146.8\" r=\"7\" class=\"as-svg__fill\"/><circle cx=\"137\" cy=\"146.8\" r=\"7\" class=\"as-svg__ink\"/><circle cx=\"110\" cy=\"154\" r=\"7\" class=\"as-svg__fill\"/><circle cx=\"110\" cy=\"154\" r=\"7\" class=\"as-svg__ink\"/><circle cx=\"83\" cy=\"146.8\" r=\"7\" class=\"as-svg__fill\"/><circle cx=\"83\" cy=\"146.8\" r=\"7\" class=\"as-svg__ink\"/><circle cx=\"63.2\" cy=\"127\" r=\"7\" class=\"as-svg__fill\"/><circle cx=\"63.2\" cy=\"127\" r=\"7\" class=\"as-svg__ink\"/><circle cx=\"56\" cy=\"100\" r=\"7\" class=\"as-svg__fill\"/><circle cx=\"56\" cy=\"100\" r=\"7\" class=\"as-svg__ink\"/><circle cx=\"63.2\" cy=\"73\" r=\"7\" class=\"as-svg__fill\"/><circle cx=\"63.2\" cy=\"73\" r=\"7\" class=\"as-svg__ink\"/><circle cx=\"83\" cy=\"53.2\" r=\"7\" class=\"as-svg__fill\"/><circle cx=\"83\" cy=\"53.2\" r=\"7\" class=\"as-svg__ink\"/><circle cx=\"110\" cy=\"46\" r=\"7\" class=\"as-svg__fill\"/><circle cx=\"110\" cy=\"46\" r=\"7\" class=\"as-svg__ink\"/><circle cx=\"137\" cy=\"53.2\" r=\"7\" class=\"as-svg__fill\"/><circle cx=\"137\" cy=\"53.2\" r=\"7\" class=\"as-svg__ink\"/><circle cx=\"156.8\" cy=\"73\" r=\"7\" class=\"as-svg__fill\"/><circle cx=\"156.8\" cy=\"73\" r=\"7\" class=\"as-svg__ink\"/><text x=\"244\" y=\"74\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">proteínas</text><line x1=\"206\" y1=\"80\" x2=\"176\" y2=\"90\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"2\" marker-end=\"url(#leche-rebalsa-ah)\"/><text x=\"244\" y=\"130\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">burbuja</text><text x=\"244\" y=\"150\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">que dura</text></svg>"
+    },
+    {
+      "id": "c4",
+      "tipo": "pregunta",
+      "pregunta": "El agua sola también hace burbujas al hervir. ¿Por qué no se llena de espuma?",
+      "correctaId": "c",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Porque sus burbujas son frías",
+          "retro": "No: son burbujas de vapor. Lo que pasa es que no son estables y por eso no forman espuma."
+        },
+        {
+          "id": "b",
+          "texto": "Porque el agua hierve sin hacer ruido",
+          "retro": "No es el ruido: sus burbujas no son estables, así que no forman espuma."
+        },
+        {
+          "id": "c",
+          "texto": "Porque sus burbujas no son estables",
+          "retro": "¡Exacto! Para que haya espuma, las burbujas tienen que durar."
+        }
+      ],
+      "fuenteIds": [
+        "conv-leche"
+      ]
+    },
+    {
+      "id": "c5",
+      "tipo": "idea",
+      "titulo": "Una tapa pegajosa",
+      "texto": "Con el calor, las proteínas también forman una nata en la superficie, que la grasa hace más gruesa. Esa nata impide que las burbujas revienten y suelten su vapor.",
+      "fuenteIds": [
+        "conv-leche",
+        "uiuc-leche"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>En la superficie de la leche se forma una nata que atrapa las burbujas debajo</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"leche-rebalsa-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><path d=\"M50 44 L200 44 L200 152 Q200 160 192 160 L58 160 Q50 160 50 152 Z\" class=\"as-svg__soft\"/><path d=\"M50 44 L200 44 L200 152 Q200 160 192 160 L58 160 Q50 160 50 152 Z\" class=\"as-svg__ink\"/><path d=\"M50 78.8 L200 78.8 L200 152 Q200 160 192 160 L58 160 Q50 160 50 152 Z\" class=\"as-svg__warm\"/><path d=\"M50 78.8 L200 78.8 L200 152 Q200 160 192 160 L58 160 Q50 160 50 152 Z\" class=\"as-svg__ink\"/><line x1=\"34\" y1=\"58\" x2=\"50\" y2=\"58\" class=\"as-svg__ink\" stroke-width=\"5\"/><line x1=\"200\" y1=\"58\" x2=\"216\" y2=\"58\" class=\"as-svg__ink\" stroke-width=\"5\"/><rect x=\"50\" y=\"70\" width=\"150\" height=\"12\" rx=\"3\" class=\"as-svg__sun\"/><rect x=\"50\" y=\"70\" width=\"150\" height=\"12\" rx=\"3\" class=\"as-svg__ink\"/><circle cx=\"72\" cy=\"94\" r=\"7\" class=\"as-svg__soft\"/><circle cx=\"72\" cy=\"94\" r=\"7\" class=\"as-svg__ink\"/><circle cx=\"90\" cy=\"92\" r=\"7\" class=\"as-svg__soft\"/><circle cx=\"90\" cy=\"92\" r=\"7\" class=\"as-svg__ink\"/><circle cx=\"108\" cy=\"95\" r=\"7\" class=\"as-svg__soft\"/><circle cx=\"108\" cy=\"95\" r=\"7\" class=\"as-svg__ink\"/><circle cx=\"126\" cy=\"92\" r=\"7\" class=\"as-svg__soft\"/><circle cx=\"126\" cy=\"92\" r=\"7\" class=\"as-svg__ink\"/><circle cx=\"144\" cy=\"95\" r=\"7\" class=\"as-svg__soft\"/><circle cx=\"144\" cy=\"95\" r=\"7\" class=\"as-svg__ink\"/><circle cx=\"162\" cy=\"92\" r=\"7\" class=\"as-svg__soft\"/><circle cx=\"162\" cy=\"92\" r=\"7\" class=\"as-svg__ink\"/><circle cx=\"180\" cy=\"94\" r=\"7\" class=\"as-svg__soft\"/><circle cx=\"180\" cy=\"94\" r=\"7\" class=\"as-svg__ink\"/><circle cx=\"96\" cy=\"130\" r=\"5\" class=\"as-svg__soft\"/><circle cx=\"96\" cy=\"130\" r=\"5\" class=\"as-svg__ink\"/><circle cx=\"130\" cy=\"124\" r=\"5\" class=\"as-svg__soft\"/><circle cx=\"130\" cy=\"124\" r=\"5\" class=\"as-svg__ink\"/><circle cx=\"160\" cy=\"134\" r=\"5\" class=\"as-svg__soft\"/><circle cx=\"160\" cy=\"134\" r=\"5\" class=\"as-svg__ink\"/><line x1=\"112\" y1=\"150\" x2=\"112\" y2=\"112\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"2\" marker-end=\"url(#leche-rebalsa-ah)\"/><text x=\"266\" y=\"80\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">nata</text><line x1=\"244\" y1=\"76\" x2=\"208\" y2=\"76\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"2\" marker-end=\"url(#leche-rebalsa-ah)\"/><text x=\"266\" y=\"124\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">burbujas</text><text x=\"266\" y=\"142\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">atrapadas</text></svg>"
+    },
+    {
+      "id": "c6",
+      "tipo": "pregunta",
+      "pregunta": "Según pruebas de cocina, ¿qué es lo más seguro para que la leche no se rebalse?",
+      "correctaId": "a",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Usar una olla grande y ancha",
+          "retro": "¡Así es! En esas pruebas fue la única solución segura."
+        },
+        {
+          "id": "b",
+          "texto": "Untar el borde con mantequilla",
+          "retro": "Eso solo retrasó el rebalse. Lo seguro fue usar una olla grande y ancha."
+        },
+        {
+          "id": "c",
+          "texto": "Dejar una cuchara dentro de la olla",
+          "retro": "Eso solo retrasó el rebalse. Lo seguro fue usar una olla grande y ancha."
+        }
+      ],
+      "fuenteIds": [
+        "atk-leche"
+      ]
+    },
+    {
+      "id": "c7",
+      "tipo": "revelar",
+      "titulo": "El secreto de la olla ancha",
+      "texto": "¿Por qué ayuda que la olla sea ancha?",
+      "revelado": "Porque en una olla angosta las burbujas quedan apretadas y casi no tienen espacio para expandirse. También ayuda calentar a fuego moderado.",
+      "fuenteIds": [
+        "atk-leche",
+        "conv-leche"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>En una olla angosta las burbujas quedan apretadas; en una olla ancha tienen espacio</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><path d=\"M40 50 L102 50 L102 136 Q102 144 94 144 L48 144 Q40 144 40 136 Z\" class=\"as-svg__soft\"/><path d=\"M40 50 L102 50 L102 136 Q102 144 94 144 L48 144 Q40 144 40 136 Z\" class=\"as-svg__ink\"/><path d=\"M40 78.2 L102 78.2 L102 136 Q102 144 94 144 L48 144 Q40 144 40 136 Z\" class=\"as-svg__warm\"/><path d=\"M40 78.2 L102 78.2 L102 136 Q102 144 94 144 L48 144 Q40 144 40 136 Z\" class=\"as-svg__ink\"/><line x1=\"24\" y1=\"64\" x2=\"40\" y2=\"64\" class=\"as-svg__ink\" stroke-width=\"5\"/><line x1=\"102\" y1=\"64\" x2=\"118\" y2=\"64\" class=\"as-svg__ink\" stroke-width=\"5\"/><circle cx=\"48\" cy=\"74\" r=\"7\" class=\"as-svg__soft\"/><circle cx=\"48\" cy=\"74\" r=\"7\" class=\"as-svg__ink\"/><circle cx=\"62\" cy=\"72\" r=\"7\" class=\"as-svg__soft\"/><circle cx=\"62\" cy=\"72\" r=\"7\" class=\"as-svg__ink\"/><circle cx=\"76\" cy=\"74\" r=\"7\" class=\"as-svg__soft\"/><circle cx=\"76\" cy=\"74\" r=\"7\" class=\"as-svg__ink\"/><circle cx=\"92\" cy=\"73\" r=\"7\" class=\"as-svg__soft\"/><circle cx=\"92\" cy=\"73\" r=\"7\" class=\"as-svg__ink\"/><circle cx=\"54\" cy=\"62\" r=\"7\" class=\"as-svg__soft\"/><circle cx=\"54\" cy=\"62\" r=\"7\" class=\"as-svg__ink\"/><circle cx=\"70\" cy=\"60\" r=\"7\" class=\"as-svg__soft\"/><circle cx=\"70\" cy=\"60\" r=\"7\" class=\"as-svg__ink\"/><circle cx=\"86\" cy=\"61\" r=\"7\" class=\"as-svg__soft\"/><circle cx=\"86\" cy=\"61\" r=\"7\" class=\"as-svg__ink\"/><path d=\"M152 76 L294 76 L294 136 Q294 144 286 144 L160 144 Q152 144 152 136 Z\" class=\"as-svg__soft\"/><path d=\"M152 76 L294 76 L294 136 Q294 144 286 144 L160 144 Q152 144 152 136 Z\" class=\"as-svg__ink\"/><path d=\"M152 103.2 L294 103.2 L294 136 Q294 144 286 144 L160 144 Q152 144 152 136 Z\" class=\"as-svg__warm\"/><path d=\"M152 103.2 L294 103.2 L294 136 Q294 144 286 144 L160 144 Q152 144 152 136 Z\" class=\"as-svg__ink\"/><line x1=\"136\" y1=\"90\" x2=\"152\" y2=\"90\" class=\"as-svg__ink\" stroke-width=\"5\"/><line x1=\"294\" y1=\"90\" x2=\"310\" y2=\"90\" class=\"as-svg__ink\" stroke-width=\"5\"/><circle cx=\"172\" cy=\"100\" r=\"7\" class=\"as-svg__soft\"/><circle cx=\"172\" cy=\"100\" r=\"7\" class=\"as-svg__ink\"/><circle cx=\"204\" cy=\"101\" r=\"7\" class=\"as-svg__soft\"/><circle cx=\"204\" cy=\"101\" r=\"7\" class=\"as-svg__ink\"/><circle cx=\"238\" cy=\"100\" r=\"7\" class=\"as-svg__soft\"/><circle cx=\"238\" cy=\"100\" r=\"7\" class=\"as-svg__ink\"/><circle cx=\"272\" cy=\"101\" r=\"7\" class=\"as-svg__soft\"/><circle cx=\"272\" cy=\"101\" r=\"7\" class=\"as-svg__ink\"/><text x=\"71\" y=\"170\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">angosta</text><text x=\"223\" y=\"170\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">ancha: hay espacio</text></svg>"
+    },
+    {
+      "id": "c8",
+      "tipo": "dato",
+      "texto": "El agua de los fideos también se rebalsa. El culpable es el almidón que sueltan, que forma una capa delgada sobre el agua.",
+      "fuenteIds": [
+        "conv-leche"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Los fideos sueltan almidón en el agua, que forma una capa, y entonces también se rebalsa</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><path d=\"M54 70 L174 70 L174 146 Q174 154 166 154 L62 154 Q54 154 54 146 Z\" class=\"as-svg__soft\"/><path d=\"M54 70 L174 70 L174 146 Q174 154 166 154 L62 154 Q54 154 54 146 Z\" class=\"as-svg__ink\"/><path d=\"M54 70.0 L174 70.0 L174 146 Q174 154 166 154 L62 154 Q54 154 54 146 Z\" class=\"as-svg__cool\"/><path d=\"M54 70.0 L174 70.0 L174 146 Q174 154 166 154 L62 154 Q54 154 54 146 Z\" class=\"as-svg__ink\"/><line x1=\"38\" y1=\"84\" x2=\"54\" y2=\"84\" class=\"as-svg__ink\" stroke-width=\"5\"/><line x1=\"174\" y1=\"84\" x2=\"190\" y2=\"84\" class=\"as-svg__ink\" stroke-width=\"5\"/><rect x=\"54\" y=\"64\" width=\"120\" height=\"10\" rx=\"3\" class=\"as-svg__sun\"/><rect x=\"54\" y=\"64\" width=\"120\" height=\"10\" rx=\"3\" class=\"as-svg__ink\"/><circle cx=\"60\" cy=\"58\" r=\"10\" class=\"as-svg__soft\"/><circle cx=\"60\" cy=\"58\" r=\"10\" class=\"as-svg__ink\"/><circle cx=\"80\" cy=\"52\" r=\"10\" class=\"as-svg__soft\"/><circle cx=\"80\" cy=\"52\" r=\"10\" class=\"as-svg__ink\"/><circle cx=\"102\" cy=\"50\" r=\"10\" class=\"as-svg__soft\"/><circle cx=\"102\" cy=\"50\" r=\"10\" class=\"as-svg__ink\"/><circle cx=\"124\" cy=\"51\" r=\"10\" class=\"as-svg__soft\"/><circle cx=\"124\" cy=\"51\" r=\"10\" class=\"as-svg__ink\"/><circle cx=\"146\" cy=\"54\" r=\"10\" class=\"as-svg__soft\"/><circle cx=\"146\" cy=\"54\" r=\"10\" class=\"as-svg__ink\"/><circle cx=\"168\" cy=\"58\" r=\"10\" class=\"as-svg__soft\"/><circle cx=\"168\" cy=\"58\" r=\"10\" class=\"as-svg__ink\"/><path d=\"M70 92 q10 12 0 24 t0 24\" class=\"as-svg__warmline\"/><path d=\"M94 92 q10 12 0 24 t0 24\" class=\"as-svg__warmline\"/><path d=\"M118 92 q10 12 0 24 t0 24\" class=\"as-svg__warmline\"/><path d=\"M142 92 q10 12 0 24 t0 24\" class=\"as-svg__warmline\"/><text x=\"250\" y=\"72\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">capa de</text><text x=\"250\" y=\"92\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">almidón</text><text x=\"114\" y=\"180\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">fideos</text></svg>"
+    }
+  ],
+  "resumen": {
+    "titulo": "La leche que se rebalsa",
+    "puntos": [
+      "En la leche, las proteínas hacen que las burbujas de vapor duren y formen espuma.",
+      "Además se forma una nata que no deja escapar el vapor, y la espuma sube.",
+      "Lo más seguro para evitarlo es usar una olla grande y ancha."
+    ]
+  },
+  "fuentes": [
+    {
+      "id": "conv-leche",
+      "entidad": "The Conversation, en Techno-Science",
+      "titulo": "Why does milk always boil over but water never does?",
+      "url": "https://www.techno-science.net/en/news/why-does-milk-always-boil-over-but-water-never-does-N25631.html",
+      "ubicacion": "Texto completo",
+      "afirmaciones": [
+        "Más del 90 % de la leche es agua; el resto son diversas sustancias, algunas de las cuales le dan capacidad de formar espuma",
+        "El agua sola también hace burbujas; para que haya espuma, las burbujas deben ser estables",
+        "Las proteínas se reúnen alrededor de las burbujas de vapor",
+        "También coagulan y forman una capa en la superficie, que los glóbulos de grasa engruesan; esa capa impide que las burbujas revienten y suelten su gas",
+        "Un hervor moderado basta; conviene una olla con bastante espacio",
+        "El agua de los fideos se rebalsa por el almidón, que forma una capa delgada en la superficie"
+      ],
+      "respalda": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5",
+        "c7",
+        "c8"
+      ],
+      "consultadaEl": "2026-12-16"
+    },
+    {
+      "id": "uiuc-leche",
+      "entidad": "University of Illinois, Physics Van",
+      "titulo": "Why cry Over Spilt Milk",
+      "url": "https://van.physics.illinois.edu/ask/listing/12799",
+      "ubicacion": "Respuesta",
+      "afirmaciones": [
+        "La leche tiene azúcar, proteína y a veces grasa",
+        "Es mucho más probable que la leche se rebalse que el agua",
+        "En su superficie se forma una especie de nata pegajosa"
+      ],
+      "respalda": [
+        "c1",
+        "c2",
+        "c5"
+      ],
+      "consultadaEl": "2026-12-16"
+    },
+    {
+      "id": "atk-leche",
+      "entidad": "America's Test Kitchen",
+      "titulo": "Preventing Dairy from Boiling Over",
+      "url": "https://www.americastestkitchen.com/how_tos/5727-preventing-dairy-from-boiling-over",
+      "ubicacion": "Texto completo",
+      "afirmaciones": [
+        "Las proteínas de la leche estabilizan las burbujas y evitan que revienten",
+        "La única solución segura fue usar una olla más grande; poner una cuchara o untar el borde con mantequilla solo retrasó el rebalse",
+        "En una olla angosta las burbujas quedan apretadas, con poco espacio para expandirse"
+      ],
+      "respalda": [
+        "c3",
+        "c6",
+        "c7"
+      ],
+      "consultadaEl": "2026-12-16"
+    }
+  ],
+  "controlEditorial": {
+    "estado": "borrador",
+    "revisadoPor": null,
+    "fechaRevision": null
+  }
+}

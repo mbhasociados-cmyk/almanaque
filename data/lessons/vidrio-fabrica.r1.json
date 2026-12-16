@@ -1,0 +1,238 @@
+{
+  "schemaVersion": "2.0",
+  "id": "vidrio-fabrica",
+  "revision": 1,
+  "idioma": "es-CL",
+  "disciplina": "Química cotidiana",
+  "familia": "quimica",
+  "titulo": "¿Cómo se fabrica el vidrio?",
+  "subtitulo": "Arena, mucho calor y un enfriamiento lento.",
+  "minutosEstimados": 5,
+  "tarjetas": [
+    {
+      "id": "c1",
+      "tipo": "portada",
+      "titulo": "¿Cómo se fabrica el vidrio?",
+      "texto": "Cuesta creerlo, pero la ventana de tu casa comenzó siendo arena. ¿Cómo se vuelve vidrio?",
+      "fuenteIds": [
+        "corning-vidrio",
+        "ets-vidrio"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Un montón de arena y una botella de vidrio</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"vidrio-fabrica-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><path d=\"M24.0 150 Q64.0 73.0 84 80 Q104.0 73.0 144.0 150 Z\" class=\"as-svg__warm\"/><path d=\"M24.0 150 Q64.0 73.0 84 80 Q104.0 73.0 144.0 150 Z\" class=\"as-svg__ink\"/><circle cx=\"60\" cy=\"138\" r=\"2\" class=\"as-svg__label\"/><circle cx=\"71\" cy=\"129\" r=\"2\" class=\"as-svg__label\"/><circle cx=\"82\" cy=\"120\" r=\"2\" class=\"as-svg__label\"/><circle cx=\"93\" cy=\"138\" r=\"2\" class=\"as-svg__label\"/><circle cx=\"104\" cy=\"129\" r=\"2\" class=\"as-svg__label\"/><line x1=\"154\" y1=\"110\" x2=\"200\" y2=\"110\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"3\" marker-end=\"url(#vidrio-fabrica-ah)\"/><path d=\"M243 54 L257 54 L257 78 Q270 88 270 104 L270 150 L230 150 L230 104 Q230 88 243 78 Z\" class=\"as-svg__cool\"/><path d=\"M243 54 L257 54 L257 78 Q270 88 270 104 L270 150 L230 150 L230 104 Q230 88 243 78 Z\" class=\"as-svg__ink\"/><text x=\"84\" y=\"176\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">arena</text><text x=\"250\" y=\"176\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">vidrio</text></svg>"
+    },
+    {
+      "id": "c2",
+      "tipo": "idea",
+      "titulo": "Arena derretida",
+      "texto": "Los granos de arena están hechos de sílice. Para derretirlos hay que calentarlos a unos 1.700 °C. Al enfriarse, la sílice derretida se vuelve vidrio.",
+      "fuenteIds": [
+        "corning-vidrio",
+        "pilk-vidrio"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Arena calentada hasta unos 1.700 grados se derrite</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><rect x=\"90\" y=\"60\" width=\"140\" height=\"70\" rx=\"10\" class=\"as-svg__soft\"/><rect x=\"90\" y=\"60\" width=\"140\" height=\"70\" rx=\"10\" class=\"as-svg__ink\"/><path d=\"M96 90 Q130 82 160 90 T224 90 L224 124 L96 124 Z\" class=\"as-svg__warm\"/><path d=\"M96 90 Q130 82 160 90 T224 90 L224 124 L96 124 Z\" class=\"as-svg__ink\"/><g transform=\"translate(120,172) scale(1.0)\"><path d=\"M0 0 C-16 -6 -12 -22 -2 -34 C0 -24 14 -18 10 -6 Q7 0 0 0 Z\" class=\"as-svg__sun\"/><path d=\"M0 0 C-16 -6 -12 -22 -2 -34 C0 -24 14 -18 10 -6 Q7 0 0 0 Z\" class=\"as-svg__ink\"/></g><g transform=\"translate(160,172) scale(1.0)\"><path d=\"M0 0 C-16 -6 -12 -22 -2 -34 C0 -24 14 -18 10 -6 Q7 0 0 0 Z\" class=\"as-svg__sun\"/><path d=\"M0 0 C-16 -6 -12 -22 -2 -34 C0 -24 14 -18 10 -6 Q7 0 0 0 Z\" class=\"as-svg__ink\"/></g><g transform=\"translate(200,172) scale(1.0)\"><path d=\"M0 0 C-16 -6 -12 -22 -2 -34 C0 -24 14 -18 10 -6 Q7 0 0 0 Z\" class=\"as-svg__sun\"/><path d=\"M0 0 C-16 -6 -12 -22 -2 -34 C0 -24 14 -18 10 -6 Q7 0 0 0 Z\" class=\"as-svg__ink\"/></g><text x=\"160\" y=\"40\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"18\">unos 1.700 °C</text><text x=\"160\" y=\"114\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">arena derretida</text></svg>"
+    },
+    {
+      "id": "c3",
+      "tipo": "idea",
+      "titulo": "Dos ayudantes",
+      "texto": "A la arena se le agrega ceniza de soda, que permite derretirla con menos calor. Pero así el vidrio se disolvería en agua, y por eso se suma caliza, que lo hace resistente.",
+      "fuenteIds": [
+        "corning-vidrio",
+        "ets-vidrio"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Los tres ingredientes: arena, ceniza de soda y caliza</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><path d=\"M20.0 120 Q48.0 60.599999999999994 62 66 Q76.0 60.599999999999994 104.0 120 Z\" class=\"as-svg__warm\"/><path d=\"M20.0 120 Q48.0 60.599999999999994 62 66 Q76.0 60.599999999999994 104.0 120 Z\" class=\"as-svg__ink\"/><path d=\"M118.0 120 Q146.0 60.599999999999994 160 66 Q174.0 60.599999999999994 202.0 120 Z\" class=\"as-svg__soft\"/><path d=\"M118.0 120 Q146.0 60.599999999999994 160 66 Q174.0 60.599999999999994 202.0 120 Z\" class=\"as-svg__ink\"/><path d=\"M216.0 120 Q244.0 60.599999999999994 258 66 Q272.0 60.599999999999994 300.0 120 Z\" class=\"as-svg__fill\"/><path d=\"M216.0 120 Q244.0 60.599999999999994 258 66 Q272.0 60.599999999999994 300.0 120 Z\" class=\"as-svg__ink\"/><text x=\"62\" y=\"144\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">arena</text><text x=\"160\" y=\"144\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">soda</text><text x=\"258\" y=\"144\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">caliza</text><text x=\"160\" y=\"170\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">se derrite con</text><text x=\"160\" y=\"188\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">menos calor</text><text x=\"258\" y=\"170\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">más</text><text x=\"258\" y=\"188\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">resistente</text><text x=\"160\" y=\"40\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">la mezcla</text></svg>"
+    },
+    {
+      "id": "c4",
+      "tipo": "pregunta",
+      "pregunta": "Para hacer ventanas, el vidrio derretido debe quedar muy plano. ¿Sobre qué se vierte?",
+      "correctaId": "a",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Sobre un baño de estaño derretido",
+          "retro": "¡Exacto! El vidrio flota sobre el metal líquido y forma una lámina."
+        },
+        {
+          "id": "b",
+          "texto": "Sobre una mesa de madera",
+          "retro": "No: está a unos 1.000 °C. Se vierte sobre un baño de estaño derretido."
+        },
+        {
+          "id": "c",
+          "texto": "Sobre una piscina de agua fría",
+          "retro": "No: se vierte sobre un baño de estaño derretido, donde flota y forma una lámina."
+        }
+      ],
+      "fuenteIds": [
+        "pilk-vidrio",
+        "ieee-vidrio"
+      ]
+    },
+    {
+      "id": "c5",
+      "tipo": "idea",
+      "titulo": "Vidrio que flota",
+      "texto": "El vidrio derretido flota sobre el estaño y avanza como una cinta plana. Según la velocidad con que se tira de ella, queda más gruesa o más delgada.",
+      "fuenteIds": [
+        "pilk-vidrio"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>El vidrio derretido flota sobre estaño derretido y se extiende en una lámina plana</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"vidrio-fabrica-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><rect x=\"30\" y=\"110\" width=\"260\" height=\"50\" rx=\"4\" class=\"as-svg__cool\"/><rect x=\"30\" y=\"110\" width=\"260\" height=\"50\" rx=\"4\" class=\"as-svg__ink\"/><rect x=\"44\" y=\"96\" width=\"232\" height=\"14\" rx=\"3\" class=\"as-svg__sun\"/><rect x=\"44\" y=\"96\" width=\"232\" height=\"14\" rx=\"3\" class=\"as-svg__ink\"/><path d=\"M26 40 L70 40 L64 70 L60 94 L50 94 L46 70 Z\" class=\"as-svg__sun\"/><path d=\"M26 40 L70 40 L64 70 L60 94 L50 94 L46 70 Z\" class=\"as-svg__ink\"/><line x1=\"190\" y1=\"84\" x2=\"266\" y2=\"84\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"2.5\" marker-end=\"url(#vidrio-fabrica-ah)\"/><text x=\"160\" y=\"64\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">vidrio: lámina plana</text><text x=\"160\" y=\"141\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">estaño derretido</text></svg>"
+    },
+    {
+      "id": "c6",
+      "tipo": "pregunta",
+      "pregunta": "Después de darle forma, ¿cómo conviene enfriar el vidrio para que no se quiebre?",
+      "correctaId": "c",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "De golpe, con agua helada",
+          "retro": "No: se enfría de a poco y con control, para que las tensiones no lo rompan."
+        },
+        {
+          "id": "b",
+          "texto": "Da lo mismo cómo se enfríe",
+          "retro": "No da lo mismo: si no se controla el enfriamiento, el vidrio se puede romper."
+        },
+        {
+          "id": "c",
+          "texto": "De a poco y con control",
+          "retro": "¡Correcto! Ese enfriamiento controlado se llama recocido."
+        }
+      ],
+      "fuenteIds": [
+        "pilk-vidrio",
+        "ieee-vidrio",
+        "cmog-vidrio"
+      ]
+    },
+    {
+      "id": "c7",
+      "tipo": "revelar",
+      "titulo": "La paciencia del vidrio",
+      "texto": "¿Por qué hay que enfriarlo lentamente?",
+      "revelado": "Porque al enfriarse se forman tensiones dentro del vidrio, que podrían romperlo. Por eso la lámina recorre un horno largo donde su temperatura baja de a poco.",
+      "fuenteIds": [
+        "pilk-vidrio",
+        "ieee-vidrio"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Enfriado de golpe el vidrio se puede romper; enfriado lentamente queda entero</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><rect x=\"34\" y=\"44\" width=\"100\" height=\"90\" rx=\"4\" class=\"as-svg__cool\"/><rect x=\"34\" y=\"44\" width=\"100\" height=\"90\" rx=\"4\" class=\"as-svg__ink\"/><path d=\"M84 44 L76 70 L92 84 L80 108 L88 134 M76 70 L44 84 M92 84 L130 70\" class=\"as-svg__ink\" stroke-width=\"2.5\"/><rect x=\"186\" y=\"44\" width=\"100\" height=\"90\" rx=\"4\" class=\"as-svg__cool\"/><rect x=\"186\" y=\"44\" width=\"100\" height=\"90\" rx=\"4\" class=\"as-svg__ink\"/><path d=\"M218 90 L230 102.6 L254 75.6\" class=\"as-svg__ink\" stroke-width=\"3\"/><text x=\"84\" y=\"160\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">muy rápido</text><text x=\"236\" y=\"160\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">lento, con control</text></svg>"
+    },
+    {
+      "id": "c8",
+      "tipo": "dato",
+      "texto": "El vidrio roto también es un ingrediente: se vuelve a derretir junto con la arena. El vidrio se puede reciclar una y otra vez.",
+      "fuenteIds": [
+        "ets-vidrio",
+        "pilk-vidrio"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Vidrio roto que vuelve al horno para hacer vidrio nuevo</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"vidrio-fabrica-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><path d=\"M30 120 L50 84 L62 120 Z\" class=\"as-svg__cool\"/><path d=\"M30 120 L50 84 L62 120 Z\" class=\"as-svg__ink\"/><path d=\"M58 124 L80 78 L96 124 Z\" class=\"as-svg__cool\"/><path d=\"M58 124 L80 78 L96 124 Z\" class=\"as-svg__ink\"/><path d=\"M40 136 L72 128 L92 140 Z\" class=\"as-svg__cool\"/><path d=\"M40 136 L72 128 L92 140 Z\" class=\"as-svg__ink\"/><line x1=\"108\" y1=\"106\" x2=\"136\" y2=\"106\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"3\" marker-end=\"url(#vidrio-fabrica-ah)\"/><rect x=\"146\" y=\"70\" width=\"62\" height=\"70\" rx=\"6\" class=\"as-svg__warm\"/><rect x=\"146\" y=\"70\" width=\"62\" height=\"70\" rx=\"6\" class=\"as-svg__ink\"/><g transform=\"translate(177,130) scale(1.1)\"><path d=\"M0 0 C-16 -6 -12 -22 -2 -34 C0 -24 14 -18 10 -6 Q7 0 0 0 Z\" class=\"as-svg__sun\"/><path d=\"M0 0 C-16 -6 -12 -22 -2 -34 C0 -24 14 -18 10 -6 Q7 0 0 0 Z\" class=\"as-svg__ink\"/></g><line x1=\"216\" y1=\"106\" x2=\"240\" y2=\"106\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"3\" marker-end=\"url(#vidrio-fabrica-ah)\"/><path d=\"M265 48 L279 48 L279 72 Q292 82 292 98 L292 144 L252 144 L252 98 Q252 82 265 72 Z\" class=\"as-svg__cool\"/><path d=\"M265 48 L279 48 L279 72 Q292 82 292 98 L292 144 L252 144 L252 98 Q252 82 265 72 Z\" class=\"as-svg__ink\"/><text x=\"64\" y=\"166\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">vidrio roto</text><text x=\"177\" y=\"166\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">horno</text><text x=\"272\" y=\"166\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">nuevo</text></svg>"
+    }
+  ],
+  "resumen": {
+    "titulo": "Cómo se hace el vidrio",
+    "puntos": [
+      "El vidrio más común se hace derritiendo arena con ceniza de soda y caliza.",
+      "Las láminas para ventanas se forman haciendo flotar el vidrio sobre estaño derretido.",
+      "Se enfría de a poco para que las tensiones no lo rompan."
+    ]
+  },
+  "fuentes": [
+    {
+      "id": "corning-vidrio",
+      "entidad": "Corning",
+      "titulo": "How Glass is Made",
+      "url": "https://www.corning.com/worldwide/en/innovation/materials-science/glass/how-glass-made.html",
+      "ubicacion": "Texto principal",
+      "afirmaciones": [
+        "La arena debe calentarse a unos 1.700 °C para derretirse; sus granos son de dióxido de silicio, o sílice",
+        "La sílice derretida, al enfriarse, se vuelve un sólido amorfo",
+        "La soda baja el punto de fusión, pero deja el vidrio propenso a disolverse en líquidos",
+        "La caliza se agrega como estabilizador para corregirlo"
+      ],
+      "respalda": [
+        "c1",
+        "c2",
+        "c3"
+      ],
+      "consultadaEl": "2026-12-16"
+    },
+    {
+      "id": "pilk-vidrio",
+      "entidad": "Pilkington",
+      "titulo": "How we make glass",
+      "url": "https://www.pilkington.com/en-gb/united-kingdom/knowledge-hub-selection/architectural-and-technical-glass-knowledge-hub/learn-about-glass-technology/chemistry-of-glass",
+      "ubicacion": "Secciones sobre materias primas y proceso de flotado",
+      "afirmaciones": [
+        "La sílice se funde en torno a los 1.700 °C",
+        "Entre las materias primas hay vidrio roto (cullet)",
+        "El vidrio derretido, a unos 1.000 °C, se vierte sobre un baño poco profundo de estaño derretido; el grosor depende de la velocidad con que se retira la cinta",
+        "El recocido es un enfriamiento controlado: las tensiones del enfriamiento romperían el vidrio; la cinta pasa por un horno largo"
+      ],
+      "respalda": [
+        "c2",
+        "c4",
+        "c5",
+        "c6",
+        "c7",
+        "c8"
+      ],
+      "consultadaEl": "2026-12-16"
+    },
+    {
+      "id": "ieee-vidrio",
+      "entidad": "IEEE Spectrum (Vaclav Smil)",
+      "titulo": "How Plate Glass Is Made",
+      "url": "https://spectrum.ieee.org/float-glass/how-plate-glass-is-made",
+      "ubicacion": "Descripción del proceso",
+      "afirmaciones": [
+        "El vidrio derretido se vierte sobre estaño derretido",
+        "Luego se enfría gradualmente en un largo contenedor, un recocido que evita que se agriete"
+      ],
+      "respalda": [
+        "c4",
+        "c6",
+        "c7"
+      ],
+      "consultadaEl": "2026-12-16"
+    },
+    {
+      "id": "cmog-vidrio",
+      "entidad": "Corning Museum of Glass",
+      "titulo": "What is glass?",
+      "url": "https://libanswers.cmog.org/faq/143719",
+      "ubicacion": "Respuesta completa",
+      "afirmaciones": [
+        "El vidrio debe enfriarse a la velocidad adecuada para que no se quiebre"
+      ],
+      "respalda": [
+        "c6"
+      ],
+      "consultadaEl": "2026-12-16"
+    },
+    {
+      "id": "ets-vidrio",
+      "entidad": "Explain that Stuff (Chris Woodford)",
+      "titulo": "What is glass? How is glass made?",
+      "url": "https://www.explainthatstuff.com/glass.html",
+      "ubicacion": "Secciones sobre fabricación y reciclaje",
+      "afirmaciones": [
+        "El vidrio se hace de arena; en la industria se mezcla con vidrio de desecho, ceniza de soda y caliza, y se calienta en un horno",
+        "La soda baja el punto de fusión; sin caliza, el vidrio se disolvería en agua",
+        "El vidrio se puede reciclar cualquier número de veces"
+      ],
+      "respalda": [
+        "c1",
+        "c3",
+        "c8"
+      ],
+      "consultadaEl": "2026-12-16"
+    }
+  ],
+  "controlEditorial": {
+    "estado": "borrador",
+    "revisadoPor": null,
+    "fechaRevision": null
+  }
+}

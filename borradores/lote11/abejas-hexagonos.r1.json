@@ -1,0 +1,223 @@
+{
+  "schemaVersion": "2.0",
+  "id": "abejas-hexagonos",
+  "revision": 1,
+  "idioma": "es-CL",
+  "disciplina": "Biología",
+  "familia": "biologia",
+  "titulo": "¿Por qué las abejas hacen panales hexagonales?",
+  "subtitulo": "La figura que ahorra más cera.",
+  "minutosEstimados": 5,
+  "tarjetas": [
+    {
+      "id": "c1",
+      "tipo": "portada",
+      "titulo": "¿Por qué las abejas hacen panales hexagonales?",
+      "texto": "Las celdas de un panal tienen seis lados y calzan perfecto unas con otras. ¿Qué ventaja tiene esa forma?",
+      "fuenteIds": [
+        "npr-abejas",
+        "ebsco-abejas"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Una abeja junto a un panal de celdas con seis lados</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><path d=\"M44 26 L64.8 38 L64.8 62 L44 74 L23.2 62 L23.2 38 Z\" class=\"as-svg__sun\"/><path d=\"M44 26 L64.8 38 L64.8 62 L44 74 L23.2 62 L23.2 38 Z\" class=\"as-svg__ink\"/><path d=\"M85.6 26 L106.4 38 L106.4 62 L85.6 74 L64.8 62 L64.8 38 Z\" class=\"as-svg__sun\"/><path d=\"M85.6 26 L106.4 38 L106.4 62 L85.6 74 L64.8 62 L64.8 38 Z\" class=\"as-svg__ink\"/><path d=\"M127.1 26 L147.9 38 L147.9 62 L127.1 74 L106.4 62 L106.4 38 Z\" class=\"as-svg__sun\"/><path d=\"M127.1 26 L147.9 38 L147.9 62 L127.1 74 L106.4 62 L106.4 38 Z\" class=\"as-svg__ink\"/><path d=\"M168.7 26 L189.5 38 L189.5 62 L168.7 74 L147.9 62 L147.9 38 Z\" class=\"as-svg__sun\"/><path d=\"M168.7 26 L189.5 38 L189.5 62 L168.7 74 L147.9 62 L147.9 38 Z\" class=\"as-svg__ink\"/><path d=\"M64.8 62 L85.6 74 L85.6 98 L64.8 110 L44 98 L44 74 Z\" class=\"as-svg__sun\"/><path d=\"M64.8 62 L85.6 74 L85.6 98 L64.8 110 L44 98 L44 74 Z\" class=\"as-svg__ink\"/><path d=\"M106.4 62 L127.1 74 L127.1 98 L106.4 110 L85.6 98 L85.6 74 Z\" class=\"as-svg__sun\"/><path d=\"M106.4 62 L127.1 74 L127.1 98 L106.4 110 L85.6 98 L85.6 74 Z\" class=\"as-svg__ink\"/><path d=\"M147.9 62 L168.7 74 L168.7 98 L147.9 110 L127.1 98 L127.1 74 Z\" class=\"as-svg__sun\"/><path d=\"M147.9 62 L168.7 74 L168.7 98 L147.9 110 L127.1 98 L127.1 74 Z\" class=\"as-svg__ink\"/><path d=\"M189.5 62 L210.3 74 L210.3 98 L189.5 110 L168.7 98 L168.7 74 Z\" class=\"as-svg__sun\"/><path d=\"M189.5 62 L210.3 74 L210.3 98 L189.5 110 L168.7 98 L168.7 74 Z\" class=\"as-svg__ink\"/><path d=\"M44 98 L64.8 110 L64.8 134 L44 146 L23.2 134 L23.2 110 Z\" class=\"as-svg__sun\"/><path d=\"M44 98 L64.8 110 L64.8 134 L44 146 L23.2 134 L23.2 110 Z\" class=\"as-svg__ink\"/><path d=\"M85.6 98 L106.4 110 L106.4 134 L85.6 146 L64.8 134 L64.8 110 Z\" class=\"as-svg__sun\"/><path d=\"M85.6 98 L106.4 110 L106.4 134 L85.6 146 L64.8 134 L64.8 110 Z\" class=\"as-svg__ink\"/><path d=\"M127.1 98 L147.9 110 L147.9 134 L127.1 146 L106.4 134 L106.4 110 Z\" class=\"as-svg__sun\"/><path d=\"M127.1 98 L147.9 110 L147.9 134 L127.1 146 L106.4 134 L106.4 110 Z\" class=\"as-svg__ink\"/><path d=\"M168.7 98 L189.5 110 L189.5 134 L168.7 146 L147.9 134 L147.9 110 Z\" class=\"as-svg__sun\"/><path d=\"M168.7 98 L189.5 110 L189.5 134 L168.7 146 L147.9 134 L147.9 110 Z\" class=\"as-svg__ink\"/><path d=\"M64.8 134 L85.6 146 L85.6 170 L64.8 182 L44 170 L44 146 Z\" class=\"as-svg__sun\"/><path d=\"M64.8 134 L85.6 146 L85.6 170 L64.8 182 L44 170 L44 146 Z\" class=\"as-svg__ink\"/><path d=\"M106.4 134 L127.1 146 L127.1 170 L106.4 182 L85.6 170 L85.6 146 Z\" class=\"as-svg__sun\"/><path d=\"M106.4 134 L127.1 146 L127.1 170 L106.4 182 L85.6 170 L85.6 146 Z\" class=\"as-svg__ink\"/><path d=\"M147.9 134 L168.7 146 L168.7 170 L147.9 182 L127.1 170 L127.1 146 Z\" class=\"as-svg__sun\"/><path d=\"M147.9 134 L168.7 146 L168.7 170 L147.9 182 L127.1 170 L127.1 146 Z\" class=\"as-svg__ink\"/><path d=\"M189.5 134 L210.3 146 L210.3 170 L189.5 182 L168.7 170 L168.7 146 Z\" class=\"as-svg__sun\"/><path d=\"M189.5 134 L210.3 146 L210.3 170 L189.5 182 L168.7 170 L168.7 146 Z\" class=\"as-svg__ink\"/><g transform=\"translate(262,80) scale(1.1)\"><ellipse cx=\"-6\" cy=\"-17\" rx=\"9\" ry=\"14\" class=\"as-svg__soft\"/><ellipse cx=\"-6\" cy=\"-17\" rx=\"9\" ry=\"14\" class=\"as-svg__ink\"/><ellipse cx=\"10\" cy=\"-17\" rx=\"9\" ry=\"14\" class=\"as-svg__soft\"/><ellipse cx=\"10\" cy=\"-17\" rx=\"9\" ry=\"14\" class=\"as-svg__ink\"/><ellipse cx=\"0\" cy=\"0\" rx=\"25\" ry=\"14\" class=\"as-svg__sun\"/><ellipse cx=\"0\" cy=\"0\" rx=\"25\" ry=\"14\" class=\"as-svg__ink\"/><line x1=\"-8\" y1=\"-13\" x2=\"-8\" y2=\"13\" class=\"as-svg__ink\" stroke-width=\"4\"/><line x1=\"4\" y1=\"-14\" x2=\"4\" y2=\"14\" class=\"as-svg__ink\" stroke-width=\"4\"/><circle cx=\"27\" cy=\"-2\" r=\"8\" class=\"as-svg__warm\"/><circle cx=\"27\" cy=\"-2\" r=\"8\" class=\"as-svg__ink\"/><line x1=\"31\" y1=\"-9\" x2=\"38\" y2=\"-18\" class=\"as-svg__ink\" /></g><text x=\"262\" y=\"136\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">celdas</text><text x=\"262\" y=\"158\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">de seis lados</text></svg>"
+    },
+    {
+      "id": "c2",
+      "tipo": "idea",
+      "titulo": "Solo tres figuras calzan",
+      "texto": "Entre las figuras con todos sus lados y ángulos iguales, solo tres cubren una superficie sin dejar huecos: el triángulo, el cuadrado y el hexágono.",
+      "fuenteIds": [
+        "npr-abejas",
+        "ebsco-abejas"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Triángulos, cuadrados y hexágonos: las tres figuras de lados iguales que cubren una superficie sin huecos</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><path d=\"M16 96.6 L36 62 L56 96.6 Z\" class=\"as-svg__warm\"/><path d=\"M16 96.6 L36 62 L56 96.6 Z\" class=\"as-svg__ink\"/><path d=\"M36 62 L76 62 L56 96.6 Z\" class=\"as-svg__soft\"/><path d=\"M36 62 L76 62 L56 96.6 Z\" class=\"as-svg__ink\"/><path d=\"M56 96.6 L76 62 L96 96.6 Z\" class=\"as-svg__warm\"/><path d=\"M56 96.6 L76 62 L96 96.6 Z\" class=\"as-svg__ink\"/><path d=\"M16 96.6 L56 96.6 L36 131.2 Z\" class=\"as-svg__soft\"/><path d=\"M16 96.6 L56 96.6 L36 131.2 Z\" class=\"as-svg__ink\"/><path d=\"M36 131.2 L56 96.6 L76 131.2 Z\" class=\"as-svg__warm\"/><path d=\"M36 131.2 L56 96.6 L76 131.2 Z\" class=\"as-svg__ink\"/><path d=\"M56 96.6 L96 96.6 L76 131.2 Z\" class=\"as-svg__soft\"/><path d=\"M56 96.6 L96 96.6 L76 131.2 Z\" class=\"as-svg__ink\"/><rect x=\"122\" y=\"58\" width=\"37\" height=\"37\" rx=\"0\" class=\"as-svg__soft\"/><rect x=\"122\" y=\"58\" width=\"37\" height=\"37\" rx=\"0\" class=\"as-svg__ink\"/><rect x=\"159\" y=\"58\" width=\"37\" height=\"37\" rx=\"0\" class=\"as-svg__warm\"/><rect x=\"159\" y=\"58\" width=\"37\" height=\"37\" rx=\"0\" class=\"as-svg__ink\"/><rect x=\"122\" y=\"95\" width=\"37\" height=\"37\" rx=\"0\" class=\"as-svg__warm\"/><rect x=\"122\" y=\"95\" width=\"37\" height=\"37\" rx=\"0\" class=\"as-svg__ink\"/><rect x=\"159\" y=\"95\" width=\"37\" height=\"37\" rx=\"0\" class=\"as-svg__soft\"/><rect x=\"159\" y=\"95\" width=\"37\" height=\"37\" rx=\"0\" class=\"as-svg__ink\"/><path d=\"M238 58 L255.3 68 L255.3 88 L238 98 L220.7 88 L220.7 68 Z\" class=\"as-svg__sun\"/><path d=\"M238 58 L255.3 68 L255.3 88 L238 98 L220.7 88 L220.7 68 Z\" class=\"as-svg__ink\"/><path d=\"M272.6 58 L290 68 L290 88 L272.6 98 L255.3 88 L255.3 68 Z\" class=\"as-svg__sun\"/><path d=\"M272.6 58 L290 68 L290 88 L272.6 98 L255.3 88 L255.3 68 Z\" class=\"as-svg__ink\"/><path d=\"M255.3 88 L272.6 98 L272.6 118 L255.3 128 L238 118 L238 98 Z\" class=\"as-svg__sun\"/><path d=\"M255.3 88 L272.6 98 L272.6 118 L255.3 128 L238 118 L238 98 Z\" class=\"as-svg__ink\"/><path d=\"M290 88 L307.3 98 L307.3 118 L290 128 L272.6 118 L272.6 98 Z\" class=\"as-svg__sun\"/><path d=\"M290 88 L307.3 98 L307.3 118 L290 128 L272.6 118 L272.6 98 Z\" class=\"as-svg__ink\"/><text x=\"56\" y=\"162\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">triángulos</text><text x=\"159\" y=\"162\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">cuadrados</text><text x=\"264\" y=\"162\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">hexágonos</text><text x=\"160\" y=\"34\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">sin huecos</text></svg>"
+    },
+    {
+      "id": "c3",
+      "tipo": "idea",
+      "titulo": "¿Y por qué no círculos?",
+      "texto": "Los círculos no calzan bien entre sí: quedan huecos. Rellenarlos exigiría gastar más cera.",
+      "fuenteIds": [
+        "ebsco-abejas",
+        "npr-abejas"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Los círculos dejan huecos entre ellos</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"abejas-hexagonos-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><rect x=\"50\" y=\"36\" width=\"48\" height=\"48\" rx=\"0\" class=\"as-svg__fill\"/><rect x=\"50\" y=\"36\" width=\"48\" height=\"48\" rx=\"0\" class=\"as-svg__ink\"/><rect x=\"50\" y=\"84\" width=\"48\" height=\"48\" rx=\"0\" class=\"as-svg__fill\"/><rect x=\"50\" y=\"84\" width=\"48\" height=\"48\" rx=\"0\" class=\"as-svg__ink\"/><rect x=\"98\" y=\"36\" width=\"48\" height=\"48\" rx=\"0\" class=\"as-svg__fill\"/><rect x=\"98\" y=\"36\" width=\"48\" height=\"48\" rx=\"0\" class=\"as-svg__ink\"/><rect x=\"98\" y=\"84\" width=\"48\" height=\"48\" rx=\"0\" class=\"as-svg__fill\"/><rect x=\"98\" y=\"84\" width=\"48\" height=\"48\" rx=\"0\" class=\"as-svg__ink\"/><rect x=\"146\" y=\"36\" width=\"48\" height=\"48\" rx=\"0\" class=\"as-svg__fill\"/><rect x=\"146\" y=\"36\" width=\"48\" height=\"48\" rx=\"0\" class=\"as-svg__ink\"/><rect x=\"146\" y=\"84\" width=\"48\" height=\"48\" rx=\"0\" class=\"as-svg__fill\"/><rect x=\"146\" y=\"84\" width=\"48\" height=\"48\" rx=\"0\" class=\"as-svg__ink\"/><circle cx=\"74\" cy=\"60\" r=\"24\" class=\"as-svg__sun\"/><circle cx=\"74\" cy=\"60\" r=\"24\" class=\"as-svg__ink\"/><circle cx=\"74\" cy=\"108\" r=\"24\" class=\"as-svg__sun\"/><circle cx=\"74\" cy=\"108\" r=\"24\" class=\"as-svg__ink\"/><circle cx=\"122\" cy=\"60\" r=\"24\" class=\"as-svg__sun\"/><circle cx=\"122\" cy=\"60\" r=\"24\" class=\"as-svg__ink\"/><circle cx=\"122\" cy=\"108\" r=\"24\" class=\"as-svg__sun\"/><circle cx=\"122\" cy=\"108\" r=\"24\" class=\"as-svg__ink\"/><circle cx=\"170\" cy=\"60\" r=\"24\" class=\"as-svg__sun\"/><circle cx=\"170\" cy=\"60\" r=\"24\" class=\"as-svg__ink\"/><circle cx=\"170\" cy=\"108\" r=\"24\" class=\"as-svg__sun\"/><circle cx=\"170\" cy=\"108\" r=\"24\" class=\"as-svg__ink\"/><line x1=\"230\" y1=\"84\" x2=\"146\" y2=\"84\" class=\"as-svg__ink\" stroke-width=\"2.5\"/><circle cx=\"146\" cy=\"84\" r=\"4\" class=\"as-svg__soft\"/><circle cx=\"146\" cy=\"84\" r=\"4\" class=\"as-svg__ink\"/><text x=\"264\" y=\"89\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">huecos</text><text x=\"160\" y=\"166\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">los círculos no calzan</text></svg>"
+    },
+    {
+      "id": "c4",
+      "tipo": "pregunta",
+      "pregunta": "Para guardar lo mismo, ¿qué figura necesita menos cera en sus paredes?",
+      "correctaId": "c",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "El triángulo",
+          "retro": "Al contrario: de las tres figuras que calzan, es la que más pared necesita. Gana el hexágono."
+        },
+        {
+          "id": "b",
+          "texto": "El cuadrado",
+          "retro": "Cerca, pero el hexágono necesita todavía menos pared."
+        },
+        {
+          "id": "c",
+          "texto": "El hexágono",
+          "retro": "¡Así es! Encierra el mismo espacio con menos pared, y por eso gasta menos cera."
+        }
+      ],
+      "fuenteIds": [
+        "ebsco-abejas",
+        "plus-abejas"
+      ]
+    },
+    {
+      "id": "c5",
+      "tipo": "idea",
+      "titulo": "Menos borde, menos cera",
+      "texto": "Si un triángulo, un cuadrado y un hexágono encierran la misma superficie, el hexágono es el que tiene menos borde. En un panal, ese borde es la pared de cera.",
+      "fuenteIds": [
+        "ebsco-abejas",
+        "plus-abejas"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Con la misma área, el hexágono tiene menos borde que el cuadrado y el triángulo</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><path d=\"M20 118 L58 52.2 L96 118 Z\" class=\"as-svg__soft\"/><path d=\"M20 118 L58 52.2 L96 118 Z\" class=\"as-svg__ink\"/><rect x=\"134\" y=\"64\" width=\"50\" height=\"50\" rx=\"0\" class=\"as-svg__warm\"/><rect x=\"134\" y=\"64\" width=\"50\" height=\"50\" rx=\"0\" class=\"as-svg__ink\"/><path d=\"M264 57 L290.8 72.5 L290.8 103.5 L264 119 L237.2 103.5 L237.2 72.5 Z\" class=\"as-svg__sun\"/><path d=\"M264 57 L290.8 72.5 L290.8 103.5 L264 119 L237.2 103.5 L237.2 72.5 Z\" class=\"as-svg__ink\"/><text x=\"58\" y=\"146\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">más borde</text><text x=\"264\" y=\"146\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">menos borde</text><text x=\"160\" y=\"34\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">misma área</text><text x=\"160\" y=\"178\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">menos borde, menos cera</text></svg>"
+    },
+    {
+      "id": "c6",
+      "tipo": "pregunta",
+      "pregunta": "¿Por qué importa tanto ahorrar cera?",
+      "correctaId": "a",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Porque hacerla les cuesta mucha miel",
+          "retro": "¡Exacto! Se calcula que consumen entre 6 y 8 kilos de miel por cada kilo de cera."
+        },
+        {
+          "id": "b",
+          "texto": "Porque la cera pesa más que la miel",
+          "retro": "No es por el peso: producir cera les cuesta mucha miel, entre 6 y 8 kilos por cada kilo de cera."
+        },
+        {
+          "id": "c",
+          "texto": "Porque la cera se acaba en invierno",
+          "retro": "No: es porque producirla les cuesta mucha miel, entre 6 y 8 kilos por cada kilo de cera."
+        }
+      ],
+      "fuenteIds": [
+        "npr-abejas",
+        "plus-abejas"
+      ]
+    },
+    {
+      "id": "c7",
+      "tipo": "revelar",
+      "titulo": "Un problema muy antiguo",
+      "texto": "Hacia el año 300, el matemático griego Pappus ya escribía sobre esta ventaja del panal. ¿Cuándo se demostró del todo?",
+      "revelado": "Recién en 1999. Ese año, el matemático Thomas Hales entregó una demostración general.",
+      "fuenteIds": [
+        "plus-abejas",
+        "npr-abejas"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>El matemático griego Pappus escribió sobre el tema hacia el año 300 y Thomas Hales lo demostró en 1999</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"abejas-hexagonos-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><path d=\"M26 50 Q18 50 18 60 L18 122 L106 122 L106 60 Q106 50 98 50 Z\" class=\"as-svg__warm\"/><path d=\"M26 50 Q18 50 18 60 L18 122 L106 122 L106 60 Q106 50 98 50 Z\" class=\"as-svg__ink\"/><path d=\"M62 66 L81.1 77 L81.1 99 L62 110 L42.9 99 L42.9 77 Z\" class=\"as-svg__sun\"/><path d=\"M62 66 L81.1 77 L81.1 99 L62 110 L42.9 99 L42.9 77 Z\" class=\"as-svg__ink\"/><rect x=\"214\" y=\"50\" width=\"88\" height=\"72\" rx=\"4\" class=\"as-svg__soft\"/><rect x=\"214\" y=\"50\" width=\"88\" height=\"72\" rx=\"4\" class=\"as-svg__ink\"/><path d=\"M258 64 L277.1 75 L277.1 97 L258 108 L238.9 97 L238.9 75 Z\" class=\"as-svg__fill\"/><path d=\"M258 64 L277.1 75 L277.1 97 L258 108 L238.9 97 L238.9 75 Z\" class=\"as-svg__ink\"/><line x1=\"118\" y1=\"88\" x2=\"202\" y2=\"88\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"3\" marker-end=\"url(#abejas-hexagonos-ah)\"/><text x=\"62\" y=\"148\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">año 300</text><text x=\"62\" y=\"170\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">Pappus</text><text x=\"258\" y=\"148\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">1999</text><text x=\"258\" y=\"170\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">Hales</text></svg>"
+    },
+    {
+      "id": "c8",
+      "tipo": "dato",
+      "texto": "Según un grupo de científicos, las abejas parten haciendo celdas redondas. El calor de sus cuerpos ablanda la cera, y la tensión la estira hasta formar hexágonos.",
+      "fuenteIds": [
+        "nova-abejas"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Celdas redondas hechas por las abejas que se vuelven hexágonos al tensarse la cera tibia</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"abejas-hexagonos-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><circle cx=\"44\" cy=\"62\" r=\"17\" class=\"as-svg__sun\"/><circle cx=\"44\" cy=\"62\" r=\"17\" class=\"as-svg__ink\"/><circle cx=\"78\" cy=\"62\" r=\"17\" class=\"as-svg__sun\"/><circle cx=\"78\" cy=\"62\" r=\"17\" class=\"as-svg__ink\"/><circle cx=\"61\" cy=\"92\" r=\"17\" class=\"as-svg__sun\"/><circle cx=\"61\" cy=\"92\" r=\"17\" class=\"as-svg__ink\"/><circle cx=\"95\" cy=\"92\" r=\"17\" class=\"as-svg__sun\"/><circle cx=\"95\" cy=\"92\" r=\"17\" class=\"as-svg__ink\"/><circle cx=\"44\" cy=\"122\" r=\"17\" class=\"as-svg__sun\"/><circle cx=\"44\" cy=\"122\" r=\"17\" class=\"as-svg__ink\"/><circle cx=\"78\" cy=\"122\" r=\"17\" class=\"as-svg__sun\"/><circle cx=\"78\" cy=\"122\" r=\"17\" class=\"as-svg__ink\"/><line x1=\"132\" y1=\"92\" x2=\"184\" y2=\"92\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"3\" marker-end=\"url(#abejas-hexagonos-ah)\"/><text x=\"158\" y=\"78\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">calor</text><path d=\"M218 38 L235.3 48 L235.3 68 L218 78 L200.7 68 L200.7 48 Z\" class=\"as-svg__sun\"/><path d=\"M218 38 L235.3 48 L235.3 68 L218 78 L200.7 68 L200.7 48 Z\" class=\"as-svg__ink\"/><path d=\"M252.6 38 L270 48 L270 68 L252.6 78 L235.3 68 L235.3 48 Z\" class=\"as-svg__sun\"/><path d=\"M252.6 38 L270 48 L270 68 L252.6 78 L235.3 68 L235.3 48 Z\" class=\"as-svg__ink\"/><path d=\"M235.3 68 L252.6 78 L252.6 98 L235.3 108 L218 98 L218 78 Z\" class=\"as-svg__sun\"/><path d=\"M235.3 68 L252.6 78 L252.6 98 L235.3 108 L218 98 L218 78 Z\" class=\"as-svg__ink\"/><path d=\"M270 68 L287.3 78 L287.3 98 L270 108 L252.6 98 L252.6 78 Z\" class=\"as-svg__sun\"/><path d=\"M270 68 L287.3 78 L287.3 98 L270 108 L252.6 98 L252.6 78 Z\" class=\"as-svg__ink\"/><path d=\"M218 98 L235.3 108 L235.3 128 L218 138 L200.7 128 L200.7 108 Z\" class=\"as-svg__sun\"/><path d=\"M218 98 L235.3 108 L235.3 128 L218 138 L200.7 128 L200.7 108 Z\" class=\"as-svg__ink\"/><path d=\"M252.6 98 L270 108 L270 128 L252.6 138 L235.3 128 L235.3 108 Z\" class=\"as-svg__sun\"/><path d=\"M252.6 98 L270 108 L270 128 L252.6 138 L235.3 128 L235.3 108 Z\" class=\"as-svg__ink\"/><text x=\"70\" y=\"162\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">redondas</text><text x=\"240\" y=\"162\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">hexágonos</text><text x=\"160\" y=\"188\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">una idea de científicos</text></svg>"
+    }
+  ],
+  "resumen": {
+    "titulo": "Los hexágonos del panal",
+    "puntos": [
+      "Solo el triángulo, el cuadrado y el hexágono de lados iguales calzan sin dejar huecos.",
+      "De los tres, el hexágono encierra el mismo espacio con menos pared, así que gasta menos cera.",
+      "Ahorrar cera importa, porque producirla les cuesta a las abejas mucha miel."
+    ]
+  },
+  "fuentes": [
+    {
+      "id": "npr-abejas",
+      "entidad": "NPR (Krulwich Wonders)",
+      "titulo": "What Is It About Bees And Hexagons?",
+      "url": "https://www.npr.org/sections/krulwich/2013/05/13/183704091/what-is-it-about-bees-and-hexagons",
+      "ubicacion": "Texto completo",
+      "afirmaciones": [
+        "Las abejas siempre eligen hexágonos",
+        "Solo tres figuras de lados iguales calzan sobre una superficie plana sin dejar huecos: triángulos equiláteros, cuadrados y hexágonos",
+        "Las celdas redondas dejarían huecos que exigirían cera adicional",
+        "Una abeja debe consumir unas ocho onzas de miel para producir una onza de cera",
+        "En 1999, Hales presentó una demostración matemática"
+      ],
+      "respalda": [
+        "c1",
+        "c2",
+        "c3",
+        "c6",
+        "c7"
+      ],
+      "consultadaEl": "2026-12-16"
+    },
+    {
+      "id": "ebsco-abejas",
+      "entidad": "EBSCO Research Starters (Matt Boelkins)",
+      "titulo": "Mathematical aspects of bees",
+      "url": "https://www.ebsco.com/research-starters/zoology/mathematical-aspects-bees",
+      "ubicacion": "Texto completo",
+      "afirmaciones": [
+        "Triángulos equiláteros, cuadrados y hexágonos regulares pueden cubrir el plano",
+        "Las celdas circulares no calzan bien porque quedan espacios entre ellas",
+        "Un hexágono regular de área uno usa menos perímetro (cera) que un cuadrado o un triángulo equilátero: algo más de 3,72 frente a 4 y cerca de 4,56"
+      ],
+      "respalda": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5"
+      ],
+      "consultadaEl": "2026-12-16"
+    },
+    {
+      "id": "plus-abejas",
+      "entidad": "Plus Maths, University of Cambridge",
+      "titulo": "The sagacity of bees",
+      "url": "https://plus.maths.org/content/plus-advent-calendar-door-24-sagacity-bees",
+      "ubicacion": "Texto completo",
+      "afirmaciones": [
+        "Las paredes entre celdas son de cera, que es costosa de producir: para una libra de cera deben consumir unas seis libras de miel",
+        "El panal hexagonal tiene el menor perímetro entre las divisiones del plano en celdas de igual área",
+        "Pappus de Alejandría escribió sobre ello hacia el año 300; Thomas Hales dio una demostración general en 1999"
+      ],
+      "respalda": [
+        "c4",
+        "c5",
+        "c6",
+        "c7"
+      ],
+      "consultadaEl": "2026-12-16"
+    },
+    {
+      "id": "nova-abejas",
+      "entidad": "PBS NOVA",
+      "titulo": "Honeycombs' Hexagons: A Product of Simple Physics",
+      "url": "https://www.pbs.org/wgbh/nova/article/honeycombs-hexagons-a-product-of-simple-physics",
+      "ubicacion": "Texto completo",
+      "afirmaciones": [
+        "Bhushan Karihaloo, de la Universidad de Cardiff, y sus colegas plantean que las abejas hacen celdas circulares",
+        "La cera, ablandada por el calor de los cuerpos de las abejas, es estirada por la tensión superficial hasta formar celdas hexagonales"
+      ],
+      "respalda": [
+        "c8"
+      ],
+      "consultadaEl": "2026-12-16"
+    }
+  ],
+  "controlEditorial": {
+    "estado": "borrador",
+    "revisadoPor": null,
+    "fechaRevision": null
+  }
+}

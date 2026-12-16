@@ -1,0 +1,200 @@
+{
+  "schemaVersion": "2.0",
+  "id": "gatos-oscuridad",
+  "revision": 1,
+  "idioma": "es-CL",
+  "disciplina": "Biología",
+  "familia": "biologia",
+  "titulo": "¿Por qué los gatos ven en la oscuridad?",
+  "subtitulo": "Sus ojos aprovechan la luz dos veces.",
+  "minutosEstimados": 5,
+  "tarjetas": [
+    {
+      "id": "c1",
+      "tipo": "portada",
+      "titulo": "¿Por qué los gatos ven en la oscuridad?",
+      "texto": "Un gato puede ver con mucha menos luz que una persona. ¿Qué tienen de especial sus ojos?",
+      "fuenteIds": [
+        "utk-gatos"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Un gato de noche, con los ojos bien abiertos</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><g transform=\"translate(110,110) scale(1.15)\"><path d=\"M-50 -20 L-46 -66 L-18 -46 Q0 -50 18 -46 L46 -66 L50 -20 Q54 40 0 48 Q-54 40 -50 -20 Z\" class=\"as-svg__warm\"/><path d=\"M-50 -20 L-46 -66 L-18 -46 Q0 -50 18 -46 L46 -66 L50 -20 Q54 40 0 48 Q-54 40 -50 -20 Z\" class=\"as-svg__ink\"/><circle cx=\"-22\" cy=\"-6\" r=\"15\" class=\"as-svg__sun\"/><circle cx=\"-22\" cy=\"-6\" r=\"15\" class=\"as-svg__ink\"/><ellipse cx=\"-22\" cy=\"-6\" rx=\"5.3999999999999995\" ry=\"9\" class=\"as-svg__label\"/><circle cx=\"22\" cy=\"-6\" r=\"15\" class=\"as-svg__sun\"/><circle cx=\"22\" cy=\"-6\" r=\"15\" class=\"as-svg__ink\"/><ellipse cx=\"22\" cy=\"-6\" rx=\"5.3999999999999995\" ry=\"9\" class=\"as-svg__label\"/><path d=\"M-6 16 L6 16 L0 23 Z\" class=\"as-svg__fill\"/><path d=\"M-6 16 L6 16 L0 23 Z\" class=\"as-svg__ink\"/><line x1=\"0\" y1=\"23\" x2=\"0\" y2=\"30\" class=\"as-svg__ink\" /><line x1=\"-20\" y1=\"22\" x2=\"-48\" y2=\"18\" class=\"as-svg__ink\" /><line x1=\"-20\" y1=\"27\" x2=\"-48\" y2=\"30\" class=\"as-svg__ink\" /><line x1=\"20\" y1=\"22\" x2=\"48\" y2=\"18\" class=\"as-svg__ink\" /><line x1=\"20\" y1=\"27\" x2=\"48\" y2=\"30\" class=\"as-svg__ink\" /></g><path d=\"M262 40 A26 26 0 1 0 282 82 A22 22 0 0 1 262 40 Z\" class=\"as-svg__sun\"/><path d=\"M262 40 A26 26 0 1 0 282 82 A22 22 0 0 1 262 40 Z\" class=\"as-svg__ink\"/><path d=\"M220 32 L222.1 37.1 L227.6 37.5 L223.4 41.1 L224.7 46.5 L220 43.6 L215.3 46.5 L216.6 41.1 L212.4 37.5 L217.9 37.1 Z\" class=\"as-svg__sun\"/><path d=\"M220 32 L222.1 37.1 L227.6 37.5 L223.4 41.1 L224.7 46.5 L220 43.6 L215.3 46.5 L216.6 41.1 L212.4 37.5 L217.9 37.1 Z\" class=\"as-svg__ink\"/><path d=\"M296 113 L297.9 117.5 L302.7 117.8 L299 121 L300.1 125.7 L296 123.2 L291.9 125.7 L293 121 L289.3 117.8 L294.1 117.5 Z\" class=\"as-svg__sun\"/><path d=\"M296 113 L297.9 117.5 L302.7 117.8 L299 121 L300.1 125.7 L296 123.2 L291.9 125.7 L293 121 L289.3 117.8 L294.1 117.5 Z\" class=\"as-svg__ink\"/><text x=\"236\" y=\"150\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">poca luz</text><text x=\"236\" y=\"172\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">y aun así ve</text></svg>"
+    },
+    {
+      "id": "c2",
+      "tipo": "idea",
+      "titulo": "Una entrada más grande",
+      "texto": "La pupila es la abertura por donde entra la luz al ojo, y se agranda cuando hay poca. Con luz débil, la del gato puede llegar a ser hasta un 50 % más grande que la nuestra.",
+      "fuenteIds": [
+        "utk-gatos"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>La pupila del gato se agranda con poca luz y puede ser hasta un 50 % más grande que la humana</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><circle cx=\"90\" cy=\"88\" r=\"46\" class=\"as-svg__soft\"/><circle cx=\"90\" cy=\"88\" r=\"46\" class=\"as-svg__ink\"/><circle cx=\"90\" cy=\"88\" r=\"20\" class=\"as-svg__label\"/><circle cx=\"230\" cy=\"88\" r=\"46\" class=\"as-svg__sun\"/><circle cx=\"230\" cy=\"88\" r=\"46\" class=\"as-svg__ink\"/><circle cx=\"230\" cy=\"88\" r=\"30\" class=\"as-svg__label\"/><text x=\"90\" y=\"158\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">persona</text><text x=\"230\" y=\"158\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">gato</text><text x=\"160\" y=\"184\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">con poca luz: hasta 50 % más grande</text></svg>"
+    },
+    {
+      "id": "c3",
+      "tipo": "idea",
+      "titulo": "Más captadores de luz",
+      "texto": "En el fondo del ojo hay unas células llamadas bastones, que captan la luz débil. Los gatos tienen más bastones que nosotros.",
+      "fuenteIds": [
+        "utk-gatos"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Los bastones, células que captan la luz débil: el gato tiene más que una persona</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><rect x=\"20\" y=\"40\" width=\"126\" height=\"100\" rx=\"6\" class=\"as-svg__soft\"/><rect x=\"20\" y=\"40\" width=\"126\" height=\"100\" rx=\"6\" class=\"as-svg__ink\"/><rect x=\"174\" y=\"40\" width=\"126\" height=\"100\" rx=\"6\" class=\"as-svg__soft\"/><rect x=\"174\" y=\"40\" width=\"126\" height=\"100\" rx=\"6\" class=\"as-svg__ink\"/><rect x=\"40\" y=\"62\" width=\"9\" height=\"56\" rx=\"4\" class=\"as-svg__warm\"/><rect x=\"40\" y=\"62\" width=\"9\" height=\"56\" rx=\"4\" class=\"as-svg__ink\"/><rect x=\"65\" y=\"62\" width=\"9\" height=\"56\" rx=\"4\" class=\"as-svg__warm\"/><rect x=\"65\" y=\"62\" width=\"9\" height=\"56\" rx=\"4\" class=\"as-svg__ink\"/><rect x=\"90\" y=\"62\" width=\"9\" height=\"56\" rx=\"4\" class=\"as-svg__warm\"/><rect x=\"90\" y=\"62\" width=\"9\" height=\"56\" rx=\"4\" class=\"as-svg__ink\"/><rect x=\"115\" y=\"62\" width=\"9\" height=\"56\" rx=\"4\" class=\"as-svg__warm\"/><rect x=\"115\" y=\"62\" width=\"9\" height=\"56\" rx=\"4\" class=\"as-svg__ink\"/><rect x=\"184\" y=\"62\" width=\"9\" height=\"56\" rx=\"4\" class=\"as-svg__fill\"/><rect x=\"184\" y=\"62\" width=\"9\" height=\"56\" rx=\"4\" class=\"as-svg__ink\"/><rect x=\"198\" y=\"62\" width=\"9\" height=\"56\" rx=\"4\" class=\"as-svg__fill\"/><rect x=\"198\" y=\"62\" width=\"9\" height=\"56\" rx=\"4\" class=\"as-svg__ink\"/><rect x=\"212\" y=\"62\" width=\"9\" height=\"56\" rx=\"4\" class=\"as-svg__fill\"/><rect x=\"212\" y=\"62\" width=\"9\" height=\"56\" rx=\"4\" class=\"as-svg__ink\"/><rect x=\"226\" y=\"62\" width=\"9\" height=\"56\" rx=\"4\" class=\"as-svg__fill\"/><rect x=\"226\" y=\"62\" width=\"9\" height=\"56\" rx=\"4\" class=\"as-svg__ink\"/><rect x=\"240\" y=\"62\" width=\"9\" height=\"56\" rx=\"4\" class=\"as-svg__fill\"/><rect x=\"240\" y=\"62\" width=\"9\" height=\"56\" rx=\"4\" class=\"as-svg__ink\"/><rect x=\"254\" y=\"62\" width=\"9\" height=\"56\" rx=\"4\" class=\"as-svg__fill\"/><rect x=\"254\" y=\"62\" width=\"9\" height=\"56\" rx=\"4\" class=\"as-svg__ink\"/><rect x=\"268\" y=\"62\" width=\"9\" height=\"56\" rx=\"4\" class=\"as-svg__fill\"/><rect x=\"268\" y=\"62\" width=\"9\" height=\"56\" rx=\"4\" class=\"as-svg__ink\"/><rect x=\"282\" y=\"62\" width=\"9\" height=\"56\" rx=\"4\" class=\"as-svg__fill\"/><rect x=\"282\" y=\"62\" width=\"9\" height=\"56\" rx=\"4\" class=\"as-svg__ink\"/><text x=\"83\" y=\"162\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">persona</text><text x=\"237\" y=\"162\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">gato</text><text x=\"160\" y=\"28\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">bastones</text></svg>"
+    },
+    {
+      "id": "c4",
+      "tipo": "pregunta",
+      "pregunta": "Detrás de la retina, el gato tiene una capa que las personas no tenemos. ¿Como qué funciona?",
+      "correctaId": "c",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Como una linterna que fabrica luz",
+          "retro": "No: esa capa no es una fuente de luz. Refleja, como un espejo, la que ya entró al ojo."
+        },
+        {
+          "id": "b",
+          "texto": "Como una cortina que tapa la luz",
+          "retro": "Al revés: funciona como un espejo que devuelve la luz hacia la retina."
+        },
+        {
+          "id": "c",
+          "texto": "Como un espejo que refleja la luz",
+          "retro": "¡Correcto! Se llama tapetum lucidum y devuelve la luz hacia la retina."
+        }
+      ],
+      "fuenteIds": [
+        "utk-gatos",
+        "npr-ojos"
+      ]
+    },
+    {
+      "id": "c5",
+      "tipo": "idea",
+      "titulo": "Una segunda oportunidad",
+      "texto": "Parte de la luz atraviesa la retina sin ser captada. La capa espejo la hace rebotar y le da a la retina una segunda oportunidad de aprovecharla.",
+      "fuenteIds": [
+        "npr-ojos",
+        "csu-ojos"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>La luz que no fue captada rebota en la capa espejo y vuelve a pasar por la retina</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"gatos-oscuridad-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><rect x=\"168\" y=\"40\" width=\"26\" height=\"120\" rx=\"4\" class=\"as-svg__fill\"/><rect x=\"168\" y=\"40\" width=\"26\" height=\"120\" rx=\"4\" class=\"as-svg__ink\"/><rect x=\"212\" y=\"40\" width=\"14\" height=\"120\" rx=\"4\" class=\"as-svg__sun\"/><rect x=\"212\" y=\"40\" width=\"14\" height=\"120\" rx=\"4\" class=\"as-svg__ink\"/><line x1=\"30\" y1=\"76\" x2=\"204\" y2=\"76\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"3\" marker-end=\"url(#gatos-oscuridad-ah)\"/><line x1=\"208\" y1=\"122\" x2=\"60\" y2=\"122\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"3\" marker-end=\"url(#gatos-oscuridad-ah)\"/><text x=\"86\" y=\"62\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">luz</text><text x=\"98\" y=\"146\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">segunda vez</text><text x=\"176\" y=\"30\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">retina</text><text x=\"268\" y=\"96\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">capa</text><text x=\"268\" y=\"116\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">espejo</text></svg>"
+    },
+    {
+      "id": "c6",
+      "tipo": "pregunta",
+      "pregunta": "Comparado con una persona, ¿con cuánta luz puede ver un gato doméstico?",
+      "correctaId": "b",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Con la misma luz",
+          "retro": "No: le basta cerca de la sexta parte de la luz que necesita una persona."
+        },
+        {
+          "id": "b",
+          "texto": "Con cerca de la sexta parte",
+          "retro": "¡Así es! Puede ver con apenas el 16 % de la luz que necesita una persona."
+        },
+        {
+          "id": "c",
+          "texto": "Con el doble de luz",
+          "retro": "Al revés: necesita mucha menos, cerca de la sexta parte."
+        }
+      ],
+      "fuenteIds": [
+        "utk-gatos"
+      ]
+    },
+    {
+      "id": "c7",
+      "tipo": "revelar",
+      "titulo": "Ojos que brillan",
+      "texto": "En las fotos tomadas con poca luz, los ojos del gato suelen verse brillantes. ¿Por qué?",
+      "revelado": "Porque la capa espejo refleja la luz que entra al ojo. Su color suele ser verde amarillento o anaranjado.",
+      "fuenteIds": [
+        "utk-gatos",
+        "npr-ojos"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>La luz de una lámpara llega al ojo del gato, rebota en la capa espejo y sale: por eso los ojos brillan</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"gatos-oscuridad-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><g transform=\"translate(226,110) scale(1.0)\"><path d=\"M-50 -20 L-46 -66 L-18 -46 Q0 -50 18 -46 L46 -66 L50 -20 Q54 40 0 48 Q-54 40 -50 -20 Z\" class=\"as-svg__warm\"/><path d=\"M-50 -20 L-46 -66 L-18 -46 Q0 -50 18 -46 L46 -66 L50 -20 Q54 40 0 48 Q-54 40 -50 -20 Z\" class=\"as-svg__ink\"/><circle cx=\"-22\" cy=\"-6\" r=\"15\" class=\"as-svg__sun\"/><circle cx=\"-22\" cy=\"-6\" r=\"15\" class=\"as-svg__ink\"/><ellipse cx=\"-22\" cy=\"-6\" rx=\"6.6\" ry=\"11\" class=\"as-svg__label\"/><circle cx=\"22\" cy=\"-6\" r=\"15\" class=\"as-svg__sun\"/><circle cx=\"22\" cy=\"-6\" r=\"15\" class=\"as-svg__ink\"/><ellipse cx=\"22\" cy=\"-6\" rx=\"6.6\" ry=\"11\" class=\"as-svg__label\"/><path d=\"M-6 16 L6 16 L0 23 Z\" class=\"as-svg__fill\"/><path d=\"M-6 16 L6 16 L0 23 Z\" class=\"as-svg__ink\"/><line x1=\"0\" y1=\"23\" x2=\"0\" y2=\"30\" class=\"as-svg__ink\" /><line x1=\"-20\" y1=\"22\" x2=\"-48\" y2=\"18\" class=\"as-svg__ink\" /><line x1=\"-20\" y1=\"27\" x2=\"-48\" y2=\"30\" class=\"as-svg__ink\" /><line x1=\"20\" y1=\"22\" x2=\"48\" y2=\"18\" class=\"as-svg__ink\" /><line x1=\"20\" y1=\"27\" x2=\"48\" y2=\"30\" class=\"as-svg__ink\" /></g><rect x=\"20\" y=\"92\" width=\"44\" height=\"24\" rx=\"6\" class=\"as-svg__soft\"/><rect x=\"20\" y=\"92\" width=\"44\" height=\"24\" rx=\"6\" class=\"as-svg__ink\"/><path d=\"M64 88 L78 80 L78 128 L64 120 Z\" class=\"as-svg__warm\"/><path d=\"M64 88 L78 80 L78 128 L64 120 Z\" class=\"as-svg__ink\"/><line x1=\"88\" y1=\"92\" x2=\"160\" y2=\"92\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"2.5\" marker-end=\"url(#gatos-oscuridad-ah)\"/><line x1=\"160\" y1=\"118\" x2=\"92\" y2=\"118\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"2.5\" marker-end=\"url(#gatos-oscuridad-ah)\"/><text x=\"112\" y=\"78\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">entra</text><text x=\"112\" y=\"144\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">rebota</text><text x=\"160\" y=\"186\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">por eso brillan</text></svg>"
+    },
+    {
+      "id": "c8",
+      "tipo": "dato",
+      "texto": "Ver bien con poca luz tiene un costo: se pierde algo de nitidez. Un gato debe estar siete veces más cerca de un objeto para verlo tan nítido como una persona con buena luz.",
+      "fuenteIds": [
+        "utk-gatos"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Para ver algo con la misma nitidez que una persona con buena luz, el gato debe estar siete veces más cerca</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"gatos-oscuridad-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><circle cx=\"280\" cy=\"70\" r=\"12\" class=\"as-svg__sun\"/><circle cx=\"280\" cy=\"70\" r=\"12\" class=\"as-svg__ink\"/><circle cx=\"280\" cy=\"140\" r=\"12\" class=\"as-svg__sun\"/><circle cx=\"280\" cy=\"140\" r=\"12\" class=\"as-svg__ink\"/><circle cx=\"40\" cy=\"56\" r=\"11\" class=\"as-svg__soft\"/><circle cx=\"40\" cy=\"56\" r=\"11\" class=\"as-svg__ink\"/><path d=\"M24 92 Q24 70 40 70 Q56 70 56 92 Z\" class=\"as-svg__soft\"/><path d=\"M24 92 Q24 70 40 70 Q56 70 56 92 Z\" class=\"as-svg__ink\"/><line x1=\"66\" y1=\"74\" x2=\"260\" y2=\"74\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"2\" marker-end=\"url(#gatos-oscuridad-ah)\"/><text x=\"160\" y=\"62\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">persona</text><g transform=\"translate(218,144) scale(0.42)\"><path d=\"M-50 -20 L-46 -66 L-18 -46 Q0 -50 18 -46 L46 -66 L50 -20 Q54 40 0 48 Q-54 40 -50 -20 Z\" class=\"as-svg__warm\"/><path d=\"M-50 -20 L-46 -66 L-18 -46 Q0 -50 18 -46 L46 -66 L50 -20 Q54 40 0 48 Q-54 40 -50 -20 Z\" class=\"as-svg__ink\"/><circle cx=\"-22\" cy=\"-6\" r=\"15\" class=\"as-svg__sun\"/><circle cx=\"-22\" cy=\"-6\" r=\"15\" class=\"as-svg__ink\"/><ellipse cx=\"-22\" cy=\"-6\" rx=\"5.3999999999999995\" ry=\"9\" class=\"as-svg__label\"/><circle cx=\"22\" cy=\"-6\" r=\"15\" class=\"as-svg__sun\"/><circle cx=\"22\" cy=\"-6\" r=\"15\" class=\"as-svg__ink\"/><ellipse cx=\"22\" cy=\"-6\" rx=\"5.3999999999999995\" ry=\"9\" class=\"as-svg__label\"/><path d=\"M-6 16 L6 16 L0 23 Z\" class=\"as-svg__fill\"/><path d=\"M-6 16 L6 16 L0 23 Z\" class=\"as-svg__ink\"/><line x1=\"0\" y1=\"23\" x2=\"0\" y2=\"30\" class=\"as-svg__ink\" /><line x1=\"-20\" y1=\"22\" x2=\"-48\" y2=\"18\" class=\"as-svg__ink\" /><line x1=\"-20\" y1=\"27\" x2=\"-48\" y2=\"30\" class=\"as-svg__ink\" /><line x1=\"20\" y1=\"22\" x2=\"48\" y2=\"18\" class=\"as-svg__ink\" /><line x1=\"20\" y1=\"27\" x2=\"48\" y2=\"30\" class=\"as-svg__ink\" /></g><line x1=\"242\" y1=\"144\" x2=\"264\" y2=\"144\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"2\" marker-end=\"url(#gatos-oscuridad-ah)\"/><text x=\"108\" y=\"142\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">gato: 7 veces</text><text x=\"108\" y=\"162\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">más cerca</text></svg>"
+    }
+  ],
+  "resumen": {
+    "titulo": "Los ojos del gato",
+    "puntos": [
+      "Con poca luz, sus pupilas se agrandan mucho, y tienen más células que captan la luz débil.",
+      "Detrás de la retina, una capa espejo les permite aprovechar la luz dos veces.",
+      "Pueden ver con cerca de la sexta parte de la luz que necesita una persona, pero con menos nitidez."
+    ]
+  },
+  "fuentes": [
+    {
+      "id": "utk-gatos",
+      "entidad": "Braidee Foote, oftalmología veterinaria, University of Tennessee (The Conversation, en SciTechDaily)",
+      "titulo": "Why Cats' Eyes Glow in the Dark",
+      "url": "https://scitechdaily.com/why-cats-eyes-glow-in-the-dark/",
+      "ubicacion": "Texto completo",
+      "afirmaciones": [
+        "Los gatos domésticos pueden ver en condiciones con solo un 16 % del brillo que requieren los humanos (cálculo propio: 16 % es cerca de 1/6, que equivale a 16,7 %)",
+        "Con luz tenue, las pupilas del gato pueden ser hasta un 50 % más grandes que las humanas",
+        "Tienen mayor número de bastones, células que captan la luz débil",
+        "El tapetum lucidum refleja la luz de vuelta a la retina, como un espejo; los humanos no lo tienen",
+        "Los ojos de los gatos suelen brillar en fotos con poca luz; el color más frecuente es verde amarillento o amarillo anaranjado",
+        "Se sacrifica algo de agudeza visual: un gato debe estar siete veces más cerca para ver un objeto tan nítido como una persona en un lugar bien iluminado"
+      ],
+      "respalda": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c6",
+        "c7",
+        "c8"
+      ],
+      "consultadaEl": "2026-12-16"
+    },
+    {
+      "id": "npr-ojos",
+      "entidad": "NPR, con la Dra. Cynthia Powell, oftalmóloga veterinaria de Colorado State University",
+      "titulo": "Why Do Animals' Eyes Glow In The Dark?",
+      "url": "https://www.npr.org/2008/10/31/96414364/why-do-animals-eyes-glow-in-the-dark",
+      "ubicacion": "Texto completo",
+      "afirmaciones": [
+        "El tapetum lucidum es una superficie reflectante ubicada justo detrás de la retina",
+        "Cuando la luz no toca un fotorreceptor, el tapetum la hace rebotar y le da una segunda oportunidad",
+        "Los humanos no tienen esa capa"
+      ],
+      "respalda": [
+        "c4",
+        "c5",
+        "c7"
+      ],
+      "consultadaEl": "2026-12-16"
+    },
+    {
+      "id": "csu-ojos",
+      "entidad": "Colorado State University",
+      "titulo": "Night vision specialists: cats, bats, and owls",
+      "url": "https://newsmediarelations.colostate.edu/inthenews/night-vision-specialists-cats-bats-and-owls/",
+      "ubicacion": "Texto completo",
+      "afirmaciones": [
+        "El tapetum lucidum actúa como un espejo que devuelve la luz no captada para una segunda oportunidad"
+      ],
+      "respalda": [
+        "c5"
+      ],
+      "consultadaEl": "2026-12-16"
+    }
+  ],
+  "controlEditorial": {
+    "estado": "borrador",
+    "revisadoPor": null,
+    "fechaRevision": null
+  }
+}

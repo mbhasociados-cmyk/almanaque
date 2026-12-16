@@ -1,0 +1,234 @@
+{
+  "schemaVersion": "2.0",
+  "id": "relampago-trueno",
+  "revision": 1,
+  "idioma": "es-CL",
+  "disciplina": "Física cotidiana",
+  "familia": "fisica",
+  "titulo": "¿Por qué vemos el relámpago antes de oír el trueno?",
+  "subtitulo": "Nacen juntos, pero viajan a velocidades muy distintas.",
+  "minutosEstimados": 5,
+  "tarjetas": [
+    {
+      "id": "c1",
+      "tipo": "portada",
+      "titulo": "¿Por qué vemos el relámpago antes de oír el trueno?",
+      "texto": "Primero el destello. Después, el estruendo. ¿Por qué no llegan al mismo tiempo?",
+      "fuenteIds": [
+        "nasa-rayo"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Una tormenta: primero se ve el relámpago y después se oye el trueno</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><g transform=\"translate(90,70) scale(1.1)\"><path d=\"M-44 14 Q-62 10 -54 -8 Q-48 -22 -32 -18 Q-24 -40 0 -36 Q22 -38 28 -20 Q50 -24 54 -4 Q58 14 40 14 Z\" class=\"as-svg__cool\"/><path d=\"M-44 14 Q-62 10 -54 -8 Q-48 -22 -32 -18 Q-24 -40 0 -36 Q22 -38 28 -20 Q50 -24 54 -4 Q58 14 40 14 Z\" class=\"as-svg__ink\"/></g><g transform=\"translate(90,84) scale(1.0)\"><path d=\"M4 0 L-16 40 L-2 40 L-12 78 L20 28 L6 28 L16 0 Z\" class=\"as-svg__sun\"/><path d=\"M4 0 L-16 40 L-2 40 L-12 78 L20 28 L6 28 L16 0 Z\" class=\"as-svg__ink\"/></g><text x=\"232\" y=\"78\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">1. relámpago</text><text x=\"232\" y=\"112\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">2. trueno</text><path d=\"M126 118 A20 20 0 0 1 126 142\" class=\"as-svg__ink\" stroke-width=\"2.5\"/><path d=\"M137.2 109.6 A34 34 0 0 1 137.2 150.4\" class=\"as-svg__ink\" stroke-width=\"2.5\"/></svg>"
+    },
+    {
+      "id": "c2",
+      "tipo": "idea",
+      "titulo": "El trueno nace del rayo",
+      "texto": "El rayo calienta muchísimo el aire a su paso. Ese aire se expande de golpe y produce una onda de sonido: el trueno.",
+      "fuenteIds": [
+        "nws-trueno",
+        "nesdis-rayo"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>El rayo calienta el aire, el aire se expande de golpe y nace el trueno</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"relampago-trueno-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><g transform=\"translate(158,44) scale(1.3)\"><path d=\"M4 0 L-16 40 L-2 40 L-12 78 L20 28 L6 28 L16 0 Z\" class=\"as-svg__sun\"/><path d=\"M4 0 L-16 40 L-2 40 L-12 78 L20 28 L6 28 L16 0 Z\" class=\"as-svg__ink\"/></g><line x1=\"132\" y1=\"100\" x2=\"84\" y2=\"100\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"3\" marker-end=\"url(#relampago-trueno-ah)\"/><line x1=\"190\" y1=\"100\" x2=\"238\" y2=\"100\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"3\" marker-end=\"url(#relampago-trueno-ah)\"/><line x1=\"136\" y1=\"68\" x2=\"100\" y2=\"48\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"3\" marker-end=\"url(#relampago-trueno-ah)\"/><line x1=\"188\" y1=\"68\" x2=\"222\" y2=\"48\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"3\" marker-end=\"url(#relampago-trueno-ah)\"/><text x=\"54\" y=\"130\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">aire que</text><text x=\"54\" y=\"150\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">se expande</text><text x=\"266\" y=\"130\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">onda</text><text x=\"266\" y=\"150\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">de sonido</text><text x=\"160\" y=\"28\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">aire muy caliente</text></svg>"
+    },
+    {
+      "id": "c3",
+      "tipo": "pregunta",
+      "pregunta": "Entonces, ¿por qué el trueno nos llega después?",
+      "correctaId": "b",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Porque el trueno se produce varios minutos más tarde",
+          "retro": "No: lo produce el propio rayo. Llega después porque el sonido es mucho más lento que la luz."
+        },
+        {
+          "id": "b",
+          "texto": "Porque el sonido viaja mucho más lento que la luz",
+          "retro": "¡Correcto! La luz nos llega casi al instante y el sonido se demora."
+        },
+        {
+          "id": "c",
+          "texto": "Porque las nubes frenan la luz",
+          "retro": "No: la luz llega casi al instante. Es el sonido el que se demora."
+        }
+      ],
+      "fuenteIds": [
+        "nasa-rayo",
+        "nesdis-rayo",
+        "nws-trueno"
+      ]
+    },
+    {
+      "id": "c4",
+      "tipo": "idea",
+      "titulo": "Una carrera muy dispareja",
+      "texto": "La luz recorre unos 300.000 kilómetros en un segundo. El sonido, en cambio, tarda unos 3 segundos en avanzar un solo kilómetro por el aire.",
+      "fuenteIds": [
+        "nasa-rayo",
+        "noaa-distancia"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Comparación: la luz va a unos 300.000 kilómetros por segundo; el sonido tarda unos 3 segundos en recorrer 1 kilómetro</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"relampago-trueno-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><text x=\"20\" y=\"44\" text-anchor=\"start\" class=\"as-svg__label\" font-size=\"17\">luz</text><line x1=\"24\" y1=\"62\" x2=\"294\" y2=\"62\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"5\" marker-end=\"url(#relampago-trueno-ah)\"/><text x=\"160\" y=\"88\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">300.000 km en 1 segundo</text><text x=\"20\" y=\"126\" text-anchor=\"start\" class=\"as-svg__label\" font-size=\"17\">sonido</text><line x1=\"24\" y1=\"144\" x2=\"64\" y2=\"144\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"5\" marker-end=\"url(#relampago-trueno-ah)\"/><text x=\"160\" y=\"172\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">1 km en unos 3 segundos</text></svg>"
+    },
+    {
+      "id": "c5",
+      "tipo": "idea",
+      "titulo": "Mide la distancia contando",
+      "texto": "Cuenta los segundos entre el relámpago y el trueno, y divídelos por 3: el resultado son los kilómetros, aproximadamente. Si cuentas 15 segundos, el rayo cayó a unos 5 kilómetros.",
+      "fuenteIds": [
+        "noaa-seguridad",
+        "noaa-distancia"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Se cuentan los segundos entre el relámpago y el trueno y se dividen por 3: 15 segundos son unos 5 kilómetros</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"relampago-trueno-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><g transform=\"translate(62,54) scale(0.8)\"><path d=\"M-44 14 Q-62 10 -54 -8 Q-48 -22 -32 -18 Q-24 -40 0 -36 Q22 -38 28 -20 Q50 -24 54 -4 Q58 14 40 14 Z\" class=\"as-svg__cool\"/><path d=\"M-44 14 Q-62 10 -54 -8 Q-48 -22 -32 -18 Q-24 -40 0 -36 Q22 -38 28 -20 Q50 -24 54 -4 Q58 14 40 14 Z\" class=\"as-svg__ink\"/></g><g transform=\"translate(62,64) scale(0.8)\"><path d=\"M4 0 L-16 40 L-2 40 L-12 78 L20 28 L6 28 L16 0 Z\" class=\"as-svg__sun\"/><path d=\"M4 0 L-16 40 L-2 40 L-12 78 L20 28 L6 28 L16 0 Z\" class=\"as-svg__ink\"/></g><circle cx=\"268\" cy=\"104\" r=\"12\" class=\"as-svg__soft\"/><circle cx=\"268\" cy=\"104\" r=\"12\" class=\"as-svg__ink\"/><path d=\"M252 146 Q252 120 268 120 Q284 120 284 146 Z\" class=\"as-svg__fill\"/><path d=\"M252 146 Q252 120 268 120 Q284 120 284 146 Z\" class=\"as-svg__ink\"/><line x1=\"76\" y1=\"146\" x2=\"244\" y2=\"146\" class=\"as-svg__ink\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><text x=\"160\" y=\"136\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">unos 5 km</text><text x=\"196\" y=\"50\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">15 segundos</text><text x=\"196\" y=\"76\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"18\">15 : 3 = 5</text><text x=\"160\" y=\"180\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">cuenta y divide por 3</text></svg>"
+    },
+    {
+      "id": "c6",
+      "tipo": "pregunta",
+      "pregunta": "Ves un relámpago y oyes el trueno 6 segundos después. ¿A qué distancia cayó el rayo?",
+      "correctaId": "a",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "A unos 2 kilómetros",
+          "retro": "¡Exacto! 6 dividido por 3 es 2."
+        },
+        {
+          "id": "b",
+          "texto": "A unos 6 kilómetros",
+          "retro": "Casi: falta dividir por 3. Son unos 2 kilómetros."
+        },
+        {
+          "id": "c",
+          "texto": "A unos 18 kilómetros",
+          "retro": "No: se divide por 3, no se multiplica. Son unos 2 kilómetros."
+        }
+      ],
+      "fuenteIds": [
+        "noaa-seguridad",
+        "noaa-distancia"
+      ]
+    },
+    {
+      "id": "c7",
+      "tipo": "revelar",
+      "titulo": "¿Estallido o retumbo?",
+      "texto": "A veces el trueno es un estallido seco y otras, un retumbo largo. ¿De qué depende?",
+      "revelado": "Sobre todo de la distancia. Si el rayo cayó cerca, suena como un estallido seco; si cayó a varios kilómetros, como un retumbo.",
+      "fuenteIds": [
+        "nws-trueno",
+        "noaa-distancia"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>De cerca el trueno suena como un estallido seco; de lejos, como un retumbo largo</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><line x1=\"160\" y1=\"24\" x2=\"160\" y2=\"176\" class=\"as-svg__ink\" /><g transform=\"translate(60,36) scale(0.8)\"><path d=\"M4 0 L-16 40 L-2 40 L-12 78 L20 28 L6 28 L16 0 Z\" class=\"as-svg__sun\"/><path d=\"M4 0 L-16 40 L-2 40 L-12 78 L20 28 L6 28 L16 0 Z\" class=\"as-svg__ink\"/></g><circle cx=\"104\" cy=\"68\" r=\"12\" class=\"as-svg__soft\"/><circle cx=\"104\" cy=\"68\" r=\"12\" class=\"as-svg__ink\"/><path d=\"M88 110 Q88 84 104 84 Q120 84 120 110 Z\" class=\"as-svg__fill\"/><path d=\"M88 110 Q88 84 104 84 Q120 84 120 110 Z\" class=\"as-svg__ink\"/><text x=\"80\" y=\"136\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">cerca</text><text x=\"80\" y=\"160\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">estallido seco</text><g transform=\"translate(186,40) scale(0.45)\"><path d=\"M4 0 L-16 40 L-2 40 L-12 78 L20 28 L6 28 L16 0 Z\" class=\"as-svg__sun\"/><path d=\"M4 0 L-16 40 L-2 40 L-12 78 L20 28 L6 28 L16 0 Z\" class=\"as-svg__ink\"/></g><path d=\"M204 60 L205.8 63.5 L207.6 65 L209.4 63.5 L211.2 60 L213.1 56.5 L214.9 55 L216.7 56.5 L218.5 60 L220.3 63.5 L222.1 65 L223.9 63.5 L225.8 60 L227.6 56.5 L229.4 55 L231.2 56.5 L233 60 L234.8 63.5 L236.6 65 L238.4 63.5 L240.2 60 L242.1 56.5 L243.9 55 L245.7 56.5 L247.5 60 L249.3 63.5 L251.1 65 L252.9 63.5 L254.8 60 L256.6 56.5 L258.4 55 L260.2 56.5 L262 60\" class=\"as-svg__ink\" stroke-width=\"2\"/><circle cx=\"288\" cy=\"68\" r=\"12\" class=\"as-svg__soft\"/><circle cx=\"288\" cy=\"68\" r=\"12\" class=\"as-svg__ink\"/><path d=\"M272 110 Q272 84 288 84 Q304 84 304 110 Z\" class=\"as-svg__fill\"/><path d=\"M272 110 Q272 84 288 84 Q304 84 304 110 Z\" class=\"as-svg__ink\"/><text x=\"240\" y=\"136\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">lejos</text><text x=\"240\" y=\"160\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">retumbo largo</text></svg>"
+    },
+    {
+      "id": "c8",
+      "tipo": "dato",
+      "texto": "Si oyes un trueno, hay rayos cerca: entra a un lugar seguro. La recomendación de NOAA es quedarse ahí hasta 30 minutos después del último trueno.",
+      "fuenteIds": [
+        "noaa-seguridad"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Bajo techo, hay que esperar 30 minutos después del último trueno</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><g transform=\"translate(66,56) scale(0.9)\"><path d=\"M-44 14 Q-62 10 -54 -8 Q-48 -22 -32 -18 Q-24 -40 0 -36 Q22 -38 28 -20 Q50 -24 54 -4 Q58 14 40 14 Z\" class=\"as-svg__cool\"/><path d=\"M-44 14 Q-62 10 -54 -8 Q-48 -22 -32 -18 Q-24 -40 0 -36 Q22 -38 28 -20 Q50 -24 54 -4 Q58 14 40 14 Z\" class=\"as-svg__ink\"/></g><g transform=\"translate(66,66) scale(0.7)\"><path d=\"M4 0 L-16 40 L-2 40 L-12 78 L20 28 L6 28 L16 0 Z\" class=\"as-svg__sun\"/><path d=\"M4 0 L-16 40 L-2 40 L-12 78 L20 28 L6 28 L16 0 Z\" class=\"as-svg__ink\"/></g><path d=\"M120 92 L180 46 L240 92 L228 92 L228 156 L132 156 L132 92 Z\" class=\"as-svg__warm\"/><path d=\"M120 92 L180 46 L240 92 L228 92 L228 156 L132 156 L132 92 Z\" class=\"as-svg__ink\"/><rect x=\"168\" y=\"116\" width=\"24\" height=\"40\" rx=\"2\" class=\"as-svg__soft\"/><rect x=\"168\" y=\"116\" width=\"24\" height=\"40\" rx=\"2\" class=\"as-svg__ink\"/><circle cx=\"274\" cy=\"76\" r=\"24\" class=\"as-svg__sun\"/><circle cx=\"274\" cy=\"76\" r=\"24\" class=\"as-svg__ink\"/><path d=\"M274 52 A24 24 0 0 1 274 100 Z\" class=\"as-svg__fill\"/><path d=\"M274 52 A24 24 0 0 1 274 100 Z\" class=\"as-svg__ink\"/><text x=\"274\" y=\"126\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">30 min</text><text x=\"160\" y=\"182\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">desde el último trueno</text></svg>"
+    }
+  ],
+  "resumen": {
+    "titulo": "El relámpago y el trueno",
+    "puntos": [
+      "El rayo calienta el aire, que se expande de golpe y produce el trueno.",
+      "Vemos primero el relámpago porque la luz viaja muchísimo más rápido que el sonido.",
+      "Los segundos entre ambos, divididos por 3, dan la distancia aproximada en kilómetros."
+    ]
+  },
+  "fuentes": [
+    {
+      "id": "nasa-rayo",
+      "entidad": "NASA, Glenn Research Center",
+      "titulo": "Lightning Strike",
+      "url": "https://www.grc.nasa.gov/www/k-12/airplane/sound2.html",
+      "ubicacion": "Texto completo",
+      "afirmaciones": [
+        "Como la velocidad del sonido es mucho menor que la de la luz, siempre vemos el destello antes de oír el trueno",
+        "La luz viaja a 186.000 millas por segundo (conversión propia: 186.000 x 1,609 = 299.274 km, aproximado a 300.000 km)"
+      ],
+      "respalda": [
+        "c1",
+        "c3",
+        "c4"
+      ],
+      "consultadaEl": "2026-12-16"
+    },
+    {
+      "id": "nws-trueno",
+      "entidad": "NOAA, National Weather Service",
+      "titulo": "Lightning Science: Thunder",
+      "url": "https://www.weather.gov/safety/lightning-science-thunder",
+      "ubicacion": "Texto completo",
+      "afirmaciones": [
+        "La descarga calienta el aire rápidamente y hace que se expanda; eso crea la onda de sonido que oímos como trueno",
+        "El relámpago se ve de inmediato y el sonido demora",
+        "Un estallido seco indica que el rayo pasó cerca; un retumbo, que estaba al menos a varias millas"
+      ],
+      "respalda": [
+        "c2",
+        "c3",
+        "c7"
+      ],
+      "consultadaEl": "2026-12-16"
+    },
+    {
+      "id": "nesdis-rayo",
+      "entidad": "NOAA, NESDIS",
+      "titulo": "What Causes Lightning and Thunder?",
+      "url": "https://www.nesdis.noaa.gov/about/k-12-education/severe-weather/what-causes-lightning-and-thunder",
+      "ubicacion": "Texto completo",
+      "afirmaciones": [
+        "El aire calentado por el rayo se expande de forma explosiva y crea una onda de choque",
+        "La luz viaja mucho más rápido que las ondas de sonido"
+      ],
+      "respalda": [
+        "c2",
+        "c3"
+      ],
+      "consultadaEl": "2026-12-16"
+    },
+    {
+      "id": "noaa-distancia",
+      "entidad": "NOAA, National Weather Service (JetStream)",
+      "titulo": "Determining distance to a Thunderstorm",
+      "url": "https://www.noaa.gov/jetstream/learning-lesson-determining-distance-to-thunderstorm",
+      "ubicacion": "Texto completo",
+      "afirmaciones": [
+        "El sonido recorre aproximadamente un kilómetro cada 3 segundos, y varía con la temperatura",
+        "Un rayo cercano produce un estallido seco; uno lejano, un retumbo continuo"
+      ],
+      "respalda": [
+        "c4",
+        "c5",
+        "c6",
+        "c7"
+      ],
+      "consultadaEl": "2026-12-16"
+    },
+    {
+      "id": "noaa-seguridad",
+      "entidad": "NOAA, National Weather Service (JetStream)",
+      "titulo": "Lightning Safety",
+      "url": "https://www.noaa.gov/jetstream/lightning-safety",
+      "ubicacion": "Texto completo",
+      "afirmaciones": [
+        "Dividir los segundos por 3 da la distancia en kilómetros; si pasan 15 segundos, el rayo está a unos 5 km",
+        "Si se oye un trueno, hay rayos cerca",
+        "Quedarse en un lugar seguro hasta 30 minutos después del último trueno"
+      ],
+      "respalda": [
+        "c5",
+        "c6",
+        "c8"
+      ],
+      "consultadaEl": "2026-12-16"
+    }
+  ],
+  "controlEditorial": {
+    "estado": "borrador",
+    "revisadoPor": null,
+    "fechaRevision": null
+  }
+}

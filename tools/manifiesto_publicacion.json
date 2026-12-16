@@ -416,6 +416,48 @@
       "id": "seguro-funciona",
       "revision": 1,
       "fecha": "2026-12-22"
+    },
+    {
+      "carpeta": "borradores/lote11",
+      "id": "olas-mar",
+      "revision": 1,
+      "fecha": "2026-12-23"
+    },
+    {
+      "carpeta": "borradores/lote11",
+      "id": "gatos-oscuridad",
+      "revision": 1,
+      "fecha": "2026-12-24"
+    },
+    {
+      "carpeta": "borradores/lote11",
+      "id": "vidrio-fabrica",
+      "revision": 1,
+      "fecha": "2026-12-25"
+    },
+    {
+      "carpeta": "borradores/lote11",
+      "id": "expedicion-libertadora",
+      "revision": 1,
+      "fecha": "2026-12-26"
+    },
+    {
+      "carpeta": "borradores/lote11",
+      "id": "leche-rebalsa",
+      "revision": 1,
+      "fecha": "2026-12-27"
+    },
+    {
+      "carpeta": "borradores/lote11",
+      "id": "relampago-trueno",
+      "revision": 1,
+      "fecha": "2026-12-28"
+    },
+    {
+      "carpeta": "borradores/lote11",
+      "id": "abejas-hexagonos",
+      "revision": 1,
+      "fecha": "2026-12-29"
     }
   ]
 }

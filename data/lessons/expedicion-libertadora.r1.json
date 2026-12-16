@@ -1,0 +1,212 @@
+{
+  "schemaVersion": "2.0",
+  "id": "expedicion-libertadora",
+  "revision": 1,
+  "idioma": "es-CL",
+  "disciplina": "Historia",
+  "familia": "historia",
+  "titulo": "¿Qué fue la Expedición Libertadora del Perú?",
+  "subtitulo": "Una escuadra y un ejército que zarparon desde Valparaíso.",
+  "minutosEstimados": 5,
+  "tarjetas": [
+    {
+      "id": "c1",
+      "tipo": "portada",
+      "titulo": "¿Qué fue la Expedición Libertadora del Perú?",
+      "texto": "El 20 de agosto de 1820, una escuadra con miles de hombres zarpó desde Valparaíso hacia el Perú. ¿A qué iba?",
+      "fuenteIds": [
+        "mc-escuadra"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Barcos que parten desde Valparaíso rumbo al Perú el 20 de agosto de 1820</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"expedicion-libertadora-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><g transform=\"translate(80,110) scale(0.9)\"><line x1=\"-18\" y1=\"0\" x2=\"-18\" y2=\"-58\" class=\"as-svg__ink\" /><line x1=\"16\" y1=\"0\" x2=\"16\" y2=\"-50\" class=\"as-svg__ink\" /><path d=\"M-36 -52 Q-18 -44 0 -52 L0 -14 Q-18 -8 -36 -14 Z\" class=\"as-svg__soft\"/><path d=\"M-36 -52 Q-18 -44 0 -52 L0 -14 Q-18 -8 -36 -14 Z\" class=\"as-svg__ink\"/><path d=\"M4 -44 Q16 -38 30 -44 L30 -14 Q16 -8 4 -14 Z\" class=\"as-svg__soft\"/><path d=\"M4 -44 Q16 -38 30 -44 L30 -14 Q16 -8 4 -14 Z\" class=\"as-svg__ink\"/><path d=\"M-46 0 L46 0 L34 20 L-34 20 Z\" class=\"as-svg__warm\"/><path d=\"M-46 0 L46 0 L34 20 L-34 20 Z\" class=\"as-svg__ink\"/></g><g transform=\"translate(190,100) scale(0.65)\"><line x1=\"-18\" y1=\"0\" x2=\"-18\" y2=\"-58\" class=\"as-svg__ink\" /><line x1=\"16\" y1=\"0\" x2=\"16\" y2=\"-50\" class=\"as-svg__ink\" /><path d=\"M-36 -52 Q-18 -44 0 -52 L0 -14 Q-18 -8 -36 -14 Z\" class=\"as-svg__soft\"/><path d=\"M-36 -52 Q-18 -44 0 -52 L0 -14 Q-18 -8 -36 -14 Z\" class=\"as-svg__ink\"/><path d=\"M4 -44 Q16 -38 30 -44 L30 -14 Q16 -8 4 -14 Z\" class=\"as-svg__soft\"/><path d=\"M4 -44 Q16 -38 30 -44 L30 -14 Q16 -8 4 -14 Z\" class=\"as-svg__ink\"/><path d=\"M-46 0 L46 0 L34 20 L-34 20 Z\" class=\"as-svg__fill\"/><path d=\"M-46 0 L46 0 L34 20 L-34 20 Z\" class=\"as-svg__ink\"/></g><path d=\"M0 128 q20.0 -12 40.0 0 t40.0 0 q20.0 -12 40.0 0 t40.0 0 q20.0 -12 40.0 0 t40.0 0 q20.0 -12 40.0 0 t40.0 0 L320 200 L0 200 Z\" class=\"as-svg__cool\"/><path d=\"M0 128 q20.0 -12 40.0 0 t40.0 0 q20.0 -12 40.0 0 t40.0 0 q20.0 -12 40.0 0 t40.0 0 q20.0 -12 40.0 0 t40.0 0 L320 200 L0 200 Z\" class=\"as-svg__ink\"/><line x1=\"244\" y1=\"90\" x2=\"294\" y2=\"90\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"3\" marker-end=\"url(#expedicion-libertadora-ah)\"/><text x=\"160\" y=\"32\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">20 de agosto de 1820</text><text x=\"160\" y=\"174\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">de Valparaíso al Perú</text></svg>"
+    },
+    {
+      "id": "c2",
+      "tipo": "idea",
+      "titulo": "El peligro venía del norte",
+      "texto": "El Perú era el centro más importante de las fuerzas leales al rey de España. Desde allá, el virrey enviaba refuerzos a Chile.",
+      "fuenteIds": [
+        "mc-escuadra"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Desde el Perú, el virrey enviaba refuerzos a Chile</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"expedicion-libertadora-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><rect x=\"96\" y=\"26\" width=\"128\" height=\"46\" rx=\"6\" class=\"as-svg__soft\"/><rect x=\"96\" y=\"26\" width=\"128\" height=\"46\" rx=\"6\" class=\"as-svg__ink\"/><text x=\"160\" y=\"55\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">virrey, Perú</text><line x1=\"160\" y1=\"78\" x2=\"160\" y2=\"124\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"3\" marker-end=\"url(#expedicion-libertadora-ah)\"/><text x=\"216\" y=\"106\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">refuerzos</text><rect x=\"96\" y=\"132\" width=\"128\" height=\"42\" rx=\"6\" class=\"as-svg__warm\"/><rect x=\"96\" y=\"132\" width=\"128\" height=\"42\" rx=\"6\" class=\"as-svg__ink\"/><text x=\"160\" y=\"159\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">Chile</text></svg>"
+    },
+    {
+      "id": "c3",
+      "tipo": "idea",
+      "titulo": "Barcos y soldados",
+      "texto": "Bernardo O'Higgins y José de San Martín organizaron la escuadra y el ejército. Al mando de los barcos iba Lord Cochrane y, al mando del ejército, San Martín. Se embarcaron más de 4.000 hombres.",
+      "fuenteIds": [
+        "mc-escuadra",
+        "mc-ejercito"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Cochrane a cargo de la escuadra y San Martín a cargo del ejército, con más de 4.000 hombres</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><line x1=\"160\" y1=\"20\" x2=\"160\" y2=\"136\" class=\"as-svg__ink\" /><g transform=\"translate(80,92) scale(0.9)\"><line x1=\"-18\" y1=\"0\" x2=\"-18\" y2=\"-58\" class=\"as-svg__ink\" /><line x1=\"16\" y1=\"0\" x2=\"16\" y2=\"-50\" class=\"as-svg__ink\" /><path d=\"M-36 -52 Q-18 -44 0 -52 L0 -14 Q-18 -8 -36 -14 Z\" class=\"as-svg__soft\"/><path d=\"M-36 -52 Q-18 -44 0 -52 L0 -14 Q-18 -8 -36 -14 Z\" class=\"as-svg__ink\"/><path d=\"M4 -44 Q16 -38 30 -44 L30 -14 Q16 -8 4 -14 Z\" class=\"as-svg__soft\"/><path d=\"M4 -44 Q16 -38 30 -44 L30 -14 Q16 -8 4 -14 Z\" class=\"as-svg__ink\"/><path d=\"M-46 0 L46 0 L34 20 L-34 20 Z\" class=\"as-svg__warm\"/><path d=\"M-46 0 L46 0 L34 20 L-34 20 Z\" class=\"as-svg__ink\"/></g><path d=\"M10 112 q17.5 -8 35.0 0 t35.0 0 q17.5 -8 35.0 0 t35.0 0 L150 128 L10 128 Z\" class=\"as-svg__cool\"/><path d=\"M10 112 q17.5 -8 35.0 0 t35.0 0 q17.5 -8 35.0 0 t35.0 0 L150 128 L10 128 Z\" class=\"as-svg__ink\"/><line x1=\"190\" y1=\"112\" x2=\"190\" y2=\"80\" class=\"as-svg__ink\" stroke-width=\"3\"/><circle cx=\"190\" cy=\"70\" r=\"8\" class=\"as-svg__soft\"/><circle cx=\"190\" cy=\"70\" r=\"8\" class=\"as-svg__ink\"/><line x1=\"214\" y1=\"112\" x2=\"214\" y2=\"80\" class=\"as-svg__ink\" stroke-width=\"3\"/><circle cx=\"214\" cy=\"70\" r=\"8\" class=\"as-svg__soft\"/><circle cx=\"214\" cy=\"70\" r=\"8\" class=\"as-svg__ink\"/><line x1=\"238\" y1=\"112\" x2=\"238\" y2=\"80\" class=\"as-svg__ink\" stroke-width=\"3\"/><circle cx=\"238\" cy=\"70\" r=\"8\" class=\"as-svg__soft\"/><circle cx=\"238\" cy=\"70\" r=\"8\" class=\"as-svg__ink\"/><line x1=\"262\" y1=\"112\" x2=\"262\" y2=\"80\" class=\"as-svg__ink\" stroke-width=\"3\"/><circle cx=\"262\" cy=\"70\" r=\"8\" class=\"as-svg__soft\"/><circle cx=\"262\" cy=\"70\" r=\"8\" class=\"as-svg__ink\"/><line x1=\"286\" y1=\"112\" x2=\"286\" y2=\"80\" class=\"as-svg__ink\" stroke-width=\"3\"/><circle cx=\"286\" cy=\"70\" r=\"8\" class=\"as-svg__soft\"/><circle cx=\"286\" cy=\"70\" r=\"8\" class=\"as-svg__ink\"/><text x=\"80\" y=\"34\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">Cochrane</text><text x=\"240\" y=\"34\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">San Martín</text><text x=\"240\" y=\"130\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">ejército</text><text x=\"80\" y=\"148\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">escuadra</text><text x=\"160\" y=\"180\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">más de 4.000 hombres</text></svg>"
+    },
+    {
+      "id": "c4",
+      "tipo": "pregunta",
+      "pregunta": "¿Para qué se organizó la expedición?",
+      "correctaId": "b",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Para buscar oro en la selva",
+          "retro": "No: se buscaba dominar el mar y derrotar a las fuerzas del rey en el Perú."
+        },
+        {
+          "id": "b",
+          "texto": "Para dominar el mar y derrotar a las fuerzas del rey en el Perú",
+          "retro": "¡Exacto! Así el virrey ya no podría enviar refuerzos a Chile."
+        },
+        {
+          "id": "c",
+          "texto": "Para abrir una nueva ruta de comercio con Europa",
+          "retro": "No: se buscaba dominar el mar y derrotar a las fuerzas del rey en el Perú."
+        }
+      ],
+      "fuenteIds": [
+        "mc-escuadra"
+      ]
+    },
+    {
+      "id": "c5",
+      "tipo": "idea",
+      "titulo": "El desembarco",
+      "texto": "El 8 de septiembre de 1820 comenzó el desembarco en la bahía de Paracas. Después, las fuerzas libertadoras ocuparon Pisco y Chincha.",
+      "fuenteIds": [
+        "mc-escuadra"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Ruta por mar desde Valparaíso hasta la bahía de Paracas, donde el desembarco empezó el 8 de septiembre</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"expedicion-libertadora-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><path d=\"M190 0 L320 0 L320 200 L250 200 L246 150 L236 110 L214 70 L196 36 Z\" class=\"as-svg__warm\"/><path d=\"M190 0 L320 0 L320 200 L250 200 L246 150 L236 110 L214 70 L196 36 Z\" class=\"as-svg__ink\"/><circle cx=\"252\" cy=\"176\" r=\"5\" class=\"as-svg__fill\"/><circle cx=\"252\" cy=\"176\" r=\"5\" class=\"as-svg__ink\"/><circle cx=\"214\" cy=\"66\" r=\"5\" class=\"as-svg__fill\"/><circle cx=\"214\" cy=\"66\" r=\"5\" class=\"as-svg__ink\"/><path d=\"M240 174 C170 160 160 100 200 70\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"3\" stroke-dasharray=\"6 5\" marker-end=\"url(#expedicion-libertadora-ah)\"/><text x=\"90\" y=\"60\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">Paracas</text><text x=\"90\" y=\"82\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">8 de septiembre</text><text x=\"90\" y=\"178\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">Valparaíso</text></svg>"
+    },
+    {
+      "id": "c6",
+      "tipo": "pregunta",
+      "pregunta": "Tras entrar a Lima, San Martín reunió un cabildo. ¿Qué se proclamó allí?",
+      "correctaId": "a",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "El Acta de la Independencia",
+          "retro": "¡Así es! La firmaron hombres notables de la ciudad."
+        },
+        {
+          "id": "b",
+          "texto": "La unión del Perú con Chile",
+          "retro": "No: se proclamó el Acta de la Independencia."
+        },
+        {
+          "id": "c",
+          "texto": "Un tratado de paz con el virrey",
+          "retro": "No: se proclamó el Acta de la Independencia."
+        }
+      ],
+      "fuenteIds": [
+        "mc-escuadra"
+      ]
+    },
+    {
+      "id": "c7",
+      "tipo": "revelar",
+      "titulo": "Un golpe nocturno",
+      "texto": "En noviembre de 1820, Cochrane dio un golpe decisivo en el puerto de El Callao. ¿Cuál fue?",
+      "revelado": "En la noche del 5 al 6 de noviembre capturó la fragata española Esmeralda. Con eso quedó neutralizado el poder naval español.",
+      "fuenteIds": [
+        "mc-campana",
+        "mc-cochrane"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>De noche, en El Callao, Cochrane capturó la fragata Esmeralda</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><g transform=\"translate(160,112) scale(1.1)\"><line x1=\"-18\" y1=\"0\" x2=\"-18\" y2=\"-58\" class=\"as-svg__ink\" /><line x1=\"16\" y1=\"0\" x2=\"16\" y2=\"-50\" class=\"as-svg__ink\" /><path d=\"M-36 -52 Q-18 -44 0 -52 L0 -14 Q-18 -8 -36 -14 Z\" class=\"as-svg__soft\"/><path d=\"M-36 -52 Q-18 -44 0 -52 L0 -14 Q-18 -8 -36 -14 Z\" class=\"as-svg__ink\"/><path d=\"M4 -44 Q16 -38 30 -44 L30 -14 Q16 -8 4 -14 Z\" class=\"as-svg__soft\"/><path d=\"M4 -44 Q16 -38 30 -44 L30 -14 Q16 -8 4 -14 Z\" class=\"as-svg__ink\"/><path d=\"M-46 0 L46 0 L34 20 L-34 20 Z\" class=\"as-svg__fill\"/><path d=\"M-46 0 L46 0 L34 20 L-34 20 Z\" class=\"as-svg__ink\"/></g><path d=\"M0 136 q20.0 -10 40.0 0 t40.0 0 q20.0 -10 40.0 0 t40.0 0 q20.0 -10 40.0 0 t40.0 0 q20.0 -10 40.0 0 t40.0 0 L320 200 L0 200 Z\" class=\"as-svg__cool\"/><path d=\"M0 136 q20.0 -10 40.0 0 t40.0 0 q20.0 -10 40.0 0 t40.0 0 q20.0 -10 40.0 0 t40.0 0 q20.0 -10 40.0 0 t40.0 0 L320 200 L0 200 Z\" class=\"as-svg__ink\"/><path d=\"M276 26 A20 20 0 1 0 292 58 A17 17 0 0 1 276 26 Z\" class=\"as-svg__sun\"/><path d=\"M276 26 A20 20 0 1 0 292 58 A17 17 0 0 1 276 26 Z\" class=\"as-svg__ink\"/><path d=\"M40 33 L41.9 37.5 L46.7 37.8 L43 41 L44.1 45.7 L40 43.1 L35.9 45.7 L37 41 L33.3 37.8 L38.1 37.5 Z\" class=\"as-svg__sun\"/><path d=\"M40 33 L41.9 37.5 L46.7 37.8 L43 41 L44.1 45.7 L40 43.1 L35.9 45.7 L37 41 L33.3 37.8 L38.1 37.5 Z\" class=\"as-svg__ink\"/><path d=\"M84 22 L85.6 25.8 L89.7 26.1 L86.6 28.8 L87.5 32.9 L84 30.7 L80.5 32.9 L81.4 28.8 L78.3 26.1 L82.4 25.8 Z\" class=\"as-svg__sun\"/><path d=\"M84 22 L85.6 25.8 L89.7 26.1 L86.6 28.8 L87.5 32.9 L84 30.7 L80.5 32.9 L81.4 28.8 L78.3 26.1 L82.4 25.8 Z\" class=\"as-svg__ink\"/><text x=\"160\" y=\"168\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">fragata Esmeralda</text><text x=\"160\" y=\"189\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">El Callao</text></svg>"
+    },
+    {
+      "id": "c8",
+      "tipo": "dato",
+      "texto": "La Escuadra Libertadora zarpó hacia el Perú con bandera chilena. Tras la proclamación en Lima, San Martín recibió el título de Protector del Perú.",
+      "fuenteIds": [
+        "mc-ejercito",
+        "mc-escuadra"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>La Escuadra Libertadora zarpó con bandera chilena</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><line x1=\"90\" y1=\"30\" x2=\"90\" y2=\"170\" class=\"as-svg__ink\" stroke-width=\"3\"/><path d=\"M90 34 L230 34 L230 118 L90 118 Z\" class=\"as-svg__soft\"/><path d=\"M90 34 L230 34 L230 118 L90 118 Z\" class=\"as-svg__ink\"/><path d=\"M90 76 L230 76 L230 118 L90 118 Z\" class=\"as-svg__fill\"/><path d=\"M90 76 L230 76 L230 118 L90 118 Z\" class=\"as-svg__ink\"/><path d=\"M90 34 L136 34 L136 76 L90 76 Z\" class=\"as-svg__cool\"/><path d=\"M90 34 L136 34 L136 76 L90 76 Z\" class=\"as-svg__ink\"/><path d=\"M113 43 L116.4 51.3 L125.4 52 L118.6 57.8 L120.6 66.5 L113 61.9 L105.4 66.5 L107.4 57.8 L100.6 52 L109.6 51.3 Z\" class=\"as-svg__soft\"/><path d=\"M113 43 L116.4 51.3 L125.4 52 L118.6 57.8 L120.6 66.5 L113 61.9 L105.4 66.5 L107.4 57.8 L100.6 52 L109.6 51.3 Z\" class=\"as-svg__ink\"/><text x=\"206\" y=\"160\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">bandera chilena</text></svg>"
+    }
+  ],
+  "resumen": {
+    "titulo": "La Expedición Libertadora",
+    "puntos": [
+      "Zarpó de Valparaíso el 20 de agosto de 1820, con más de 4.000 hombres.",
+      "San Martín mandaba el ejército y Lord Cochrane, la escuadra.",
+      "Buscaba derrotar a las fuerzas del rey en el Perú; en Lima se proclamó el Acta de la Independencia."
+    ]
+  },
+  "fuentes": [
+    {
+      "id": "mc-escuadra",
+      "entidad": "Memoria Chilena, Biblioteca Nacional de Chile",
+      "titulo": "Escuadra Libertadora",
+      "url": "https://www.memoriachilena.gob.cl/602/w3-article-93423.html",
+      "ubicacion": "Texto completo",
+      "afirmaciones": [
+        "El Perú era el centro más importante de la reacción realista",
+        "O'Higgins y San Martín organizaron una escuadra capaz de alcanzar el predominio marítimo, evitando que el virrey del Perú siguiese enviando refuerzos a Chile, y un ejército capaz de derrotar a las fuerzas realistas en el Perú",
+        "El 20 de agosto de 1820 se embarcaron en Valparaíso rumbo al Perú más de 4.000 hombres",
+        "A cargo de la escuadra iba Lord Thomas Cochrane y, a cargo del ejército, José de San Martín",
+        "El 8 de septiembre se inició el desembarco en la Bahía de Paracas; luego ocuparon Pisco y Chincha",
+        "San Martín ingresó a Lima y reunió un cabildo donde se proclamó el Acta de la Independencia, suscrita por los hombres notables de la ciudad, y se lo erigió Protector Supremo del Perú"
+      ],
+      "respalda": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5",
+        "c6",
+        "c8"
+      ],
+      "consultadaEl": "2026-12-16"
+    },
+    {
+      "id": "mc-ejercito",
+      "entidad": "Memoria Chilena, Biblioteca Nacional de Chile",
+      "titulo": "El Ejército Libertador",
+      "url": "https://www.memoriachilena.gob.cl/602/w3-article-3383.html",
+      "ubicacion": "Presentación y cronología",
+      "afirmaciones": [
+        "El gobierno de O'Higgins junto a San Martín organizaron la Escuadra Libertadora, que zarpó hacia el Perú desde Valparaíso con bandera chilena",
+        "1821: San Martín es nombrado protector del Perú"
+      ],
+      "respalda": [
+        "c3",
+        "c8"
+      ],
+      "consultadaEl": "2026-12-16"
+    },
+    {
+      "id": "mc-campana",
+      "entidad": "Memoria Chilena, Biblioteca Nacional de Chile",
+      "titulo": "Campaña contra las fuerzas españolas",
+      "url": "https://www.memoriachilena.gob.cl/602/w3-article-92887.html",
+      "ubicacion": "Texto completo",
+      "afirmaciones": [
+        "La noche del 5 al 6 de noviembre de 1820 Cochrane capturó la fragata Esmeralda, hecho que significó la neutralización del poder naval español"
+      ],
+      "respalda": [
+        "c7"
+      ],
+      "consultadaEl": "2026-12-16"
+    },
+    {
+      "id": "mc-cochrane",
+      "entidad": "Memoria Chilena, Biblioteca Nacional de Chile",
+      "titulo": "Lord Thomas Alexander Cochrane (1775-1860)",
+      "url": "https://www.memoriachilena.gob.cl/602/w3-article-726.html",
+      "ubicacion": "Presentación y cronología",
+      "afirmaciones": [
+        "5 de noviembre de 1820: Cochrane captura la fragata Esmeralda anclada en El Callao"
+      ],
+      "respalda": [
+        "c7"
+      ],
+      "consultadaEl": "2026-12-16"
+    }
+  ],
+  "controlEditorial": {
+    "estado": "borrador",
+    "revisadoPor": null,
+    "fechaRevision": null
+  }
+}

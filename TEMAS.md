@@ -63,13 +63,13 @@ Una lección por día. Al publicar un tema, márcalo como [x] y anota id y fecha
 - [x] 20-12 ¿Cómo funciona un refrigerador? — refrigerador r1 (lote 10)
 - [x] 21-12 ¿Qué es un eclipse de Sol? — eclipse-sol r1 (lote 10)
 - [x] 22-12 ¿Cómo funciona un seguro? — seguro-funciona r1 (lote 10)
-- [ ] ¿Cómo se forman las olas del mar?
-- [ ] ¿Por qué los gatos ven en la oscuridad?
-- [ ] ¿Cómo se fabrica el vidrio?
-- [ ] ¿Qué fue la Expedición Libertadora del Perú?
-- [ ] ¿Por qué la leche se rebalsa al hervir y el agua no?
-- [ ] ¿Por qué vemos el relámpago antes de oír el trueno?
-- [ ] ¿Por qué las abejas hacen panales hexagonales?
+- [x] 23-12 ¿Cómo se forman las olas del mar? — olas-mar r1 (lote 11)
+- [x] 24-12 ¿Por qué los gatos ven en la oscuridad? — gatos-oscuridad r1 (lote 11)
+- [x] 25-12 ¿Cómo se fabrica el vidrio? — vidrio-fabrica r1 (lote 11)
+- [x] 26-12 ¿Qué fue la Expedición Libertadora del Perú? — expedicion-libertadora r1 (lote 11)
+- [x] 27-12 ¿Por qué la leche se rebalsa al hervir y el agua no? — leche-rebalsa r1 (lote 11)
+- [x] 28-12 ¿Por qué vemos el relámpago antes de oír el trueno? — relampago-trueno r1 (lote 11)
+- [x] 29-12 ¿Por qué las abejas hacen panales hexagonales? — abejas-hexagonos r1 (lote 11)
 - [ ] ¿Por qué el cobre es tan importante para Chile?
 - [ ] ¿Cómo se forman las nubes?
 - [ ] ¿Qué es la UTM y para qué se usa?
@@ -83,6 +83,14 @@ Una lección por día. Al publicar un tema, márcalo como [x] y anota id y fecha
 - [ ] ¿Qué mide el PIB?
 - [ ] ¿Qué distingue la pintura de Roberto Matta?
 - [ ] ¿Por qué hay mareas?
+- [ ] ¿Por qué bostezamos?
+- [ ] ¿Cómo funciona una olla a presión?
+- [ ] ¿Cómo se hace el papel?
+- [ ] ¿Qué fue el salitre y por qué fue tan importante para Chile?
+- [ ] ¿Por qué las estrellas titilan?
+- [ ] ¿Qué es una cuenta de ahorro y en qué se diferencia de una inversión?
+- [ ] ¿Cómo respiran los peces bajo el agua?
+- [ ] ¿Por qué los años bisiestos tienen un día más?
 
 Cuando queden menos de 14 temas pendientes, la producción agrega nuevos temas cotidianos de cualquier disciplina, sin repetir los ya publicados, y los anota aquí.
 
@@ -97,3 +105,5 @@ Ampliado el 25-11-2026 (lote 8): se agregaron ocho temas nuevos porque quedaban 
 Ampliado el 02-12-2026 (lote 9): se agregaron ocho temas nuevos porque quedaban menos de 14 pendientes.
 
 Ampliado el 09-12-2026 (lote 10): se agregaron ocho temas nuevos porque quedaban menos de 14 pendientes.
+
+Ampliado el 16-12-2026 (lote 11): se agregaron ocho temas nuevos porque quedaban menos de 14 pendientes.
