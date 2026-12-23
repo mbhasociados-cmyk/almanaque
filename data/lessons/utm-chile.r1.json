@@ -1,0 +1,196 @@
+{
+  "schemaVersion": "2.0",
+  "id": "utm-chile",
+  "revision": 1,
+  "idioma": "es-CL",
+  "disciplina": "Economía",
+  "familia": "economia",
+  "titulo": "¿Qué es la UTM y para qué se usa?",
+  "subtitulo": "Una medida en pesos que se mantiene al día.",
+  "minutosEstimados": 5,
+  "tarjetas": [
+    {
+      "id": "c1",
+      "tipo": "portada",
+      "titulo": "¿Qué es la UTM y para qué se usa?",
+      "texto": "En las multas e impuestos de Chile aparece una sigla: UTM. ¿Qué significa y por qué no se escribe todo directamente en pesos?",
+      "fuenteIds": [
+        "sii-utm2026",
+        "sii-multa"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>La sigla UTM aparece en multas e impuestos de Chile</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><rect x=\"90\" y=\"40\" width=\"140\" height=\"70\" rx=\"10\" class=\"as-svg__fill\"/><rect x=\"90\" y=\"40\" width=\"140\" height=\"70\" rx=\"10\" class=\"as-svg__ink\"/><text x=\"160\" y=\"84\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"18\">UTM</text><rect x=\"30\" y=\"130\" width=\"80\" height=\"46\" rx=\"4\" class=\"as-svg__soft\"/><rect x=\"30\" y=\"130\" width=\"80\" height=\"46\" rx=\"4\" class=\"as-svg__ink\"/><line x1=\"40\" y1=\"142\" x2=\"100\" y2=\"142\" class=\"as-svg__ink\" /><line x1=\"40\" y1=\"153\" x2=\"100\" y2=\"153\" class=\"as-svg__ink\" /><line x1=\"40\" y1=\"164\" x2=\"100\" y2=\"164\" class=\"as-svg__ink\" /><rect x=\"210\" y=\"130\" width=\"80\" height=\"46\" rx=\"4\" class=\"as-svg__soft\"/><rect x=\"210\" y=\"130\" width=\"80\" height=\"46\" rx=\"4\" class=\"as-svg__ink\"/><line x1=\"220\" y1=\"142\" x2=\"280\" y2=\"142\" class=\"as-svg__ink\" /><line x1=\"220\" y1=\"153\" x2=\"280\" y2=\"153\" class=\"as-svg__ink\" /><line x1=\"220\" y1=\"164\" x2=\"280\" y2=\"164\" class=\"as-svg__ink\" /><text x=\"70\" y=\"190\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">multas</text><text x=\"250\" y=\"190\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">impuestos</text><text x=\"160\" y=\"128\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"18\">?</text></svg>"
+    },
+    {
+      "id": "c2",
+      "tipo": "idea",
+      "titulo": "Una medida en pesos",
+      "texto": "UTM significa Unidad Tributaria Mensual. La ley la define como una cantidad de dinero que sirve como medida o punto de referencia para los impuestos.",
+      "fuenteIds": [
+        "sii-ct",
+        "sii-utm2026"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>La UTM es una cantidad de dinero que sirve como medida o punto de referencia para los impuestos</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><rect x=\"30\" y=\"70\" width=\"260\" height=\"44\" rx=\"4\" class=\"as-svg__warm\"/><rect x=\"30\" y=\"70\" width=\"260\" height=\"44\" rx=\"4\" class=\"as-svg__ink\"/><line x1=\"30\" y1=\"70\" x2=\"30\" y2=\"100\" class=\"as-svg__ink\" /><line x1=\"56\" y1=\"70\" x2=\"56\" y2=\"88\" class=\"as-svg__ink\" /><line x1=\"82\" y1=\"70\" x2=\"82\" y2=\"88\" class=\"as-svg__ink\" /><line x1=\"108\" y1=\"70\" x2=\"108\" y2=\"88\" class=\"as-svg__ink\" /><line x1=\"134\" y1=\"70\" x2=\"134\" y2=\"88\" class=\"as-svg__ink\" /><line x1=\"160\" y1=\"70\" x2=\"160\" y2=\"100\" class=\"as-svg__ink\" /><line x1=\"186\" y1=\"70\" x2=\"186\" y2=\"88\" class=\"as-svg__ink\" /><line x1=\"212\" y1=\"70\" x2=\"212\" y2=\"88\" class=\"as-svg__ink\" /><line x1=\"238\" y1=\"70\" x2=\"238\" y2=\"88\" class=\"as-svg__ink\" /><line x1=\"264\" y1=\"70\" x2=\"264\" y2=\"88\" class=\"as-svg__ink\" /><line x1=\"290\" y1=\"70\" x2=\"290\" y2=\"100\" class=\"as-svg__ink\" /><text x=\"160\" y=\"104\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"18\">UTM</text><text x=\"160\" y=\"46\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">Unidad Tributaria Mensual</text><text x=\"160\" y=\"150\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">una medida en pesos</text><text x=\"160\" y=\"172\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">para los impuestos</text></svg>"
+    },
+    {
+      "id": "c3",
+      "tipo": "pregunta",
+      "pregunta": "Según el Código Tributario, ¿cómo es el monto de la UTM?",
+      "correctaId": "b",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Fijo para siempre",
+          "retro": "No: la ley dice que su monto está permanentemente actualizado."
+        },
+        {
+          "id": "b",
+          "texto": "Permanentemente actualizado",
+          "retro": "¡Correcto! Así no pierde valor con el tiempo como una cifra fija en pesos."
+        },
+        {
+          "id": "c",
+          "texto": "Lo elige cada contribuyente",
+          "retro": "No: su monto lo determina la ley y está permanentemente actualizado."
+        }
+      ],
+      "fuenteIds": [
+        "sii-ct"
+      ]
+    },
+    {
+      "id": "c4",
+      "tipo": "idea",
+      "titulo": "Cambia mes a mes",
+      "texto": "El Servicio de Impuestos Internos publica el valor de la UTM de cada mes. En enero de 2026 era de $69.751 y en diciembre de 2026, de $72.802.",
+      "fuenteIds": [
+        "sii-utm2026"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Valor de la UTM publicado por el SII: 69.751 pesos en enero de 2026 y 72.802 pesos en diciembre de 2026</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><rect x=\"50\" y=\"55\" width=\"80\" height=\"115\" rx=\"4\" class=\"as-svg__soft\"/><rect x=\"50\" y=\"55\" width=\"80\" height=\"115\" rx=\"4\" class=\"as-svg__ink\"/><rect x=\"190\" y=\"50\" width=\"80\" height=\"120\" rx=\"4\" class=\"as-svg__fill\"/><rect x=\"190\" y=\"50\" width=\"80\" height=\"120\" rx=\"4\" class=\"as-svg__ink\"/><line x1=\"30\" y1=\"170\" x2=\"290\" y2=\"170\" class=\"as-svg__ink\" stroke-width=\"2\"/><text x=\"90\" y=\"40\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">$69.751</text><text x=\"230\" y=\"40\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">$72.802</text><text x=\"90\" y=\"190\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">enero 2026</text><text x=\"230\" y=\"190\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">diciembre 2026</text></svg>"
+    },
+    {
+      "id": "c5",
+      "tipo": "idea",
+      "titulo": "La UTA",
+      "texto": "La Unidad Tributaria Anual, o UTA, equivale a doce UTM. En diciembre de 2026 era de $873.624.",
+      "fuenteIds": [
+        "sii-utm2026",
+        "sii-ct"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Doce UTM forman una UTA; en diciembre de 2026 la UTA era de 873.624 pesos</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"utm-chile-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><rect x=\"18\" y=\"40\" width=\"26\" height=\"26\" rx=\"4\" class=\"as-svg__soft\"/><rect x=\"18\" y=\"40\" width=\"26\" height=\"26\" rx=\"4\" class=\"as-svg__ink\"/><rect x=\"50\" y=\"40\" width=\"26\" height=\"26\" rx=\"4\" class=\"as-svg__soft\"/><rect x=\"50\" y=\"40\" width=\"26\" height=\"26\" rx=\"4\" class=\"as-svg__ink\"/><rect x=\"82\" y=\"40\" width=\"26\" height=\"26\" rx=\"4\" class=\"as-svg__soft\"/><rect x=\"82\" y=\"40\" width=\"26\" height=\"26\" rx=\"4\" class=\"as-svg__ink\"/><rect x=\"114\" y=\"40\" width=\"26\" height=\"26\" rx=\"4\" class=\"as-svg__soft\"/><rect x=\"114\" y=\"40\" width=\"26\" height=\"26\" rx=\"4\" class=\"as-svg__ink\"/><rect x=\"18\" y=\"72\" width=\"26\" height=\"26\" rx=\"4\" class=\"as-svg__soft\"/><rect x=\"18\" y=\"72\" width=\"26\" height=\"26\" rx=\"4\" class=\"as-svg__ink\"/><rect x=\"50\" y=\"72\" width=\"26\" height=\"26\" rx=\"4\" class=\"as-svg__soft\"/><rect x=\"50\" y=\"72\" width=\"26\" height=\"26\" rx=\"4\" class=\"as-svg__ink\"/><rect x=\"82\" y=\"72\" width=\"26\" height=\"26\" rx=\"4\" class=\"as-svg__soft\"/><rect x=\"82\" y=\"72\" width=\"26\" height=\"26\" rx=\"4\" class=\"as-svg__ink\"/><rect x=\"114\" y=\"72\" width=\"26\" height=\"26\" rx=\"4\" class=\"as-svg__soft\"/><rect x=\"114\" y=\"72\" width=\"26\" height=\"26\" rx=\"4\" class=\"as-svg__ink\"/><rect x=\"18\" y=\"104\" width=\"26\" height=\"26\" rx=\"4\" class=\"as-svg__soft\"/><rect x=\"18\" y=\"104\" width=\"26\" height=\"26\" rx=\"4\" class=\"as-svg__ink\"/><rect x=\"50\" y=\"104\" width=\"26\" height=\"26\" rx=\"4\" class=\"as-svg__soft\"/><rect x=\"50\" y=\"104\" width=\"26\" height=\"26\" rx=\"4\" class=\"as-svg__ink\"/><rect x=\"82\" y=\"104\" width=\"26\" height=\"26\" rx=\"4\" class=\"as-svg__soft\"/><rect x=\"82\" y=\"104\" width=\"26\" height=\"26\" rx=\"4\" class=\"as-svg__ink\"/><rect x=\"114\" y=\"104\" width=\"26\" height=\"26\" rx=\"4\" class=\"as-svg__soft\"/><rect x=\"114\" y=\"104\" width=\"26\" height=\"26\" rx=\"4\" class=\"as-svg__ink\"/><text x=\"76\" y=\"154\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">12 UTM</text><line x1=\"152\" y1=\"88\" x2=\"186\" y2=\"88\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"2.5\" marker-end=\"url(#utm-chile-ah)\"/><rect x=\"196\" y=\"48\" width=\"104\" height=\"80\" rx=\"8\" class=\"as-svg__fill\"/><rect x=\"196\" y=\"48\" width=\"104\" height=\"80\" rx=\"8\" class=\"as-svg__ink\"/><text x=\"248\" y=\"96\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"18\">1 UTA</text><text x=\"248\" y=\"154\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">$873.624</text><text x=\"248\" y=\"176\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">diciembre 2026</text></svg>"
+    },
+    {
+      "id": "c6",
+      "tipo": "pregunta",
+      "pregunta": "Si alguien presenta fuera de plazo una declaración de impuesto sin movimiento, ¿cómo se fija la multa?",
+      "correctaId": "a",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Entre una UTM y una UTA",
+          "retro": "¡Así es! Según el SII, esa multa va de una UTM a una UTA."
+        },
+        {
+          "id": "b",
+          "texto": "Siempre en dólares",
+          "retro": "No: se expresa en unidades tributarias, entre una UTM y una UTA."
+        },
+        {
+          "id": "c",
+          "texto": "No tiene multa",
+          "retro": "No: la multa va de una UTM a una UTA."
+        }
+      ],
+      "fuenteIds": [
+        "sii-multa"
+      ]
+    },
+    {
+      "id": "c7",
+      "tipo": "revelar",
+      "titulo": "Una multa que se pone al día",
+      "texto": "Una multa fijada en UTM no queda escrita en pesos. ¿Qué valor se usa al cobrarla?",
+      "revelado": "Se usa la UTM vigente al momento de aplicar la sanción. La UTA de una sanción se calcula multiplicando por doce esa UTM.",
+      "fuenteIds": [
+        "sii-ct"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Para una sanción se usa la UTM vigente al aplicarla: doce veces esa UTM es la UTA de la sanción</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"utm-chile-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><rect x=\"24\" y=\"44\" width=\"100\" height=\"90\" rx=\"6\" class=\"as-svg__soft\"/><rect x=\"24\" y=\"44\" width=\"100\" height=\"90\" rx=\"6\" class=\"as-svg__ink\"/><rect x=\"24\" y=\"44\" width=\"100\" height=\"22\" rx=\"6\" class=\"as-svg__fill\"/><line x1=\"38\" y1=\"38\" x2=\"38\" y2=\"52\" class=\"as-svg__ink\" stroke-width=\"3\"/><line x1=\"110\" y1=\"38\" x2=\"110\" y2=\"52\" class=\"as-svg__ink\" stroke-width=\"3\"/><text x=\"74.0\" y=\"103.0\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">al aplicar</text><text x=\"74.0\" y=\"123.0\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">la multa</text><line x1=\"132\" y1=\"90\" x2=\"168\" y2=\"90\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"2.5\" marker-end=\"url(#utm-chile-ah)\"/><rect x=\"178\" y=\"60\" width=\"120\" height=\"60\" rx=\"8\" class=\"as-svg__warm\"/><rect x=\"178\" y=\"60\" width=\"120\" height=\"60\" rx=\"8\" class=\"as-svg__ink\"/><text x=\"238\" y=\"96\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">UTM vigente</text><text x=\"160\" y=\"172\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">12 × esa UTM = UTA de la sanción</text></svg>"
+    },
+    {
+      "id": "c8",
+      "tipo": "dato",
+      "texto": "La UTM nunca tiene centavos: la ley ordena expresarla siempre en pesos. Si quedan 50 centavos o más, se sube al peso siguiente; si queda menos, se descartan.",
+      "fuenteIds": [
+        "sii-ct"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>La UTM no tiene centavos: desde 50 centavos se sube al peso siguiente y bajo 50 centavos se descarta</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"utm-chile-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><circle cx=\"70\" cy=\"90\" r=\"44\" class=\"as-svg__sun\"/><circle cx=\"70\" cy=\"90\" r=\"44\" class=\"as-svg__ink\"/><text x=\"70\" y=\"97\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"18\">$</text><text x=\"70\" y=\"168\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">solo pesos</text><text x=\"220\" y=\"64\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">50 centavos o más:</text><text x=\"220\" y=\"86\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">sube un peso</text><text x=\"220\" y=\"124\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">menos de 50:</text><text x=\"220\" y=\"146\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">se descarta</text></svg>"
+    }
+  ],
+  "resumen": {
+    "titulo": "La UTM",
+    "puntos": [
+      "La UTM es una cantidad de dinero que sirve como medida para impuestos y multas.",
+      "Su monto está permanentemente actualizado y el SII publica su valor cada mes.",
+      "La UTA equivale a doce UTM; muchas multas se fijan entre una UTM y una UTA."
+    ]
+  },
+  "fuentes": [
+    {
+      "id": "sii-ct",
+      "entidad": "Servicio de Impuestos Internos",
+      "titulo": "Código Tributario (DL 830), artículo 8, número 10",
+      "url": "https://www.sii.cl/normativa_legislacion/codigo_tributario.pdf",
+      "ubicacion": "Artículo 8, número 10 e inciso siguiente",
+      "afirmaciones": [
+        "Por unidad tributaria se entiende la cantidad de dinero cuyo monto, determinado por la ley y permanentemente actualizado, sirve como medida o como punto de referencia tributario",
+        "Para las sanciones expresadas en unidades tributarias, la unidad tributaria anual es la que resulta de multiplicar por doce la unidad tributaria mensual vigente al momento de aplicarse la sanción",
+        "La unidad tributaria mensual o anual se expresará siempre en pesos, despreciándose las cifras inferiores a cincuenta centavos y elevándose las iguales o mayores al entero superior"
+      ],
+      "respalda": [
+        "c2",
+        "c3",
+        "c5",
+        "c7",
+        "c8"
+      ],
+      "consultadaEl": "2026-12-23"
+    },
+    {
+      "id": "sii-utm2026",
+      "entidad": "Servicio de Impuestos Internos",
+      "titulo": "UTM - UTA - IPC 2026",
+      "url": "https://www.sii.cl/valores_y_fechas/utm/utm2026.htm",
+      "ubicacion": "Tabla mensual y notas",
+      "afirmaciones": [
+        "UTM = Unidad Tributaria Mensual; UTA = Unidad Tributaria Anual (UTM x 12)",
+        "UTM enero 2026: $69.751; UTM diciembre 2026: $72.802; UTA diciembre 2026: $873.624"
+      ],
+      "respalda": [
+        "c1",
+        "c2",
+        "c4",
+        "c5"
+      ],
+      "consultadaEl": "2026-12-23"
+    },
+    {
+      "id": "sii-multa",
+      "entidad": "Servicio de Impuestos Internos",
+      "titulo": "¿Cuál es la multa aplicable a una declaración de impuesto sin movimiento presentada fuera del plazo legal?",
+      "url": "https://www.sii.cl/preguntas_frecuentes/inf_general/001_043_1142.htm",
+      "ubicacion": "Respuesta",
+      "afirmaciones": [
+        "La multa se regula de una unidad tributaria mensual (UTM) a una unidad tributaria anual (UTA), según el N° 1 del artículo 97 del Código Tributario"
+      ],
+      "respalda": [
+        "c1",
+        "c6"
+      ],
+      "consultadaEl": "2026-12-23"
+    }
+  ],
+  "controlEditorial": {
+    "estado": "borrador",
+    "revisadoPor": null,
+    "fechaRevision": null
+  }
+}

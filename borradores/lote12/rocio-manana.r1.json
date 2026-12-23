@@ -1,0 +1,199 @@
+{
+  "schemaVersion": "2.0",
+  "id": "rocio-manana",
+  "revision": 1,
+  "idioma": "es-CL",
+  "disciplina": "Física cotidiana",
+  "familia": "fisica",
+  "titulo": "¿Por qué se forma el rocío en las mañanas?",
+  "subtitulo": "El vapor del aire se condensa sobre superficies frías.",
+  "minutosEstimados": 5,
+  "tarjetas": [
+    {
+      "id": "c1",
+      "tipo": "portada",
+      "titulo": "¿Por qué se forma el rocío en las mañanas?",
+      "texto": "Algunas mañanas, el pasto y el techo de los autos amanecen cubiertos de gotitas, aunque no llovió. ¿De dónde salió esa agua?",
+      "fuenteIds": [
+        "mo-rocio"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>En la mañana, el pasto y el techo de un auto aparecen cubiertos de gotitas</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><path d=\"M16 150 Q18 128 23 116 Q21 132 24 150 Z\" class=\"as-svg__fill\"/><path d=\"M16 150 Q18 128 23 116 Q21 132 24 150 Z\" class=\"as-svg__ink\"/><path d=\"M29.8 150 Q31.8 128 36.8 116 Q34.8 132 37.8 150 Z\" class=\"as-svg__fill\"/><path d=\"M29.8 150 Q31.8 128 36.8 116 Q34.8 132 37.8 150 Z\" class=\"as-svg__ink\"/><path d=\"M43.5 150 Q45.5 128 50.5 116 Q48.5 132 51.5 150 Z\" class=\"as-svg__fill\"/><path d=\"M43.5 150 Q45.5 128 50.5 116 Q48.5 132 51.5 150 Z\" class=\"as-svg__ink\"/><path d=\"M57.2 150 Q59.2 128 64.2 116 Q62.2 132 65.2 150 Z\" class=\"as-svg__fill\"/><path d=\"M57.2 150 Q59.2 128 64.2 116 Q62.2 132 65.2 150 Z\" class=\"as-svg__ink\"/><path d=\"M71 150 Q73 128 78 116 Q76 132 79 150 Z\" class=\"as-svg__fill\"/><path d=\"M71 150 Q73 128 78 116 Q76 132 79 150 Z\" class=\"as-svg__ink\"/><path d=\"M84.8 150 Q86.8 128 91.8 116 Q89.8 132 92.8 150 Z\" class=\"as-svg__fill\"/><path d=\"M84.8 150 Q86.8 128 91.8 116 Q89.8 132 92.8 150 Z\" class=\"as-svg__ink\"/><path d=\"M98.5 150 Q100.5 128 105.5 116 Q103.5 132 106.5 150 Z\" class=\"as-svg__fill\"/><path d=\"M98.5 150 Q100.5 128 105.5 116 Q103.5 132 106.5 150 Z\" class=\"as-svg__ink\"/><path d=\"M112.2 150 Q114.2 128 119.2 116 Q117.2 132 120.2 150 Z\" class=\"as-svg__fill\"/><path d=\"M112.2 150 Q114.2 128 119.2 116 Q117.2 132 120.2 150 Z\" class=\"as-svg__ink\"/><path d=\"M126 150 Q128 128 133 116 Q131 132 134 150 Z\" class=\"as-svg__fill\"/><path d=\"M126 150 Q128 128 133 116 Q131 132 134 150 Z\" class=\"as-svg__ink\"/><path d=\"M170 116 L190 76 L280 76 L300 116 Z\" class=\"as-svg__warm\"/><path d=\"M170 116 L190 76 L280 76 L300 116 Z\" class=\"as-svg__ink\"/><rect x=\"160\" y=\"116\" width=\"150\" height=\"26\" rx=\"6\" class=\"as-svg__fill\"/><rect x=\"160\" y=\"116\" width=\"150\" height=\"26\" rx=\"6\" class=\"as-svg__ink\"/><path d=\"M36 112 C31.8 118 31.8 122.2 36 122.2 C40.2 122.2 40.2 118 36 112 Z\" class=\"as-svg__cool\"/><path d=\"M36 112 C31.8 118 31.8 122.2 36 122.2 C40.2 122.2 40.2 118 36 112 Z\" class=\"as-svg__ink\"/><path d=\"M70 106 C65.8 112 65.8 116.2 70 116.2 C74.2 116.2 74.2 112 70 106 Z\" class=\"as-svg__cool\"/><path d=\"M70 106 C65.8 112 65.8 116.2 70 116.2 C74.2 116.2 74.2 112 70 106 Z\" class=\"as-svg__ink\"/><path d=\"M104 114 C99.8 120 99.8 124.2 104 124.2 C108.2 124.2 108.2 120 104 114 Z\" class=\"as-svg__cool\"/><path d=\"M104 114 C99.8 120 99.8 124.2 104 124.2 C108.2 124.2 108.2 120 104 114 Z\" class=\"as-svg__ink\"/><path d=\"M200 64 C195.8 70 195.8 74.2 200 74.2 C204.2 74.2 204.2 70 200 64 Z\" class=\"as-svg__cool\"/><path d=\"M200 64 C195.8 70 195.8 74.2 200 74.2 C204.2 74.2 204.2 70 200 64 Z\" class=\"as-svg__ink\"/><path d=\"M240 64 C235.8 70 235.8 74.2 240 74.2 C244.2 74.2 244.2 70 240 64 Z\" class=\"as-svg__cool\"/><path d=\"M240 64 C235.8 70 235.8 74.2 240 74.2 C244.2 74.2 244.2 70 240 64 Z\" class=\"as-svg__ink\"/><path d=\"M276 64 C271.8 70 271.8 74.2 276 74.2 C280.2 74.2 280.2 70 276 64 Z\" class=\"as-svg__cool\"/><path d=\"M276 64 C271.8 70 271.8 74.2 276 74.2 C280.2 74.2 280.2 70 276 64 Z\" class=\"as-svg__ink\"/><circle cx=\"40\" cy=\"40\" r=\"16\" class=\"as-svg__sun\"/><circle cx=\"40\" cy=\"40\" r=\"16\" class=\"as-svg__ink\"/><text x=\"160\" y=\"186\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">¿de dónde salió el agua?</text></svg>"
+    },
+    {
+      "id": "c2",
+      "tipo": "idea",
+      "titulo": "El punto de rocío",
+      "texto": "El aire lleva vapor de agua. El punto de rocío es la temperatura a la que hay que enfriar el aire para que ese vapor se convierta en gotas.",
+      "fuenteIds": [
+        "psu-rocio",
+        "nws-rocio"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>El punto de rocío: la temperatura a la que hay que enfriar el aire para que su vapor se convierta en gotas</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"rocio-manana-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><rect x=\"53\" y=\"30\" width=\"14\" height=\"100\" rx=\"7\" class=\"as-svg__soft\"/><rect x=\"53\" y=\"30\" width=\"14\" height=\"100\" rx=\"7\" class=\"as-svg__ink\"/><circle cx=\"60\" cy=\"136\" r=\"11\" class=\"as-svg__fill\"/><circle cx=\"60\" cy=\"136\" r=\"11\" class=\"as-svg__ink\"/><rect x=\"57\" y=\"60\" width=\"6\" height=\"74\" class=\"as-svg__fill\"/><line x1=\"40\" y1=\"96\" x2=\"300\" y2=\"96\" class=\"as-svg__ink\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><text x=\"200\" y=\"86\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">punto de rocío</text><line x1=\"96\" y1=\"40\" x2=\"96\" y2=\"90\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"2.5\" marker-end=\"url(#rocio-manana-ah)\"/><text x=\"140\" y=\"50\" text-anchor=\"start\" class=\"as-svg__label\" font-size=\"16\">se enfría</text><path d=\"M200 117 C190.9 130 190.9 139.1 200 139.1 C209.1 139.1 209.1 130 200 117 Z\" class=\"as-svg__cool\"/><path d=\"M200 117 C190.9 130 190.9 139.1 200 139.1 C209.1 139.1 209.1 130 200 117 Z\" class=\"as-svg__ink\"/><path d=\"M236 125 C228.3 136 228.3 143.7 236 143.7 C243.7 143.7 243.7 136 236 125 Z\" class=\"as-svg__cool\"/><path d=\"M236 125 C228.3 136 228.3 143.7 236 143.7 C243.7 143.7 243.7 136 236 125 Z\" class=\"as-svg__ink\"/><path d=\"M268 116 C259.6 128 259.6 136.4 268 136.4 C276.4 136.4 276.4 128 268 116 Z\" class=\"as-svg__cool\"/><path d=\"M268 116 C259.6 128 259.6 136.4 268 136.4 C276.4 136.4 276.4 128 268 116 Z\" class=\"as-svg__ink\"/><text x=\"234\" y=\"178\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">gotas</text></svg>"
+    },
+    {
+      "id": "c3",
+      "tipo": "idea",
+      "titulo": "Superficies que se enfrían",
+      "texto": "El rocío se forma cuando una superficie se enfría hasta quedar más fría que el punto de rocío del aire que tiene al lado. Entonces el vapor se condensa en gotitas sobre ella.",
+      "fuenteIds": [
+        "mo-rocio",
+        "nws-rocio"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Una superficie más fría que el punto de rocío del aire que la toca: el vapor se condensa en gotitas sobre ella</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"rocio-manana-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><rect x=\"30\" y=\"120\" width=\"260\" height=\"30\" rx=\"4\" class=\"as-svg__cool\"/><rect x=\"30\" y=\"120\" width=\"260\" height=\"30\" rx=\"4\" class=\"as-svg__ink\"/><text x=\"160\" y=\"176\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">superficie más fría</text><circle cx=\"60\" cy=\"50\" r=\"2\" class=\"as-svg__fill\"/><circle cx=\"110\" cy=\"70\" r=\"2\" class=\"as-svg__fill\"/><circle cx=\"160\" cy=\"44\" r=\"2\" class=\"as-svg__fill\"/><circle cx=\"210\" cy=\"66\" r=\"2\" class=\"as-svg__fill\"/><circle cx=\"260\" cy=\"52\" r=\"2\" class=\"as-svg__fill\"/><circle cx=\"90\" cy=\"90\" r=\"2\" class=\"as-svg__fill\"/><circle cx=\"240\" cy=\"92\" r=\"2\" class=\"as-svg__fill\"/><text x=\"160\" y=\"30\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">aire con vapor</text><line x1=\"130\" y1=\"80\" x2=\"130\" y2=\"106\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"2\" marker-end=\"url(#rocio-manana-ah)\"/><line x1=\"190\" y1=\"80\" x2=\"190\" y2=\"106\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"2\" marker-end=\"url(#rocio-manana-ah)\"/><path d=\"M70 107 C65.1 114 65.1 118.9 70 118.9 C74.9 118.9 74.9 114 70 107 Z\" class=\"as-svg__cool\"/><path d=\"M70 107 C65.1 114 65.1 118.9 70 118.9 C74.9 118.9 74.9 114 70 107 Z\" class=\"as-svg__ink\"/><path d=\"M130 107 C125.1 114 125.1 118.9 130 118.9 C134.9 118.9 134.9 114 130 107 Z\" class=\"as-svg__cool\"/><path d=\"M130 107 C125.1 114 125.1 118.9 130 118.9 C134.9 118.9 134.9 114 130 107 Z\" class=\"as-svg__ink\"/><path d=\"M190 107 C185.1 114 185.1 118.9 190 118.9 C194.9 118.9 194.9 114 190 107 Z\" class=\"as-svg__cool\"/><path d=\"M190 107 C185.1 114 185.1 118.9 190 118.9 C194.9 118.9 194.9 114 190 107 Z\" class=\"as-svg__ink\"/><path d=\"M250 107 C245.1 114 245.1 118.9 250 118.9 C254.9 118.9 254.9 114 250 107 Z\" class=\"as-svg__cool\"/><path d=\"M250 107 C245.1 114 245.1 118.9 250 118.9 C254.9 118.9 254.9 114 250 107 Z\" class=\"as-svg__ink\"/></svg>"
+    },
+    {
+      "id": "c4",
+      "tipo": "pregunta",
+      "pregunta": "¿Dónde se forma el rocío con más facilidad?",
+      "correctaId": "b",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Dentro de una casa calefaccionada",
+          "retro": "No: se forma más fácil en superficies que no reciben calor desde el suelo, como el pasto o el techo de un auto."
+        },
+        {
+          "id": "b",
+          "texto": "En superficies que no reciben calor desde el suelo, como el pasto o el techo de un auto",
+          "retro": "¡Correcto! Esas superficies se enfrían con más facilidad."
+        },
+        {
+          "id": "c",
+          "texto": "Sobre una piedra caliente",
+          "retro": "No: el rocío necesita una superficie más fría que el punto de rocío del aire."
+        }
+      ],
+      "fuenteIds": [
+        "mo-rocio"
+      ]
+    },
+    {
+      "id": "c5",
+      "tipo": "idea",
+      "titulo": "Mejor sin viento",
+      "texto": "Por lo general, el rocío se forma con tiempo calmo, el que acompaña a los sistemas de alta presión.",
+      "fuenteIds": [
+        "mo-rocio"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>El rocío suele formarse con tiempo calmo, el de los sistemas de alta presión</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><line x1=\"70\" y1=\"60\" x2=\"70\" y2=\"160\" class=\"as-svg__ink\" stroke-width=\"3\"/><path d=\"M70 62 L86 66 L86 104 L70 100 Z\" class=\"as-svg__fill\"/><path d=\"M70 62 L86 66 L86 104 L70 100 Z\" class=\"as-svg__ink\"/><path d=\"M146 160 Q148 138 153 126 Q151 142 154 160 Z\" class=\"as-svg__fill\"/><path d=\"M146 160 Q148 138 153 126 Q151 142 154 160 Z\" class=\"as-svg__ink\"/><path d=\"M166 160 Q168 138 173 126 Q171 142 174 160 Z\" class=\"as-svg__fill\"/><path d=\"M166 160 Q168 138 173 126 Q171 142 174 160 Z\" class=\"as-svg__ink\"/><path d=\"M186 160 Q188 138 193 126 Q191 142 194 160 Z\" class=\"as-svg__fill\"/><path d=\"M186 160 Q188 138 193 126 Q191 142 194 160 Z\" class=\"as-svg__ink\"/><path d=\"M206 160 Q208 138 213 126 Q211 142 214 160 Z\" class=\"as-svg__fill\"/><path d=\"M206 160 Q208 138 213 126 Q211 142 214 160 Z\" class=\"as-svg__ink\"/><path d=\"M226 160 Q228 138 233 126 Q231 142 234 160 Z\" class=\"as-svg__fill\"/><path d=\"M226 160 Q228 138 233 126 Q231 142 234 160 Z\" class=\"as-svg__ink\"/><path d=\"M246 160 Q248 138 253 126 Q251 142 254 160 Z\" class=\"as-svg__fill\"/><path d=\"M246 160 Q248 138 253 126 Q251 142 254 160 Z\" class=\"as-svg__ink\"/><path d=\"M266 160 Q268 138 273 126 Q271 142 274 160 Z\" class=\"as-svg__fill\"/><path d=\"M266 160 Q268 138 273 126 Q271 142 274 160 Z\" class=\"as-svg__ink\"/><path d=\"M286 160 Q288 138 293 126 Q291 142 294 160 Z\" class=\"as-svg__fill\"/><path d=\"M286 160 Q288 138 293 126 Q291 142 294 160 Z\" class=\"as-svg__ink\"/><text x=\"220\" y=\"60\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">tiempo calmo</text><text x=\"220\" y=\"86\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">alta presión</text><text x=\"70\" y=\"186\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">sin viento</text></svg>"
+    },
+    {
+      "id": "c6",
+      "tipo": "pregunta",
+      "pregunta": "Si el punto de rocío está bajo cero, ¿qué se forma en vez de rocío?",
+      "correctaId": "a",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Escarcha",
+          "retro": "¡Así es! El vapor pasa directamente a hielo y se forma escarcha."
+        },
+        {
+          "id": "b",
+          "texto": "Lluvia",
+          "retro": "No: se forma escarcha, porque el vapor pasa directamente a hielo."
+        },
+        {
+          "id": "c",
+          "texto": "Granizo",
+          "retro": "No: sobre las superficies se forma escarcha, porque el vapor pasa directamente a hielo."
+        }
+      ],
+      "fuenteIds": [
+        "psu-rocio"
+      ]
+    },
+    {
+      "id": "c7",
+      "tipo": "revelar",
+      "titulo": "Una capa delgadísima",
+      "texto": "¿Cuánta agua puede dejar el rocío en una sola noche?",
+      "revelado": "En algunos climas, hasta medio milímetro.",
+      "fuenteIds": [
+        "mo-rocio"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>En algunos climas, el rocío de una noche puede llegar a medio milímetro de agua</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"rocio-manana-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><rect x=\"30\" y=\"120\" width=\"260\" height=\"30\" rx=\"2\" class=\"as-svg__warm\"/><rect x=\"30\" y=\"120\" width=\"260\" height=\"30\" rx=\"2\" class=\"as-svg__ink\"/><rect x=\"30\" y=\"112\" width=\"260\" height=\"8\" rx=\"2\" class=\"as-svg__cool\"/><rect x=\"30\" y=\"112\" width=\"260\" height=\"8\" rx=\"2\" class=\"as-svg__ink\"/><text x=\"160\" y=\"60\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">hasta medio milímetro</text><text x=\"160\" y=\"84\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">en una noche</text><text x=\"160\" y=\"178\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">en algunos climas</text></svg>"
+    },
+    {
+      "id": "c8",
+      "tipo": "dato",
+      "texto": "Un vaso con agua fría se cubre de gotitas por la misma razón: el vapor del aire se condensa sobre su superficie fría.",
+      "fuenteIds": [
+        "psu-rocio"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Un vaso con agua fría se cubre de gotitas: el vapor del aire se condensa sobre su superficie fría</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><path d=\"M110 40 L210 40 L200 170 L120 170 Z\" class=\"as-svg__soft\"/><path d=\"M110 40 L210 40 L200 170 L120 170 Z\" class=\"as-svg__ink\"/><rect x=\"116\" y=\"90\" width=\"88\" height=\"76\" rx=\"2\" class=\"as-svg__cool\"/><rect x=\"116\" y=\"90\" width=\"88\" height=\"76\" rx=\"2\" class=\"as-svg__ink\"/><path d=\"M118 54 C113.8 60 113.8 64.2 118 64.2 C122.2 64.2 122.2 60 118 54 Z\" class=\"as-svg__cool\"/><path d=\"M118 54 C113.8 60 113.8 64.2 118 64.2 C122.2 64.2 122.2 60 118 54 Z\" class=\"as-svg__ink\"/><path d=\"M204 64 C199.8 70 199.8 74.2 204 74.2 C208.2 74.2 208.2 70 204 64 Z\" class=\"as-svg__cool\"/><path d=\"M204 64 C199.8 70 199.8 74.2 204 74.2 C208.2 74.2 208.2 70 204 64 Z\" class=\"as-svg__ink\"/><path d=\"M122 104 C117.8 110 117.8 114.2 122 114.2 C126.2 114.2 126.2 110 122 104 Z\" class=\"as-svg__cool\"/><path d=\"M122 104 C117.8 110 117.8 114.2 122 114.2 C126.2 114.2 126.2 110 122 104 Z\" class=\"as-svg__ink\"/><path d=\"M200 124 C195.8 130 195.8 134.2 200 134.2 C204.2 134.2 204.2 130 200 124 Z\" class=\"as-svg__cool\"/><path d=\"M200 124 C195.8 130 195.8 134.2 200 134.2 C204.2 134.2 204.2 130 200 124 Z\" class=\"as-svg__ink\"/><path d=\"M124 144 C119.8 150 119.8 154.2 124 154.2 C128.2 154.2 128.2 150 124 144 Z\" class=\"as-svg__cool\"/><path d=\"M124 144 C119.8 150 119.8 154.2 124 154.2 C128.2 154.2 128.2 150 124 144 Z\" class=\"as-svg__ink\"/><path d=\"M196 150 C191.8 156 191.8 160.2 196 160.2 C200.2 160.2 200.2 156 196 150 Z\" class=\"as-svg__cool\"/><path d=\"M196 150 C191.8 156 191.8 160.2 196 160.2 C200.2 160.2 200.2 156 196 150 Z\" class=\"as-svg__ink\"/><text x=\"160\" y=\"30\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">vaso con agua fría</text><text x=\"266\" y=\"100\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">vapor</text><text x=\"266\" y=\"120\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">condensado</text></svg>"
+    }
+  ],
+  "resumen": {
+    "titulo": "El rocío",
+    "puntos": [
+      "El punto de rocío es la temperatura a la que el vapor del aire se convierte en gotas.",
+      "El rocío aparece cuando una superficie queda más fría que el punto de rocío del aire que la toca.",
+      "Si el punto de rocío está bajo cero, en vez de rocío se forma escarcha."
+    ]
+  },
+  "fuentes": [
+    {
+      "id": "mo-rocio",
+      "entidad": "Met Office (Reino Unido)",
+      "titulo": "Dew",
+      "url": "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/temperature/dew",
+      "ubicacion": "Texto completo",
+      "afirmaciones": [
+        "El rocío son pequeñas gotas de agua que aparecen en hojas o pasto en la mañana o la tarde",
+        "Se forma cuando una superficie se enfría a una temperatura más baja que el punto de rocío del aire que tiene al lado",
+        "Se forma más fácilmente en superficies que no conducen calor desde el suelo, como el pasto y el techo de los autos",
+        "Suele formarse con el tiempo calmo de los sistemas de alta presión",
+        "En algunos climas puede formarse hasta 0,5 mm de rocío en una noche"
+      ],
+      "respalda": [
+        "c1",
+        "c3",
+        "c4",
+        "c5",
+        "c7"
+      ],
+      "consultadaEl": "2026-12-23"
+    },
+    {
+      "id": "nws-rocio",
+      "entidad": "NOAA, National Weather Service (Lincoln, Illinois)",
+      "titulo": "What is Dewpoint?",
+      "url": "https://www.weather.gov/ilx/swop-springtopics3",
+      "ubicacion": "Texto completo",
+      "afirmaciones": [
+        "El punto de rocío es una medida de cuánta humedad contiene la atmósfera",
+        "Con la saturación, el vapor de agua se condensa en gotas",
+        "Cuando la temperatura de la superficie baja hasta el punto de rocío se forma rocío o escarcha sobre el pasto, a menudo temprano en la mañana"
+      ],
+      "respalda": [
+        "c2",
+        "c3"
+      ],
+      "consultadaEl": "2026-12-23"
+    },
+    {
+      "id": "psu-rocio",
+      "entidad": "Penn State University, METEO 101",
+      "titulo": "Making Do with Dew Points",
+      "url": "https://courses.ems.psu.edu/meteo101/node/1947",
+      "ubicacion": "Texto completo",
+      "afirmaciones": [
+        "El punto de rocío es la temperatura aproximada a la que hay que enfriar el vapor de agua para que se condense en gotas",
+        "Cuando el punto de rocío es menor que 32 °F (0 °C), se forma escarcha por depósito en lugar de rocío",
+        "En un vaso con agua fría, la parte más fría permite que crezcan gotitas por condensación neta"
+      ],
+      "respalda": [
+        "c2",
+        "c6",
+        "c8"
+      ],
+      "consultadaEl": "2026-12-23"
+    }
+  ],
+  "controlEditorial": {
+    "estado": "borrador",
+    "revisadoPor": null,
+    "fechaRevision": null
+  }
+}

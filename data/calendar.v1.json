@@ -361,6 +361,41 @@
       "fecha": "2026-12-29",
       "id": "abejas-hexagonos",
       "revision": 1
+    },
+    {
+      "fecha": "2026-12-30",
+      "id": "cobre-chile",
+      "revision": 1
+    },
+    {
+      "fecha": "2026-12-31",
+      "id": "nubes-forman",
+      "revision": 1
+    },
+    {
+      "fecha": "2027-01-01",
+      "id": "utm-chile",
+      "revision": 1
+    },
+    {
+      "fecha": "2027-01-02",
+      "id": "codigo-barras",
+      "revision": 1
+    },
+    {
+      "fecha": "2027-01-03",
+      "id": "primera-junta",
+      "revision": 1
+    },
+    {
+      "fecha": "2027-01-04",
+      "id": "rocio-manana",
+      "revision": 1
+    },
+    {
+      "fecha": "2027-01-05",
+      "id": "nino-nina",
+      "revision": 1
     }
   ]
 }

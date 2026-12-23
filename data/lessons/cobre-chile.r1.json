@@ -1,0 +1,192 @@
+{
+  "schemaVersion": "2.0",
+  "id": "cobre-chile",
+  "revision": 1,
+  "idioma": "es-CL",
+  "disciplina": "Economía",
+  "familia": "economia",
+  "titulo": "¿Por qué el cobre es tan importante para Chile?",
+  "subtitulo": "Un metal muy útil que Chile tiene en abundancia.",
+  "minutosEstimados": 5,
+  "tarjetas": [
+    {
+      "id": "c1",
+      "tipo": "portada",
+      "titulo": "¿Por qué el cobre es tan importante para Chile?",
+      "texto": "Chile es el país que más cobre saca de sus minas en el mundo. ¿Para qué sirve este metal y qué ha significado para el país?",
+      "fuenteIds": [
+        "usgs-mcs"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Un podio: Chile en el primer lugar entre los países que más cobre sacan de sus minas</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><rect x=\"120\" y=\"70\" width=\"80\" height=\"90\" rx=\"4\" class=\"as-svg__fill\"/><rect x=\"120\" y=\"70\" width=\"80\" height=\"90\" rx=\"4\" class=\"as-svg__ink\"/><rect x=\"40\" y=\"110\" width=\"80\" height=\"50\" rx=\"4\" class=\"as-svg__soft\"/><rect x=\"40\" y=\"110\" width=\"80\" height=\"50\" rx=\"4\" class=\"as-svg__ink\"/><rect x=\"200\" y=\"124\" width=\"80\" height=\"36\" rx=\"4\" class=\"as-svg__soft\"/><rect x=\"200\" y=\"124\" width=\"80\" height=\"36\" rx=\"4\" class=\"as-svg__ink\"/><text x=\"160\" y=\"122\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"18\">1.º</text><text x=\"160\" y=\"60\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"18\">Chile</text><text x=\"160\" y=\"186\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">el país que más cobre saca de sus minas</text></svg>"
+    },
+    {
+      "id": "c2",
+      "tipo": "idea",
+      "titulo": "Un metal muy útil",
+      "texto": "El cobre conduce muy bien la electricidad y el calor, se puede estirar y moldear, y resiste la corrosión. Por eso es uno de los grandes metales de la industria.",
+      "fuenteIds": [
+        "usgs-nmic"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Cuatro cualidades del cobre: conduce la electricidad, conduce el calor, se estira y moldea, y resiste la corrosión</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><rect x=\"14\" y=\"14\" width=\"140\" height=\"80\" rx=\"6\" class=\"as-svg__warm\"/><rect x=\"14\" y=\"14\" width=\"140\" height=\"80\" rx=\"6\" class=\"as-svg__ink\"/><rect x=\"166\" y=\"14\" width=\"140\" height=\"80\" rx=\"6\" class=\"as-svg__soft\"/><rect x=\"166\" y=\"14\" width=\"140\" height=\"80\" rx=\"6\" class=\"as-svg__ink\"/><rect x=\"14\" y=\"106\" width=\"140\" height=\"80\" rx=\"6\" class=\"as-svg__soft\"/><rect x=\"14\" y=\"106\" width=\"140\" height=\"80\" rx=\"6\" class=\"as-svg__ink\"/><rect x=\"166\" y=\"106\" width=\"140\" height=\"80\" rx=\"6\" class=\"as-svg__warm\"/><rect x=\"166\" y=\"106\" width=\"140\" height=\"80\" rx=\"6\" class=\"as-svg__ink\"/><path d=\"M84 24 L70 50 L82 50 L74 70 L96 42 L84 42 L92 24 Z\" class=\"as-svg__sun\"/><path d=\"M84 24 L70 50 L82 50 L74 70 L96 42 L84 42 L92 24 Z\" class=\"as-svg__ink\"/><text x=\"84\" y=\"86\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">electricidad</text><path d=\"M236 70 C222 62 224 46 236 30 C238 44 250 46 248 58 C252 52 252 46 250 42 C262 54 258 70 236 70 Z\" class=\"as-svg__fill\"/><path d=\"M236 70 C222 62 224 46 236 30 C238 44 250 46 248 58 C252 52 252 46 250 42 C262 54 258 70 236 70 Z\" class=\"as-svg__ink\"/><text x=\"236\" y=\"86\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">calor</text><path d=\"M30 140 Q50 124 70 140 T110 140 T140 140\" class=\"as-svg__ink\" stroke-width=\"5\"/><text x=\"84\" y=\"176\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">se estira y moldea</text><path d=\"M236 118 L262 128 Q262 156 236 168 Q210 156 210 128 Z\" class=\"as-svg__fill\"/><path d=\"M236 118 L262 128 Q262 156 236 168 Q210 156 210 128 Z\" class=\"as-svg__ink\"/><text x=\"236\" y=\"180\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">no se corroe</text></svg>"
+    },
+    {
+      "id": "c3",
+      "tipo": "pregunta",
+      "pregunta": "¿En qué se usa la mayor parte del cobre?",
+      "correctaId": "a",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "En usos eléctricos, como cables, redes y aparatos",
+          "retro": "¡Correcto! Los usos eléctricos suman cerca de tres cuartos de todo el cobre que se usa."
+        },
+        {
+          "id": "b",
+          "texto": "En monedas",
+          "retro": "No: la mayor parte va a usos eléctricos, como transmitir energía, cablear edificios y fabricar aparatos electrónicos."
+        },
+        {
+          "id": "c",
+          "texto": "En joyas y adornos",
+          "retro": "No: cerca de tres cuartos del cobre se destinan a usos eléctricos."
+        }
+      ],
+      "fuenteIds": [
+        "usgs-nmic"
+      ]
+    },
+    {
+      "id": "c4",
+      "tipo": "idea",
+      "titulo": "El primer productor del mundo",
+      "texto": "Según estimaciones para 2025, las minas de Chile produjeron unos 5,3 millones de toneladas de cobre, de un total mundial de unos 23 millones. Ningún otro país produjo tanto.",
+      "fuenteIds": [
+        "usgs-mcs"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Producción de cobre de mina estimada para 2025: Chile unos 5,3 millones de toneladas y el mundo unos 23 millones</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><text x=\"160\" y=\"34\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">producción de mina, 2025 (estimada)</text><rect x=\"20\" y=\"60\" width=\"64.5\" height=\"34\" rx=\"4\" class=\"as-svg__fill\"/><rect x=\"20\" y=\"60\" width=\"64.5\" height=\"34\" rx=\"4\" class=\"as-svg__ink\"/><text x=\"90\" y=\"82\" text-anchor=\"start\" class=\"as-svg__label\" font-size=\"16\">Chile: 5,3 millones t</text><rect x=\"20\" y=\"116\" width=\"280\" height=\"34\" rx=\"4\" class=\"as-svg__soft\"/><rect x=\"20\" y=\"116\" width=\"280\" height=\"34\" rx=\"4\" class=\"as-svg__ink\"/><text x=\"160\" y=\"139\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">mundo: 23 millones t</text><text x=\"160\" y=\"182\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">ningún otro país produjo tanto</text></svg>"
+    },
+    {
+      "id": "c5",
+      "tipo": "idea",
+      "titulo": "Mucho cobre bajo tierra",
+      "texto": "Chile tiene además unos 180 millones de toneladas de reservas de cobre, de unos 980 millones en todo el mundo.",
+      "fuenteIds": [
+        "usgs-mcs"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Reservas de cobre bajo tierra: Chile unos 180 millones de toneladas y el mundo unos 980 millones</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><line x1=\"10\" y1=\"56\" x2=\"310\" y2=\"56\" class=\"as-svg__ink\" stroke-width=\"3\"/><text x=\"160\" y=\"40\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">reservas bajo tierra</text><rect x=\"30\" y=\"76\" width=\"47.8\" height=\"40\" rx=\"4\" class=\"as-svg__fill\"/><rect x=\"30\" y=\"76\" width=\"47.8\" height=\"40\" rx=\"4\" class=\"as-svg__ink\"/><text x=\"90\" y=\"102\" text-anchor=\"start\" class=\"as-svg__label\" font-size=\"16\">Chile: 180 millones t</text><rect x=\"30\" y=\"130\" width=\"260\" height=\"40\" rx=\"4\" class=\"as-svg__soft\"/><rect x=\"30\" y=\"130\" width=\"260\" height=\"40\" rx=\"4\" class=\"as-svg__ink\"/><text x=\"160\" y=\"156\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">mundo: 980 millones t</text></svg>"
+    },
+    {
+      "id": "c6",
+      "tipo": "pregunta",
+      "pregunta": "¿Cómo describe Memoria Chilena el papel del cobre en la economía chilena del siglo XX?",
+      "correctaId": "b",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Como un recurso sin importancia",
+          "retro": "No: lo describe como la principal riqueza y recurso de exportación de Chile."
+        },
+        {
+          "id": "b",
+          "texto": "Como la \"viga maestra\" de la economía",
+          "retro": "¡Así es! Principal riqueza y recurso de exportación, fue la \"viga maestra\" de la economía en el siglo XX."
+        },
+        {
+          "id": "c",
+          "texto": "Como un metal que Chile solo compraba",
+          "retro": "No: era la principal riqueza y recurso de exportación chileno."
+        }
+      ],
+      "fuenteIds": [
+        "mc-cobre"
+      ]
+    },
+    {
+      "id": "c7",
+      "tipo": "revelar",
+      "titulo": "Las grandes minas",
+      "texto": "En 1964 comenzó la \"chilenización del cobre\": Chile pasó a participar en la propiedad de la gran minería, asociado con capital extranjero. ¿Qué ocurrió después?",
+      "revelado": "El 11 de julio de 1971, el Congreso aprobó por votación unánime la reforma constitucional que nacionalizó la gran minería del cobre.",
+      "fuenteIds": [
+        "mc-cobre"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Línea de tiempo: en 1964 comienza la chilenización del cobre y en 1971 el Congreso aprueba la nacionalización</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"cobre-chile-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><line x1=\"30\" y1=\"100\" x2=\"290\" y2=\"100\" class=\"as-svg__ink\" stroke-width=\"3\"/><circle cx=\"70\" cy=\"100\" r=\"10\" class=\"as-svg__soft\"/><circle cx=\"70\" cy=\"100\" r=\"10\" class=\"as-svg__ink\"/><circle cx=\"250\" cy=\"100\" r=\"10\" class=\"as-svg__fill\"/><circle cx=\"250\" cy=\"100\" r=\"10\" class=\"as-svg__ink\"/><text x=\"70\" y=\"72\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"18\">1964</text><text x=\"70\" y=\"134\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">chilenización</text><text x=\"250\" y=\"72\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"18\">1971</text><text x=\"250\" y=\"134\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">nacionalización</text><line x1=\"92\" y1=\"100\" x2=\"222\" y2=\"100\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"2.5\" marker-end=\"url(#cobre-chile-ah)\"/><text x=\"160\" y=\"176\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">aprobada por votación unánime</text></svg>"
+    },
+    {
+      "id": "c8",
+      "tipo": "dato",
+      "texto": "De cada 100 toneladas de cobre refinado que importa Estados Unidos, unas 68 vienen de Chile, según el Servicio Geológico de ese país.",
+      "fuenteIds": [
+        "usgs-mcs"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>De cada 100 toneladas de cobre refinado que importa Estados Unidos, unas 68 vienen de Chile</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"cobre-chile-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><rect x=\"20\" y=\"40\" width=\"10\" height=\"10\" rx=\"2\" class=\"as-svg__fill\"/><rect x=\"33\" y=\"40\" width=\"10\" height=\"10\" rx=\"2\" class=\"as-svg__fill\"/><rect x=\"46\" y=\"40\" width=\"10\" height=\"10\" rx=\"2\" class=\"as-svg__fill\"/><rect x=\"59\" y=\"40\" width=\"10\" height=\"10\" rx=\"2\" class=\"as-svg__fill\"/><rect x=\"72\" y=\"40\" width=\"10\" height=\"10\" rx=\"2\" class=\"as-svg__fill\"/><rect x=\"85\" y=\"40\" width=\"10\" height=\"10\" rx=\"2\" class=\"as-svg__fill\"/><rect x=\"98\" y=\"40\" width=\"10\" height=\"10\" rx=\"2\" class=\"as-svg__fill\"/><rect x=\"111\" y=\"40\" width=\"10\" height=\"10\" rx=\"2\" class=\"as-svg__fill\"/><rect x=\"124\" y=\"40\" width=\"10\" height=\"10\" rx=\"2\" class=\"as-svg__fill\"/><rect x=\"137\" y=\"40\" width=\"10\" height=\"10\" rx=\"2\" class=\"as-svg__fill\"/><rect x=\"20\" y=\"53\" width=\"10\" height=\"10\" rx=\"2\" class=\"as-svg__fill\"/><rect x=\"33\" y=\"53\" width=\"10\" height=\"10\" rx=\"2\" class=\"as-svg__fill\"/><rect x=\"46\" y=\"53\" width=\"10\" height=\"10\" rx=\"2\" class=\"as-svg__fill\"/><rect x=\"59\" y=\"53\" width=\"10\" height=\"10\" rx=\"2\" class=\"as-svg__fill\"/><rect x=\"72\" y=\"53\" width=\"10\" height=\"10\" rx=\"2\" class=\"as-svg__fill\"/><rect x=\"85\" y=\"53\" width=\"10\" height=\"10\" rx=\"2\" class=\"as-svg__fill\"/><rect x=\"98\" y=\"53\" width=\"10\" height=\"10\" rx=\"2\" class=\"as-svg__fill\"/><rect x=\"111\" y=\"53\" width=\"10\" height=\"10\" rx=\"2\" class=\"as-svg__fill\"/><rect x=\"124\" y=\"53\" width=\"10\" height=\"10\" rx=\"2\" class=\"as-svg__fill\"/><rect x=\"137\" y=\"53\" width=\"10\" height=\"10\" rx=\"2\" class=\"as-svg__fill\"/><rect x=\"20\" y=\"66\" width=\"10\" height=\"10\" rx=\"2\" class=\"as-svg__fill\"/><rect x=\"33\" y=\"66\" width=\"10\" height=\"10\" rx=\"2\" class=\"as-svg__fill\"/><rect x=\"46\" y=\"66\" width=\"10\" height=\"10\" rx=\"2\" class=\"as-svg__fill\"/><rect x=\"59\" y=\"66\" width=\"10\" height=\"10\" rx=\"2\" class=\"as-svg__fill\"/><rect x=\"72\" y=\"66\" width=\"10\" height=\"10\" rx=\"2\" class=\"as-svg__fill\"/><rect x=\"85\" y=\"66\" width=\"10\" height=\"10\" rx=\"2\" class=\"as-svg__fill\"/><rect x=\"98\" y=\"66\" width=\"10\" height=\"10\" rx=\"2\" class=\"as-svg__fill\"/><rect x=\"111\" y=\"66\" width=\"10\" height=\"10\" rx=\"2\" class=\"as-svg__fill\"/><rect x=\"124\" y=\"66\" width=\"10\" height=\"10\" rx=\"2\" class=\"as-svg__fill\"/><rect x=\"137\" y=\"66\" width=\"10\" height=\"10\" rx=\"2\" class=\"as-svg__fill\"/><rect x=\"20\" y=\"79\" width=\"10\" height=\"10\" rx=\"2\" class=\"as-svg__fill\"/><rect x=\"33\" y=\"79\" width=\"10\" height=\"10\" rx=\"2\" class=\"as-svg__fill\"/><rect x=\"46\" y=\"79\" width=\"10\" height=\"10\" rx=\"2\" class=\"as-svg__fill\"/><rect x=\"59\" y=\"79\" width=\"10\" height=\"10\" rx=\"2\" class=\"as-svg__fill\"/><rect x=\"72\" y=\"79\" width=\"10\" height=\"10\" rx=\"2\" class=\"as-svg__fill\"/><rect x=\"85\" y=\"79\" width=\"10\" height=\"10\" rx=\"2\" class=\"as-svg__fill\"/><rect x=\"98\" y=\"79\" width=\"10\" height=\"10\" rx=\"2\" class=\"as-svg__fill\"/><rect x=\"111\" y=\"79\" width=\"10\" height=\"10\" rx=\"2\" class=\"as-svg__fill\"/><rect x=\"124\" y=\"79\" width=\"10\" height=\"10\" rx=\"2\" class=\"as-svg__fill\"/><rect x=\"137\" y=\"79\" width=\"10\" height=\"10\" rx=\"2\" class=\"as-svg__fill\"/><rect x=\"20\" y=\"92\" width=\"10\" height=\"10\" rx=\"2\" class=\"as-svg__fill\"/><rect x=\"33\" y=\"92\" width=\"10\" height=\"10\" rx=\"2\" class=\"as-svg__fill\"/><rect x=\"46\" y=\"92\" width=\"10\" height=\"10\" rx=\"2\" class=\"as-svg__fill\"/><rect x=\"59\" y=\"92\" width=\"10\" height=\"10\" rx=\"2\" class=\"as-svg__fill\"/><rect x=\"72\" y=\"92\" width=\"10\" height=\"10\" rx=\"2\" class=\"as-svg__fill\"/><rect x=\"85\" y=\"92\" width=\"10\" height=\"10\" rx=\"2\" class=\"as-svg__fill\"/><rect x=\"98\" y=\"92\" width=\"10\" height=\"10\" rx=\"2\" class=\"as-svg__fill\"/><rect x=\"111\" y=\"92\" width=\"10\" height=\"10\" rx=\"2\" class=\"as-svg__fill\"/><rect x=\"124\" y=\"92\" width=\"10\" height=\"10\" rx=\"2\" class=\"as-svg__fill\"/><rect x=\"137\" y=\"92\" width=\"10\" height=\"10\" rx=\"2\" class=\"as-svg__fill\"/><rect x=\"20\" y=\"105\" width=\"10\" height=\"10\" rx=\"2\" class=\"as-svg__fill\"/><rect x=\"33\" y=\"105\" width=\"10\" height=\"10\" rx=\"2\" class=\"as-svg__fill\"/><rect x=\"46\" y=\"105\" width=\"10\" height=\"10\" rx=\"2\" class=\"as-svg__fill\"/><rect x=\"59\" y=\"105\" width=\"10\" height=\"10\" rx=\"2\" class=\"as-svg__fill\"/><rect x=\"72\" y=\"105\" width=\"10\" height=\"10\" rx=\"2\" class=\"as-svg__fill\"/><rect x=\"85\" y=\"105\" width=\"10\" height=\"10\" rx=\"2\" class=\"as-svg__fill\"/><rect x=\"98\" y=\"105\" width=\"10\" height=\"10\" rx=\"2\" class=\"as-svg__fill\"/><rect x=\"111\" y=\"105\" width=\"10\" height=\"10\" rx=\"2\" class=\"as-svg__fill\"/><rect x=\"124\" y=\"105\" width=\"10\" height=\"10\" rx=\"2\" class=\"as-svg__fill\"/><rect x=\"137\" y=\"105\" width=\"10\" height=\"10\" rx=\"2\" class=\"as-svg__fill\"/><rect x=\"20\" y=\"118\" width=\"10\" height=\"10\" rx=\"2\" class=\"as-svg__fill\"/><rect x=\"33\" y=\"118\" width=\"10\" height=\"10\" rx=\"2\" class=\"as-svg__fill\"/><rect x=\"46\" y=\"118\" width=\"10\" height=\"10\" rx=\"2\" class=\"as-svg__fill\"/><rect x=\"59\" y=\"118\" width=\"10\" height=\"10\" rx=\"2\" class=\"as-svg__fill\"/><rect x=\"72\" y=\"118\" width=\"10\" height=\"10\" rx=\"2\" class=\"as-svg__fill\"/><rect x=\"85\" y=\"118\" width=\"10\" height=\"10\" rx=\"2\" class=\"as-svg__fill\"/><rect x=\"98\" y=\"118\" width=\"10\" height=\"10\" rx=\"2\" class=\"as-svg__fill\"/><rect x=\"111\" y=\"118\" width=\"10\" height=\"10\" rx=\"2\" class=\"as-svg__fill\"/><rect x=\"124\" y=\"118\" width=\"10\" height=\"10\" rx=\"2\" class=\"as-svg__soft\"/><rect x=\"137\" y=\"118\" width=\"10\" height=\"10\" rx=\"2\" class=\"as-svg__soft\"/><rect x=\"20\" y=\"131\" width=\"10\" height=\"10\" rx=\"2\" class=\"as-svg__soft\"/><rect x=\"33\" y=\"131\" width=\"10\" height=\"10\" rx=\"2\" class=\"as-svg__soft\"/><rect x=\"46\" y=\"131\" width=\"10\" height=\"10\" rx=\"2\" class=\"as-svg__soft\"/><rect x=\"59\" y=\"131\" width=\"10\" height=\"10\" rx=\"2\" class=\"as-svg__soft\"/><rect x=\"72\" y=\"131\" width=\"10\" height=\"10\" rx=\"2\" class=\"as-svg__soft\"/><rect x=\"85\" y=\"131\" width=\"10\" height=\"10\" rx=\"2\" class=\"as-svg__soft\"/><rect x=\"98\" y=\"131\" width=\"10\" height=\"10\" rx=\"2\" class=\"as-svg__soft\"/><rect x=\"111\" y=\"131\" width=\"10\" height=\"10\" rx=\"2\" class=\"as-svg__soft\"/><rect x=\"124\" y=\"131\" width=\"10\" height=\"10\" rx=\"2\" class=\"as-svg__soft\"/><rect x=\"137\" y=\"131\" width=\"10\" height=\"10\" rx=\"2\" class=\"as-svg__soft\"/><rect x=\"20\" y=\"144\" width=\"10\" height=\"10\" rx=\"2\" class=\"as-svg__soft\"/><rect x=\"33\" y=\"144\" width=\"10\" height=\"10\" rx=\"2\" class=\"as-svg__soft\"/><rect x=\"46\" y=\"144\" width=\"10\" height=\"10\" rx=\"2\" class=\"as-svg__soft\"/><rect x=\"59\" y=\"144\" width=\"10\" height=\"10\" rx=\"2\" class=\"as-svg__soft\"/><rect x=\"72\" y=\"144\" width=\"10\" height=\"10\" rx=\"2\" class=\"as-svg__soft\"/><rect x=\"85\" y=\"144\" width=\"10\" height=\"10\" rx=\"2\" class=\"as-svg__soft\"/><rect x=\"98\" y=\"144\" width=\"10\" height=\"10\" rx=\"2\" class=\"as-svg__soft\"/><rect x=\"111\" y=\"144\" width=\"10\" height=\"10\" rx=\"2\" class=\"as-svg__soft\"/><rect x=\"124\" y=\"144\" width=\"10\" height=\"10\" rx=\"2\" class=\"as-svg__soft\"/><rect x=\"137\" y=\"144\" width=\"10\" height=\"10\" rx=\"2\" class=\"as-svg__soft\"/><rect x=\"20\" y=\"157\" width=\"10\" height=\"10\" rx=\"2\" class=\"as-svg__soft\"/><rect x=\"33\" y=\"157\" width=\"10\" height=\"10\" rx=\"2\" class=\"as-svg__soft\"/><rect x=\"46\" y=\"157\" width=\"10\" height=\"10\" rx=\"2\" class=\"as-svg__soft\"/><rect x=\"59\" y=\"157\" width=\"10\" height=\"10\" rx=\"2\" class=\"as-svg__soft\"/><rect x=\"72\" y=\"157\" width=\"10\" height=\"10\" rx=\"2\" class=\"as-svg__soft\"/><rect x=\"85\" y=\"157\" width=\"10\" height=\"10\" rx=\"2\" class=\"as-svg__soft\"/><rect x=\"98\" y=\"157\" width=\"10\" height=\"10\" rx=\"2\" class=\"as-svg__soft\"/><rect x=\"111\" y=\"157\" width=\"10\" height=\"10\" rx=\"2\" class=\"as-svg__soft\"/><rect x=\"124\" y=\"157\" width=\"10\" height=\"10\" rx=\"2\" class=\"as-svg__soft\"/><rect x=\"137\" y=\"157\" width=\"10\" height=\"10\" rx=\"2\" class=\"as-svg__soft\"/><text x=\"240\" y=\"70\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"18\">68 de 100</text><text x=\"240\" y=\"96\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">vienen</text><text x=\"240\" y=\"116\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">de Chile</text><text x=\"160\" y=\"186\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">cobre refinado que importa Estados Unidos</text></svg>"
+    }
+  ],
+  "resumen": {
+    "titulo": "El cobre y Chile",
+    "puntos": [
+      "El cobre conduce muy bien la electricidad y el calor; la mayor parte se usa en aplicaciones eléctricas.",
+      "Chile es el país que más cobre extrae de sus minas y tiene grandes reservas.",
+      "Fue la \"viga maestra\" de la economía chilena en el siglo XX; en 1971 se nacionalizó la gran minería."
+    ]
+  },
+  "fuentes": [
+    {
+      "id": "usgs-mcs",
+      "entidad": "U.S. Geological Survey",
+      "titulo": "Mineral Commodity Summaries 2026: Copper",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-copper.pdf",
+      "ubicacion": "Tabla de producción mundial de mina y reservas; sección de importaciones",
+      "afirmaciones": [
+        "Producción de mina 2025 (estimada): Chile 5.300 miles de toneladas, la mayor de la tabla; mundo 23.000 miles de toneladas (redondeado)",
+        "Reservas: Chile 180.000 miles de toneladas; mundo 980.000 miles de toneladas",
+        "Fuentes de importación de cobre refinado de EE.UU.: Chile, 68 %"
+      ],
+      "respalda": [
+        "c1",
+        "c4",
+        "c5",
+        "c8"
+      ],
+      "consultadaEl": "2026-12-23"
+    },
+    {
+      "id": "usgs-nmic",
+      "entidad": "U.S. Geological Survey, National Minerals Information Center",
+      "titulo": "Copper Statistics and Information",
+      "url": "https://www.usgs.gov/centers/nmic/copper-statistics-and-information",
+      "ubicacion": "Texto introductorio",
+      "afirmaciones": [
+        "Por su alta ductilidad, maleabilidad, conductividad térmica y eléctrica y su resistencia a la corrosión, el cobre se ha convertido en un metal industrial principal",
+        "Los usos eléctricos del cobre, incluida la transmisión y generación de energía, el cableado de edificios, las telecomunicaciones y los productos eléctricos y electrónicos, suman cerca de tres cuartos del uso total"
+      ],
+      "respalda": [
+        "c2",
+        "c3"
+      ],
+      "consultadaEl": "2026-12-23"
+    },
+    {
+      "id": "mc-cobre",
+      "entidad": "Memoria Chilena, Biblioteca Nacional de Chile",
+      "titulo": "La nacionalización de la gran minería del cobre (1964-1971)",
+      "url": "https://www.memoriachilena.gob.cl/602/w3-article-3622.html",
+      "ubicacion": "Presentación",
+      "afirmaciones": [
+        "El cobre, principal riqueza y recurso de exportación chileno, ha sido la \"viga maestra\" de la economía en el siglo XX",
+        "La chilenización del cobre (1964) permitió la intervención chilena en la propiedad y dirección de la gran minería mediante la asociación con el capital extranjero",
+        "El proceso culminó el 11 de julio de 1971, cuando el Congreso Nacional aprobó por votación unánime la enmienda constitucional"
+      ],
+      "respalda": [
+        "c6",
+        "c7"
+      ],
+      "consultadaEl": "2026-12-23"
+    }
+  ],
+  "controlEditorial": {
+    "estado": "borrador",
+    "revisadoPor": null,
+    "fechaRevision": null
+  }
+}

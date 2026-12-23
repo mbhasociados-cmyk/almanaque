@@ -70,13 +70,13 @@ Una lección por día. Al publicar un tema, márcalo como [x] y anota id y fecha
 - [x] 27-12 ¿Por qué la leche se rebalsa al hervir y el agua no? — leche-rebalsa r1 (lote 11)
 - [x] 28-12 ¿Por qué vemos el relámpago antes de oír el trueno? — relampago-trueno r1 (lote 11)
 - [x] 29-12 ¿Por qué las abejas hacen panales hexagonales? — abejas-hexagonos r1 (lote 11)
-- [ ] ¿Por qué el cobre es tan importante para Chile?
-- [ ] ¿Cómo se forman las nubes?
-- [ ] ¿Qué es la UTM y para qué se usa?
-- [ ] ¿Cómo lee un código de barras la caja del supermercado?
-- [ ] ¿Qué fue la Primera Junta Nacional de Gobierno de 1810?
-- [ ] ¿Por qué se forma el rocío en las mañanas?
-- [ ] ¿Qué son El Niño y La Niña?
+- [x] 30-12 ¿Por qué el cobre es tan importante para Chile? — cobre-chile r1 (lote 12)
+- [x] 31-12 ¿Cómo se forman las nubes? — nubes-forman r1 (lote 12)
+- [x] 01-01 ¿Qué es la UTM y para qué se usa? — utm-chile r1 (lote 12)
+- [x] 02-01 ¿Cómo lee un código de barras la caja del supermercado? — codigo-barras r1 (lote 12)
+- [x] 03-01 ¿Qué fue la Primera Junta Nacional de Gobierno de 1810? — primera-junta r1 (lote 12)
+- [x] 04-01 ¿Por qué se forma el rocío en las mañanas? — rocio-manana r1 (lote 12)
+- [x] 05-01 ¿Qué son El Niño y La Niña? — nino-nina r1 (lote 12)
 - [ ] ¿Por qué brillan las luciérnagas?
 - [ ] ¿Cómo funciona un panel solar?
 - [ ] ¿Por qué el aceite y el agua no se mezclan?

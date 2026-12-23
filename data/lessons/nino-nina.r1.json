@@ -1,0 +1,196 @@
+{
+  "schemaVersion": "2.0",
+  "id": "nino-nina",
+  "revision": 1,
+  "idioma": "es-CL",
+  "disciplina": "Ciencias de la Tierra",
+  "familia": "geografia",
+  "titulo": "¿Qué son El Niño y La Niña?",
+  "subtitulo": "Dos patrones del Pacífico que cambian el clima del mundo.",
+  "minutosEstimados": 5,
+  "tarjetas": [
+    {
+      "id": "c1",
+      "tipo": "portada",
+      "titulo": "¿Qué son El Niño y La Niña?",
+      "texto": "Son dos patrones del clima que nacen en el océano Pacífico y pueden cambiar el tiempo en todo el mundo. ¿Cómo funcionan?",
+      "fuenteIds": [
+        "noaa-ninonina"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>El océano Pacífico, donde nacen El Niño y La Niña, dos patrones del clima</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><path d=\"M0 70 q10 -8 20 0 t20 0 q10 -8 20 0 t20 0 q10 -8 20 0 t20 0 q10 -8 20 0 t20 0 q10 -8 20 0 t20 0 q10 -8 20 0 t20 0 q10 -8 20 0 t20 0 q10 -8 20 0 t20 0 L320 200 L0 200 Z\" class=\"as-svg__cool\"/><path d=\"M0 70 q10 -8 20 0 t20 0 q10 -8 20 0 t20 0 q10 -8 20 0 t20 0 q10 -8 20 0 t20 0 q10 -8 20 0 t20 0 q10 -8 20 0 t20 0 q10 -8 20 0 t20 0 q10 -8 20 0 t20 0 L320 200 L0 200 Z\" class=\"as-svg__ink\"/><text x=\"160\" y=\"44\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"18\">océano Pacífico</text><text x=\"90\" y=\"150\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">El Niño</text><text x=\"230\" y=\"150\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">La Niña</text><text x=\"160\" y=\"186\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">pueden cambiar el tiempo en el mundo</text></svg>"
+    },
+    {
+      "id": "c2",
+      "tipo": "idea",
+      "titulo": "Lo normal",
+      "texto": "Normalmente, los vientos alisios soplan hacia el oeste por el ecuador y llevan agua cálida desde Sudamérica hacia Asia. Frente a Sudamérica, en cambio, sube agua fría desde lo profundo.",
+      "fuenteIds": [
+        "noaa-ninonina"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Lo normal: los alisios soplan hacia el oeste y llevan agua cálida hacia Asia; frente a Sudamérica sube agua fría</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"nino-nina-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><rect x=\"10\" y=\"70\" width=\"40\" height=\"100\" rx=\"4\" class=\"as-svg__warm\"/><rect x=\"10\" y=\"70\" width=\"40\" height=\"100\" rx=\"4\" class=\"as-svg__ink\"/><rect x=\"270\" y=\"70\" width=\"40\" height=\"100\" rx=\"4\" class=\"as-svg__warm\"/><rect x=\"270\" y=\"70\" width=\"40\" height=\"100\" rx=\"4\" class=\"as-svg__ink\"/><text x=\"30\" y=\"190\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">Asia</text><text x=\"290\" y=\"190\" text-anchor=\"end\" class=\"as-svg__label\" font-size=\"15\">Sudamérica</text><rect x=\"50\" y=\"100\" width=\"220\" height=\"70\" class=\"as-svg__cool\"/><line x1=\"50\" y1=\"100\" x2=\"270\" y2=\"100\" class=\"as-svg__ink\" stroke-width=\"2\"/><path d=\"M50 100 L50 130 L160 104 L160 100 Z\" class=\"as-svg__sun\"/><line x1=\"250\" y1=\"60\" x2=\"90\" y2=\"60\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"3\" marker-end=\"url(#nino-nina-ah)\"/><text x=\"170\" y=\"46\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">alisios</text><text x=\"110\" y=\"140\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">agua cálida</text><line x1=\"250\" y1=\"166\" x2=\"250\" y2=\"108\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"3\" marker-end=\"url(#nino-nina-ah)\"/><text x=\"214\" y=\"148\" text-anchor=\"end\" class=\"as-svg__label\" font-size=\"15\">agua fría</text></svg>"
+    },
+    {
+      "id": "c3",
+      "tipo": "pregunta",
+      "pregunta": "¿Qué les pasa a los vientos alisios durante El Niño?",
+      "correctaId": "a",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Se debilitan",
+          "retro": "¡Correcto! Con El Niño, los alisios se debilitan."
+        },
+        {
+          "id": "b",
+          "texto": "Soplan más fuerte que nunca",
+          "retro": "No: eso ocurre con La Niña. Con El Niño, los alisios se debilitan."
+        },
+        {
+          "id": "c",
+          "texto": "Desaparecen para siempre",
+          "retro": "No: solo se debilitan durante un tiempo."
+        }
+      ],
+      "fuenteIds": [
+        "noaa-ninonina"
+      ]
+    },
+    {
+      "id": "c4",
+      "tipo": "idea",
+      "titulo": "El Niño",
+      "texto": "Con El Niño, los alisios se debilitan y el agua fría sube menos o deja de subir. El Pacífico ecuatorial queda más cálido de lo normal.",
+      "fuenteIds": [
+        "noaa-ninonina",
+        "psl-enso"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Con El Niño, los alisios se debilitan, sube menos agua fría y el Pacífico ecuatorial queda más cálido</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"nino-nina-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><rect x=\"10\" y=\"70\" width=\"40\" height=\"100\" rx=\"4\" class=\"as-svg__warm\"/><rect x=\"10\" y=\"70\" width=\"40\" height=\"100\" rx=\"4\" class=\"as-svg__ink\"/><rect x=\"270\" y=\"70\" width=\"40\" height=\"100\" rx=\"4\" class=\"as-svg__warm\"/><rect x=\"270\" y=\"70\" width=\"40\" height=\"100\" rx=\"4\" class=\"as-svg__ink\"/><text x=\"30\" y=\"190\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">Asia</text><text x=\"290\" y=\"190\" text-anchor=\"end\" class=\"as-svg__label\" font-size=\"15\">Sudamérica</text><rect x=\"50\" y=\"100\" width=\"220\" height=\"70\" class=\"as-svg__cool\"/><line x1=\"50\" y1=\"100\" x2=\"270\" y2=\"100\" class=\"as-svg__ink\" stroke-width=\"2\"/><path d=\"M50 100 L50 120 L250 104 L250 100 Z\" class=\"as-svg__sun\"/><line x1=\"230\" y1=\"60\" x2=\"170\" y2=\"60\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"1.5\" marker-end=\"url(#nino-nina-ah)\"/><text x=\"160\" y=\"40\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">alisios débiles</text><text x=\"150\" y=\"140\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">más cálido</text><line x1=\"250\" y1=\"166\" x2=\"250\" y2=\"132\" class=\"as-svg__ink\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><line x1=\"244\" y1=\"134\" x2=\"256\" y2=\"146\" class=\"as-svg__ink\" stroke-width=\"3\"/><line x1=\"244\" y1=\"146\" x2=\"256\" y2=\"134\" class=\"as-svg__ink\" stroke-width=\"3\"/></svg>"
+    },
+    {
+      "id": "c5",
+      "tipo": "idea",
+      "titulo": "La Niña, lo opuesto",
+      "texto": "Con La Niña, los alisios soplan aún más fuerte y empujan más agua cálida hacia Asia. Sube más agua fría y el Pacífico ecuatorial queda más frío de lo normal.",
+      "fuenteIds": [
+        "noaa-ninonina",
+        "psl-enso"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Con La Niña, los alisios soplan más fuerte, empujan más agua cálida hacia Asia, sube más agua fría y el Pacífico queda más frío</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"nino-nina-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><rect x=\"10\" y=\"70\" width=\"40\" height=\"100\" rx=\"4\" class=\"as-svg__warm\"/><rect x=\"10\" y=\"70\" width=\"40\" height=\"100\" rx=\"4\" class=\"as-svg__ink\"/><rect x=\"270\" y=\"70\" width=\"40\" height=\"100\" rx=\"4\" class=\"as-svg__warm\"/><rect x=\"270\" y=\"70\" width=\"40\" height=\"100\" rx=\"4\" class=\"as-svg__ink\"/><text x=\"30\" y=\"190\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">Asia</text><text x=\"290\" y=\"190\" text-anchor=\"end\" class=\"as-svg__label\" font-size=\"15\">Sudamérica</text><rect x=\"50\" y=\"100\" width=\"220\" height=\"70\" class=\"as-svg__cool\"/><line x1=\"50\" y1=\"100\" x2=\"270\" y2=\"100\" class=\"as-svg__ink\" stroke-width=\"2\"/><path d=\"M50 100 L50 130 L130 104 L130 100 Z\" class=\"as-svg__sun\"/><line x1=\"260\" y1=\"56\" x2=\"70\" y2=\"56\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"5\" marker-end=\"url(#nino-nina-ah)\"/><text x=\"170\" y=\"40\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">alisios más fuertes</text><text x=\"90\" y=\"126\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">cálida</text><line x1=\"200\" y1=\"166\" x2=\"200\" y2=\"108\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"4\" marker-end=\"url(#nino-nina-ah)\"/><line x1=\"245\" y1=\"166\" x2=\"245\" y2=\"108\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"4\" marker-end=\"url(#nino-nina-ah)\"/><text x=\"150\" y=\"150\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">más fría</text></svg>"
+    },
+    {
+      "id": "c6",
+      "tipo": "pregunta",
+      "pregunta": "¿Cada cuánto ocurren El Niño y La Niña?",
+      "correctaId": "c",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Todos los años, en la misma fecha",
+          "retro": "No: ocurren en promedio cada dos a siete años, y no siguen un calendario fijo."
+        },
+        {
+          "id": "b",
+          "texto": "Una vez por siglo",
+          "retro": "No: son mucho más frecuentes, en promedio cada dos a siete años."
+        },
+        {
+          "id": "c",
+          "texto": "En promedio, cada dos a siete años, sin un calendario fijo",
+          "retro": "¡Así es! Ocurren en promedio cada dos a siete años, pero no de forma regular."
+        }
+      ],
+      "fuenteIds": [
+        "noaa-ninonina"
+      ]
+    },
+    {
+      "id": "c7",
+      "tipo": "revelar",
+      "titulo": "¿Por qué \"El Niño\"?",
+      "texto": "El nombre lo pusieron pescadores sudamericanos que notaron, hace siglos, que a veces el agua estaba inusualmente cálida. ¿A qué niño se refiere?",
+      "revelado": "Al Niño de Navidad: lo llamaron \"El Niño de Navidad\" porque ese calentamiento suele llegar a su punto máximo cerca de diciembre.",
+      "fuenteIds": [
+        "noaa-ninonina"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Pescadores sudamericanos lo llamaron El Niño de Navidad, porque el agua cálida llegaba a su punto máximo cerca de diciembre</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><path d=\"M0 130 q10 -8 20 0 t20 0 q10 -8 20 0 t20 0 q10 -8 20 0 t20 0 q10 -8 20 0 t20 0 q10 -8 20 0 t20 0 q10 -8 20 0 t20 0 q10 -8 20 0 t20 0 q10 -8 20 0 t20 0 L320 200 L0 200 Z\" class=\"as-svg__cool\"/><path d=\"M0 130 q10 -8 20 0 t20 0 q10 -8 20 0 t20 0 q10 -8 20 0 t20 0 q10 -8 20 0 t20 0 q10 -8 20 0 t20 0 q10 -8 20 0 t20 0 q10 -8 20 0 t20 0 q10 -8 20 0 t20 0 L320 200 L0 200 Z\" class=\"as-svg__ink\"/><path d=\"M57 120 L123 120 L112 135.4 L68 135.4 Z\" class=\"as-svg__warm\"/><path d=\"M57 120 L123 120 L112 135.4 L68 135.4 Z\" class=\"as-svg__ink\"/><line x1=\"90\" y1=\"120\" x2=\"90\" y2=\"87\" class=\"as-svg__ink\" /><path d=\"M92 89.2 L114.2 114 L92 114 Z\" class=\"as-svg__soft\"/><path d=\"M92 89.2 L114.2 114 L92 114 Z\" class=\"as-svg__ink\"/><rect x=\"190\" y=\"40\" width=\"110\" height=\"80\" rx=\"6\" class=\"as-svg__soft\"/><rect x=\"190\" y=\"40\" width=\"110\" height=\"80\" rx=\"6\" class=\"as-svg__ink\"/><rect x=\"190\" y=\"40\" width=\"110\" height=\"22\" rx=\"6\" class=\"as-svg__fill\"/><line x1=\"204\" y1=\"34\" x2=\"204\" y2=\"48\" class=\"as-svg__ink\" stroke-width=\"3\"/><line x1=\"286\" y1=\"34\" x2=\"286\" y2=\"48\" class=\"as-svg__ink\" stroke-width=\"3\"/><text x=\"245.0\" y=\"94.0\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">diciembre</text><text x=\"160\" y=\"186\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">El Niño de Navidad</text></svg>"
+    },
+    {
+      "id": "c8",
+      "tipo": "dato",
+      "texto": "El agua más cálida también afecta la vida del mar: durante El Niño cambian la cantidad de peces y el lugar donde están frente al norte de Sudamérica.",
+      "fuenteIds": [
+        "noaa-elnino"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Con El Niño, frente al norte de Sudamérica cambian la cantidad de peces y el lugar donde están</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"nino-nina-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><path d=\"M0 60 q10 -8 20 0 t20 0 q10 -8 20 0 t20 0 q10 -8 20 0 t20 0 q10 -8 20 0 t20 0 q10 -8 20 0 t20 0 q10 -8 20 0 t20 0 q10 -8 20 0 t20 0 q10 -8 20 0 t20 0 L320 200 L0 200 Z\" class=\"as-svg__cool\"/><path d=\"M0 60 q10 -8 20 0 t20 0 q10 -8 20 0 t20 0 q10 -8 20 0 t20 0 q10 -8 20 0 t20 0 q10 -8 20 0 t20 0 q10 -8 20 0 t20 0 q10 -8 20 0 t20 0 q10 -8 20 0 t20 0 L320 200 L0 200 Z\" class=\"as-svg__ink\"/><path d=\"M60.2 110 Q80 96.8 99.8 110 Q80 123.2 60.2 110 Z M60.2 110 L49.2 101.2 L49.2 118.8 Z\" class=\"as-svg__fill\"/><path d=\"M60.2 110 Q80 96.8 99.8 110 Q80 123.2 60.2 110 Z M60.2 110 L49.2 101.2 L49.2 118.8 Z\" class=\"as-svg__ink\"/><path d=\"M133.8 140 Q150 129.2 166.2 140 Q150 150.8 133.8 140 Z M133.8 140 L124.8 132.8 L124.8 147.2 Z\" class=\"as-svg__fill\"/><path d=\"M133.8 140 Q150 129.2 166.2 140 Q150 150.8 133.8 140 Z M133.8 140 L124.8 132.8 L124.8 147.2 Z\" class=\"as-svg__ink\"/><path d=\"M212 106 Q230 94 248 106 Q230 118 212 106 Z M212 106 L202 98 L202 114 Z\" class=\"as-svg__fill\"/><path d=\"M212 106 Q230 94 248 106 Q230 118 212 106 Z M212 106 L202 98 L202 114 Z\" class=\"as-svg__ink\"/><line x1=\"160\" y1=\"110\" x2=\"196\" y2=\"110\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"2\" marker-end=\"url(#nino-nina-ah)\"/><text x=\"160\" y=\"186\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">cambian cantidad y lugar</text><text x=\"160\" y=\"44\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">agua más cálida</text></svg>"
+    }
+  ],
+  "resumen": {
+    "titulo": "El Niño y La Niña",
+    "puntos": [
+      "Son patrones opuestos del clima que nacen en el océano Pacífico tropical.",
+      "Con El Niño los alisios se debilitan y el Pacífico se calienta; con La Niña soplan más fuerte y se enfría.",
+      "Ocurren en promedio cada dos a siete años y pueden cambiar el tiempo en todo el mundo."
+    ]
+  },
+  "fuentes": [
+    {
+      "id": "noaa-ninonina",
+      "entidad": "NOAA, National Ocean Service",
+      "titulo": "What are El Niño and La Niña?",
+      "url": "https://oceanservice.noaa.gov/facts/ninonina.html",
+      "ubicacion": "Texto completo",
+      "afirmaciones": [
+        "El Niño y La Niña son patrones climáticos del océano Pacífico que pueden afectar el tiempo en todo el mundo",
+        "Normalmente, los alisios soplan hacia el oeste por el ecuador, llevando agua cálida de Sudamérica hacia Asia, y sube agua fría desde las profundidades (afloramiento)",
+        "Durante El Niño los alisios se debilitan y el afloramiento se debilita o se detiene",
+        "Durante La Niña los alisios son aún más fuertes y empujan más agua cálida hacia Asia; el afloramiento aumenta",
+        "Ocurren en promedio cada dos a siete años, sin un calendario regular",
+        "Pescadores sudamericanos notaron en el siglo XVII periodos de agua inusualmente cálida; lo llamaron El Niño de Navidad porque suele alcanzar su máximo cerca de diciembre"
+      ],
+      "respalda": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5",
+        "c6",
+        "c7"
+      ],
+      "consultadaEl": "2026-12-23"
+    },
+    {
+      "id": "psl-enso",
+      "entidad": "NOAA, Physical Sciences Laboratory",
+      "titulo": "ENSO 101",
+      "url": "https://www.psl.noaa.gov/enso/enso_101.html",
+      "ubicacion": "Texto completo",
+      "afirmaciones": [
+        "El Niño se caracteriza por temperaturas del océano inusualmente cálidas en el Pacífico ecuatorial; La Niña, por temperaturas inusualmente frías en esa región"
+      ],
+      "respalda": [
+        "c4",
+        "c5"
+      ],
+      "consultadaEl": "2026-12-23"
+    },
+    {
+      "id": "noaa-elnino",
+      "entidad": "NOAA",
+      "titulo": "Understanding El Niño",
+      "url": "https://www.noaa.gov/understanding-el-nino",
+      "ubicacion": "Texto completo",
+      "afirmaciones": [
+        "Las aguas más cálidas y las corrientes alteradas durante El Niño cambian la distribución y la abundancia de peces y otras especies frente a la costa norte de Sudamérica"
+      ],
+      "respalda": [
+        "c8"
+      ],
+      "consultadaEl": "2026-12-23"
+    }
+  ],
+  "controlEditorial": {
+    "estado": "borrador",
+    "revisadoPor": null,
+    "fechaRevision": null
+  }
+}

@@ -1,0 +1,207 @@
+{
+  "schemaVersion": "2.0",
+  "id": "codigo-barras",
+  "revision": 1,
+  "idioma": "es-CL",
+  "disciplina": "Tecnología",
+  "familia": "tecnologia",
+  "titulo": "¿Cómo lee un código de barras la caja del supermercado?",
+  "subtitulo": "Luz que rebota, pulsos eléctricos y un número.",
+  "minutosEstimados": 5,
+  "tarjetas": [
+    {
+      "id": "c1",
+      "tipo": "portada",
+      "titulo": "¿Cómo lee un código de barras la caja del supermercado?",
+      "texto": "Pasas un producto por la caja y suena un pitido. ¿Qué pasó en ese instante?",
+      "fuenteIds": [
+        "ets-barras"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Un lector de la caja ilumina un código de barras y suena un pitido</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><rect x=\"32\" y=\"52\" width=\"136\" height=\"86\" rx=\"4\" class=\"as-svg__soft\"/><rect x=\"32\" y=\"52\" width=\"136\" height=\"86\" rx=\"4\" class=\"as-svg__ink\"/><rect x=\"40\" y=\"60\" width=\"4.4\" height=\"70\" class=\"as-svg__label\"/><rect x=\"45.9\" y=\"60\" width=\"1.5\" height=\"70\" class=\"as-svg__label\"/><rect x=\"50.2\" y=\"60\" width=\"2.9\" height=\"70\" class=\"as-svg__label\"/><rect x=\"56.1\" y=\"60\" width=\"1.5\" height=\"70\" class=\"as-svg__label\"/><rect x=\"59\" y=\"60\" width=\"1.5\" height=\"70\" class=\"as-svg__label\"/><rect x=\"63.4\" y=\"60\" width=\"4.4\" height=\"70\" class=\"as-svg__label\"/><rect x=\"70.7\" y=\"60\" width=\"2.9\" height=\"70\" class=\"as-svg__label\"/><rect x=\"75.1\" y=\"60\" width=\"1.5\" height=\"70\" class=\"as-svg__label\"/><rect x=\"79.5\" y=\"60\" width=\"1.5\" height=\"70\" class=\"as-svg__label\"/><rect x=\"83.9\" y=\"60\" width=\"2.9\" height=\"70\" class=\"as-svg__label\"/><rect x=\"88.3\" y=\"60\" width=\"4.4\" height=\"70\" class=\"as-svg__label\"/><rect x=\"95.6\" y=\"60\" width=\"1.5\" height=\"70\" class=\"as-svg__label\"/><rect x=\"100\" y=\"60\" width=\"2.9\" height=\"70\" class=\"as-svg__label\"/><rect x=\"104.4\" y=\"60\" width=\"2.9\" height=\"70\" class=\"as-svg__label\"/><rect x=\"110.2\" y=\"60\" width=\"1.5\" height=\"70\" class=\"as-svg__label\"/><rect x=\"114.6\" y=\"60\" width=\"1.5\" height=\"70\" class=\"as-svg__label\"/><rect x=\"117.6\" y=\"60\" width=\"4.4\" height=\"70\" class=\"as-svg__label\"/><rect x=\"124.9\" y=\"60\" width=\"1.5\" height=\"70\" class=\"as-svg__label\"/><rect x=\"129.3\" y=\"60\" width=\"2.9\" height=\"70\" class=\"as-svg__label\"/><rect x=\"133.7\" y=\"60\" width=\"1.5\" height=\"70\" class=\"as-svg__label\"/><rect x=\"138\" y=\"60\" width=\"1.5\" height=\"70\" class=\"as-svg__label\"/><rect x=\"142.4\" y=\"60\" width=\"2.9\" height=\"70\" class=\"as-svg__label\"/><rect x=\"146.8\" y=\"60\" width=\"4.4\" height=\"70\" class=\"as-svg__label\"/><rect x=\"154.1\" y=\"60\" width=\"1.5\" height=\"70\" class=\"as-svg__label\"/><path d=\"M196 95 L246 81 L246 109 Z\" class=\"as-svg__fill\"/><path d=\"M196 95 L246 81 L246 109 Z\" class=\"as-svg__ink\"/><rect x=\"246\" y=\"79\" width=\"40\" height=\"32\" rx=\"6\" class=\"as-svg__warm\"/><rect x=\"246\" y=\"79\" width=\"40\" height=\"32\" rx=\"6\" class=\"as-svg__ink\"/><path d=\"M196 95 L170 70 L170 120 Z\" class=\"as-svg__warm\"/><text x=\"270\" y=\"54\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"18\">¡bip!</text><text x=\"160\" y=\"180\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">¿qué pasó en ese instante?</text></svg>"
+    },
+    {
+      "id": "c2",
+      "tipo": "idea",
+      "titulo": "Números hechos rayas",
+      "texto": "Un código de barras representa, con barras negras y blancas, la fila de números impresa debajo. Está hecho para que una máquina lo lea rápido.",
+      "fuenteIds": [
+        "ets-barras"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Las barras negras y blancas representan la fila de números impresa debajo</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"codigo-barras-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><rect x=\"52\" y=\"28\" width=\"216\" height=\"96\" rx=\"4\" class=\"as-svg__soft\"/><rect x=\"52\" y=\"28\" width=\"216\" height=\"96\" rx=\"4\" class=\"as-svg__ink\"/><rect x=\"60\" y=\"36\" width=\"7.3\" height=\"80\" class=\"as-svg__label\"/><rect x=\"69.8\" y=\"36\" width=\"2.4\" height=\"80\" class=\"as-svg__label\"/><rect x=\"77.1\" y=\"36\" width=\"4.9\" height=\"80\" class=\"as-svg__label\"/><rect x=\"86.8\" y=\"36\" width=\"2.4\" height=\"80\" class=\"as-svg__label\"/><rect x=\"91.7\" y=\"36\" width=\"2.4\" height=\"80\" class=\"as-svg__label\"/><rect x=\"99\" y=\"36\" width=\"7.3\" height=\"80\" class=\"as-svg__label\"/><rect x=\"111.2\" y=\"36\" width=\"4.9\" height=\"80\" class=\"as-svg__label\"/><rect x=\"118.5\" y=\"36\" width=\"2.4\" height=\"80\" class=\"as-svg__label\"/><rect x=\"125.9\" y=\"36\" width=\"2.4\" height=\"80\" class=\"as-svg__label\"/><rect x=\"133.2\" y=\"36\" width=\"4.9\" height=\"80\" class=\"as-svg__label\"/><rect x=\"140.5\" y=\"36\" width=\"7.3\" height=\"80\" class=\"as-svg__label\"/><rect x=\"152.7\" y=\"36\" width=\"2.4\" height=\"80\" class=\"as-svg__label\"/><rect x=\"160\" y=\"36\" width=\"4.9\" height=\"80\" class=\"as-svg__label\"/><rect x=\"167.3\" y=\"36\" width=\"4.9\" height=\"80\" class=\"as-svg__label\"/><rect x=\"177.1\" y=\"36\" width=\"2.4\" height=\"80\" class=\"as-svg__label\"/><rect x=\"184.4\" y=\"36\" width=\"2.4\" height=\"80\" class=\"as-svg__label\"/><rect x=\"189.3\" y=\"36\" width=\"7.3\" height=\"80\" class=\"as-svg__label\"/><rect x=\"201.5\" y=\"36\" width=\"2.4\" height=\"80\" class=\"as-svg__label\"/><rect x=\"208.8\" y=\"36\" width=\"4.9\" height=\"80\" class=\"as-svg__label\"/><rect x=\"216.1\" y=\"36\" width=\"2.4\" height=\"80\" class=\"as-svg__label\"/><rect x=\"223.4\" y=\"36\" width=\"2.4\" height=\"80\" class=\"as-svg__label\"/><rect x=\"230.7\" y=\"36\" width=\"4.9\" height=\"80\" class=\"as-svg__label\"/><rect x=\"238\" y=\"36\" width=\"7.3\" height=\"80\" class=\"as-svg__label\"/><rect x=\"250.2\" y=\"36\" width=\"2.4\" height=\"80\" class=\"as-svg__label\"/><rect x=\"62\" y=\"130\" width=\"13\" height=\"18\" rx=\"2\" class=\"as-svg__soft\"/><rect x=\"62\" y=\"130\" width=\"13\" height=\"18\" rx=\"2\" class=\"as-svg__ink\"/><rect x=\"79\" y=\"130\" width=\"13\" height=\"18\" rx=\"2\" class=\"as-svg__soft\"/><rect x=\"79\" y=\"130\" width=\"13\" height=\"18\" rx=\"2\" class=\"as-svg__ink\"/><rect x=\"96\" y=\"130\" width=\"13\" height=\"18\" rx=\"2\" class=\"as-svg__soft\"/><rect x=\"96\" y=\"130\" width=\"13\" height=\"18\" rx=\"2\" class=\"as-svg__ink\"/><rect x=\"113\" y=\"130\" width=\"13\" height=\"18\" rx=\"2\" class=\"as-svg__soft\"/><rect x=\"113\" y=\"130\" width=\"13\" height=\"18\" rx=\"2\" class=\"as-svg__ink\"/><rect x=\"130\" y=\"130\" width=\"13\" height=\"18\" rx=\"2\" class=\"as-svg__soft\"/><rect x=\"130\" y=\"130\" width=\"13\" height=\"18\" rx=\"2\" class=\"as-svg__ink\"/><rect x=\"147\" y=\"130\" width=\"13\" height=\"18\" rx=\"2\" class=\"as-svg__soft\"/><rect x=\"147\" y=\"130\" width=\"13\" height=\"18\" rx=\"2\" class=\"as-svg__ink\"/><rect x=\"164\" y=\"130\" width=\"13\" height=\"18\" rx=\"2\" class=\"as-svg__soft\"/><rect x=\"164\" y=\"130\" width=\"13\" height=\"18\" rx=\"2\" class=\"as-svg__ink\"/><rect x=\"181\" y=\"130\" width=\"13\" height=\"18\" rx=\"2\" class=\"as-svg__soft\"/><rect x=\"181\" y=\"130\" width=\"13\" height=\"18\" rx=\"2\" class=\"as-svg__ink\"/><rect x=\"198\" y=\"130\" width=\"13\" height=\"18\" rx=\"2\" class=\"as-svg__soft\"/><rect x=\"198\" y=\"130\" width=\"13\" height=\"18\" rx=\"2\" class=\"as-svg__ink\"/><rect x=\"215\" y=\"130\" width=\"13\" height=\"18\" rx=\"2\" class=\"as-svg__soft\"/><rect x=\"215\" y=\"130\" width=\"13\" height=\"18\" rx=\"2\" class=\"as-svg__ink\"/><rect x=\"232\" y=\"130\" width=\"13\" height=\"18\" rx=\"2\" class=\"as-svg__soft\"/><rect x=\"232\" y=\"130\" width=\"13\" height=\"18\" rx=\"2\" class=\"as-svg__ink\"/><rect x=\"249\" y=\"130\" width=\"13\" height=\"18\" rx=\"2\" class=\"as-svg__soft\"/><rect x=\"249\" y=\"130\" width=\"13\" height=\"18\" rx=\"2\" class=\"as-svg__ink\"/><text x=\"160\" y=\"182\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">la fila de números de abajo</text></svg>"
+    },
+    {
+      "id": "c3",
+      "tipo": "pregunta",
+      "pregunta": "Cuando el lector ilumina el código, ¿qué zonas devuelven más luz?",
+      "correctaId": "a",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Las blancas",
+          "retro": "¡Correcto! Las zonas blancas reflejan la mayor parte de la luz y las negras, la menor."
+        },
+        {
+          "id": "b",
+          "texto": "Las negras",
+          "retro": "Al revés: las negras reflejan muy poca luz y las blancas, la mayor parte."
+        },
+        {
+          "id": "c",
+          "texto": "Todas por igual",
+          "retro": "No: las blancas reflejan la mayor parte de la luz y las negras, la menor. Esa diferencia es la que se lee."
+        }
+      ],
+      "fuenteIds": [
+        "ets-barras"
+      ]
+    },
+    {
+      "id": "c4",
+      "tipo": "idea",
+      "titulo": "Luz que va y vuelve",
+      "texto": "El lector ilumina el código con luz LED o láser. La luz que rebota llega a una célula fotoeléctrica, que la convierte en pulsos eléctricos según las franjas.",
+      "fuenteIds": [
+        "ets-barras"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>El lector ilumina el código; la luz que rebota llega a una célula fotoeléctrica, que la convierte en pulsos eléctricos</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"codigo-barras-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><rect x=\"12\" y=\"52\" width=\"86\" height=\"86\" rx=\"4\" class=\"as-svg__soft\"/><rect x=\"12\" y=\"52\" width=\"86\" height=\"86\" rx=\"4\" class=\"as-svg__ink\"/><rect x=\"20\" y=\"60\" width=\"2.6\" height=\"70\" class=\"as-svg__label\"/><rect x=\"23.4\" y=\"60\" width=\"0.9\" height=\"70\" class=\"as-svg__label\"/><rect x=\"26\" y=\"60\" width=\"1.7\" height=\"70\" class=\"as-svg__label\"/><rect x=\"29.4\" y=\"60\" width=\"0.9\" height=\"70\" class=\"as-svg__label\"/><rect x=\"31.1\" y=\"60\" width=\"0.9\" height=\"70\" class=\"as-svg__label\"/><rect x=\"33.7\" y=\"60\" width=\"2.6\" height=\"70\" class=\"as-svg__label\"/><rect x=\"37.9\" y=\"60\" width=\"1.7\" height=\"70\" class=\"as-svg__label\"/><rect x=\"40.5\" y=\"60\" width=\"0.9\" height=\"70\" class=\"as-svg__label\"/><rect x=\"43\" y=\"60\" width=\"0.9\" height=\"70\" class=\"as-svg__label\"/><rect x=\"45.6\" y=\"60\" width=\"1.7\" height=\"70\" class=\"as-svg__label\"/><rect x=\"48.2\" y=\"60\" width=\"2.6\" height=\"70\" class=\"as-svg__label\"/><rect x=\"52.4\" y=\"60\" width=\"0.9\" height=\"70\" class=\"as-svg__label\"/><rect x=\"55\" y=\"60\" width=\"1.7\" height=\"70\" class=\"as-svg__label\"/><rect x=\"57.6\" y=\"60\" width=\"1.7\" height=\"70\" class=\"as-svg__label\"/><rect x=\"61\" y=\"60\" width=\"0.9\" height=\"70\" class=\"as-svg__label\"/><rect x=\"63.5\" y=\"60\" width=\"0.9\" height=\"70\" class=\"as-svg__label\"/><rect x=\"65.2\" y=\"60\" width=\"2.6\" height=\"70\" class=\"as-svg__label\"/><rect x=\"69.5\" y=\"60\" width=\"0.9\" height=\"70\" class=\"as-svg__label\"/><rect x=\"72.1\" y=\"60\" width=\"1.7\" height=\"70\" class=\"as-svg__label\"/><rect x=\"74.6\" y=\"60\" width=\"0.9\" height=\"70\" class=\"as-svg__label\"/><rect x=\"77.2\" y=\"60\" width=\"0.9\" height=\"70\" class=\"as-svg__label\"/><rect x=\"79.8\" y=\"60\" width=\"1.7\" height=\"70\" class=\"as-svg__label\"/><rect x=\"82.3\" y=\"60\" width=\"2.6\" height=\"70\" class=\"as-svg__label\"/><rect x=\"86.6\" y=\"60\" width=\"0.9\" height=\"70\" class=\"as-svg__label\"/><line x1=\"190\" y1=\"76\" x2=\"104\" y2=\"76\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"2.5\" marker-end=\"url(#codigo-barras-ah)\"/><line x1=\"104\" y1=\"112\" x2=\"190\" y2=\"112\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"2.5\" marker-end=\"url(#codigo-barras-ah)\"/><text x=\"148\" y=\"64\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">luz</text><text x=\"148\" y=\"136\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">rebota</text><rect x=\"198\" y=\"70\" width=\"50\" height=\"50\" rx=\"8\" class=\"as-svg__fill\"/><rect x=\"198\" y=\"70\" width=\"50\" height=\"50\" rx=\"8\" class=\"as-svg__ink\"/><text x=\"224\" y=\"150\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">célula</text><text x=\"224\" y=\"168\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">fotoeléctrica</text><path d=\"M256 104 L256 84 L260.7 84 L260.7 104 L265.3 104 L265.3 84 L270 84 L270 84 L274.7 84 L274.7 104 L279.3 104 L279.3 84 L284 84 L284 104 L288.7 104 L288.7 104 L293.3 104 L293.3 84 L298 84 L298 104 L302.7 104 L302.7 84 L307.3 84 L307.3 84 L312 84\" class=\"as-svg__ink\" stroke-width=\"2.5\"/><text x=\"286\" y=\"64\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">pulsos</text></svg>"
+    },
+    {
+      "id": "c5",
+      "tipo": "idea",
+      "titulo": "De pulsos a un producto",
+      "texto": "Un circuito transforma esos pulsos en dígitos y los envía a un computador. Allí hay un registro de los productos, sus precios y cuánto queda en bodega.",
+      "fuenteIds": [
+        "ets-barras"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Un circuito convierte los pulsos en dígitos y el computador busca en su registro de productos, precios y bodega</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"codigo-barras-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><path d=\"M14 70 L14 50 L19 50 L19 70 L24 70 L24 50 L29 50 L29 50 L34 50 L34 70 L39 70 L39 50 L44 50 L44 70 L49 70 L49 70 L54 70 L54 50 L59 50 L59 70 L64 70 L64 50 L69 50 L69 50 L74 50\" class=\"as-svg__ink\" stroke-width=\"2.5\"/><line x1=\"82\" y1=\"62\" x2=\"112\" y2=\"62\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"2.5\" marker-end=\"url(#codigo-barras-ah)\"/><rect x=\"118\" y=\"44\" width=\"64\" height=\"36\" rx=\"6\" class=\"as-svg__warm\"/><rect x=\"118\" y=\"44\" width=\"64\" height=\"36\" rx=\"6\" class=\"as-svg__ink\"/><text x=\"150\" y=\"68\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">dígitos</text><line x1=\"186\" y1=\"62\" x2=\"214\" y2=\"62\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"2.5\" marker-end=\"url(#codigo-barras-ah)\"/><rect x=\"220\" y=\"30\" width=\"84\" height=\"60\" rx=\"6\" class=\"as-svg__soft\"/><rect x=\"220\" y=\"30\" width=\"84\" height=\"60\" rx=\"6\" class=\"as-svg__ink\"/><rect x=\"236\" y=\"92\" width=\"52\" height=\"8\" rx=\"2\" class=\"as-svg__warm\"/><rect x=\"236\" y=\"92\" width=\"52\" height=\"8\" rx=\"2\" class=\"as-svg__ink\"/><text x=\"160\" y=\"130\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">registro del computador:</text><text x=\"160\" y=\"154\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">productos, precios</text><text x=\"160\" y=\"176\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">y cuánto queda en bodega</text></svg>"
+    },
+    {
+      "id": "c6",
+      "tipo": "pregunta",
+      "pregunta": "El código universal de productos (UPC) se diseñó para leerse con láser. ¿Desde qué dirección se puede escanear?",
+      "correctaId": "c",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Solo de izquierda a derecha",
+          "retro": "No: se podía escanear desde cualquier dirección."
+        },
+        {
+          "id": "b",
+          "texto": "Solo de arriba hacia abajo",
+          "retro": "No: se podía escanear desde cualquier dirección."
+        },
+        {
+          "id": "c",
+          "texto": "Desde cualquier dirección",
+          "retro": "¡Así es! Se podía escanear en cualquier dirección con un láser."
+        }
+      ],
+      "fuenteIds": [
+        "ibm-upc"
+      ]
+    },
+    {
+      "id": "c7",
+      "tipo": "revelar",
+      "titulo": "El dígito que vigila",
+      "texto": "En un código EAN de 13 dígitos, los primeros 12 identifican el producto. ¿Para qué está el último?",
+      "revelado": "Es un dígito de control, que se calcula con los otros 12. Sirve para comprobar que el código esté bien compuesto: si la cuenta no cuadra, hay un error.",
+      "fuenteIds": [
+        "ou-ean",
+        "gs1-control"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Un código de 13 dígitos: 12 identifican el producto y el último es el dígito de control</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><rect x=\"14\" y=\"70\" width=\"19\" height=\"34\" rx=\"3\" class=\"as-svg__soft\"/><rect x=\"14\" y=\"70\" width=\"19\" height=\"34\" rx=\"3\" class=\"as-svg__ink\"/><rect x=\"36.6\" y=\"70\" width=\"19\" height=\"34\" rx=\"3\" class=\"as-svg__soft\"/><rect x=\"36.6\" y=\"70\" width=\"19\" height=\"34\" rx=\"3\" class=\"as-svg__ink\"/><rect x=\"59.2\" y=\"70\" width=\"19\" height=\"34\" rx=\"3\" class=\"as-svg__soft\"/><rect x=\"59.2\" y=\"70\" width=\"19\" height=\"34\" rx=\"3\" class=\"as-svg__ink\"/><rect x=\"81.8\" y=\"70\" width=\"19\" height=\"34\" rx=\"3\" class=\"as-svg__soft\"/><rect x=\"81.8\" y=\"70\" width=\"19\" height=\"34\" rx=\"3\" class=\"as-svg__ink\"/><rect x=\"104.4\" y=\"70\" width=\"19\" height=\"34\" rx=\"3\" class=\"as-svg__soft\"/><rect x=\"104.4\" y=\"70\" width=\"19\" height=\"34\" rx=\"3\" class=\"as-svg__ink\"/><rect x=\"127\" y=\"70\" width=\"19\" height=\"34\" rx=\"3\" class=\"as-svg__soft\"/><rect x=\"127\" y=\"70\" width=\"19\" height=\"34\" rx=\"3\" class=\"as-svg__ink\"/><rect x=\"149.6\" y=\"70\" width=\"19\" height=\"34\" rx=\"3\" class=\"as-svg__soft\"/><rect x=\"149.6\" y=\"70\" width=\"19\" height=\"34\" rx=\"3\" class=\"as-svg__ink\"/><rect x=\"172.2\" y=\"70\" width=\"19\" height=\"34\" rx=\"3\" class=\"as-svg__soft\"/><rect x=\"172.2\" y=\"70\" width=\"19\" height=\"34\" rx=\"3\" class=\"as-svg__ink\"/><rect x=\"194.8\" y=\"70\" width=\"19\" height=\"34\" rx=\"3\" class=\"as-svg__soft\"/><rect x=\"194.8\" y=\"70\" width=\"19\" height=\"34\" rx=\"3\" class=\"as-svg__ink\"/><rect x=\"217.4\" y=\"70\" width=\"19\" height=\"34\" rx=\"3\" class=\"as-svg__soft\"/><rect x=\"217.4\" y=\"70\" width=\"19\" height=\"34\" rx=\"3\" class=\"as-svg__ink\"/><rect x=\"240\" y=\"70\" width=\"19\" height=\"34\" rx=\"3\" class=\"as-svg__soft\"/><rect x=\"240\" y=\"70\" width=\"19\" height=\"34\" rx=\"3\" class=\"as-svg__ink\"/><rect x=\"262.6\" y=\"70\" width=\"19\" height=\"34\" rx=\"3\" class=\"as-svg__soft\"/><rect x=\"262.6\" y=\"70\" width=\"19\" height=\"34\" rx=\"3\" class=\"as-svg__ink\"/><rect x=\"285.2\" y=\"70\" width=\"19\" height=\"34\" rx=\"3\" class=\"as-svg__fill\"/><rect x=\"285.2\" y=\"70\" width=\"19\" height=\"34\" rx=\"3\" class=\"as-svg__ink\"/><line x1=\"14\" y1=\"118\" x2=\"282\" y2=\"118\" class=\"as-svg__ink\" stroke-width=\"2\"/><text x=\"148\" y=\"142\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">12: el producto</text><text x=\"296\" y=\"60\" text-anchor=\"end\" class=\"as-svg__label\" font-size=\"16\">control</text><text x=\"160\" y=\"182\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">se calcula con los otros 12</text></svg>"
+    },
+    {
+      "id": "c8",
+      "tipo": "dato",
+      "texto": "La primera compra con un código de barras se escaneó el 26 de junio de 1974 en un supermercado de Troy, Ohio, en Estados Unidos. Era un paquete de chicles.",
+      "fuenteIds": [
+        "ibm-upc"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>La primera compra con código de barras: 26 de junio de 1974, en Troy, Ohio, un paquete de chicles</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><rect x=\"24\" y=\"40\" width=\"120\" height=\"104\" rx=\"6\" class=\"as-svg__soft\"/><rect x=\"24\" y=\"40\" width=\"120\" height=\"104\" rx=\"6\" class=\"as-svg__ink\"/><rect x=\"24\" y=\"40\" width=\"120\" height=\"22\" rx=\"6\" class=\"as-svg__fill\"/><line x1=\"38\" y1=\"34\" x2=\"38\" y2=\"48\" class=\"as-svg__ink\" stroke-width=\"3\"/><line x1=\"130\" y1=\"34\" x2=\"130\" y2=\"48\" class=\"as-svg__ink\" stroke-width=\"3\"/><text x=\"84.0\" y=\"106.0\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">26 de junio</text><text x=\"84.0\" y=\"126.0\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">de 1974</text><rect x=\"190\" y=\"70\" width=\"100\" height=\"44\" rx=\"6\" class=\"as-svg__warm\"/><rect x=\"190\" y=\"70\" width=\"100\" height=\"44\" rx=\"6\" class=\"as-svg__ink\"/><line x1=\"200\" y1=\"76\" x2=\"200\" y2=\"108\" class=\"as-svg__ink\" /><line x1=\"214\" y1=\"76\" x2=\"214\" y2=\"108\" class=\"as-svg__ink\" /><line x1=\"228\" y1=\"76\" x2=\"228\" y2=\"108\" class=\"as-svg__ink\" /><line x1=\"242\" y1=\"76\" x2=\"242\" y2=\"108\" class=\"as-svg__ink\" /><line x1=\"256\" y1=\"76\" x2=\"256\" y2=\"108\" class=\"as-svg__ink\" /><line x1=\"270\" y1=\"76\" x2=\"270\" y2=\"108\" class=\"as-svg__ink\" /><text x=\"240\" y=\"140\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">chicles</text><text x=\"240\" y=\"172\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">Troy, Ohio</text></svg>"
+    }
+  ],
+  "resumen": {
+    "titulo": "El código de barras",
+    "puntos": [
+      "Las barras negras y blancas representan un número.",
+      "El lector ilumina el código; las zonas blancas reflejan más luz y un sensor convierte eso en pulsos y dígitos.",
+      "El computador busca el número en su registro; el último dígito sirve para detectar errores."
+    ]
+  },
+  "fuentes": [
+    {
+      "id": "ets-barras",
+      "entidad": "Explain that Stuff (Chris Woodford)",
+      "titulo": "How do barcodes and barcode scanners work?",
+      "url": "https://www.explainthatstuff.com/barcodescanners.html",
+      "ubicacion": "Secciones sobre códigos y lectores",
+      "afirmaciones": [
+        "Un código de barras representa con barras negras y blancas la fila de números impresa debajo; está diseñado para que los computadores lo lean rápido",
+        "El cabezal ilumina el código con luz LED o láser; las zonas blancas reflejan la mayor parte de la luz y las negras la menor",
+        "La luz reflejada llega a una célula fotoeléctrica, que genera pulsos que corresponden a las franjas",
+        "Un circuito convierte los pulsos en dígitos y los envía a un computador, que lleva un registro de productos, precios y existencias"
+      ],
+      "respalda": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5"
+      ],
+      "consultadaEl": "2026-12-23"
+    },
+    {
+      "id": "ibm-upc",
+      "entidad": "IBM",
+      "titulo": "The UPC (IBM Heritage)",
+      "url": "https://www.ibm.com/history/upc",
+      "ubicacion": "Texto completo",
+      "afirmaciones": [
+        "El UPC podía escanearse en cualquier dirección con un láser",
+        "El 26 de junio de 1974 se pasó el primer UPC en Marsh's Supermarket, en Troy, Ohio: un paquete de chicles"
+      ],
+      "respalda": [
+        "c6",
+        "c8"
+      ],
+      "consultadaEl": "2026-12-23"
+    },
+    {
+      "id": "ou-ean",
+      "entidad": "The Open University (OpenLearn)",
+      "titulo": "EAN-13 code and error detection",
+      "url": "https://www.open.edu/openlearn/mod/oucontent/view.php?id=66030&section=2.1",
+      "ubicacion": "Sección 2.1",
+      "afirmaciones": [
+        "Los primeros 12 dígitos identifican el artículo y se agrega un dígito de control",
+        "Si el código es correcto, la cuenta da 0; si está mal, da otro valor"
+      ],
+      "respalda": [
+        "c7"
+      ],
+      "consultadaEl": "2026-12-23"
+    },
+    {
+      "id": "gs1-control",
+      "entidad": "GS1",
+      "titulo": "Check Digit Calculator",
+      "url": "https://gs1.org/check-digit-calculator",
+      "ubicacion": "Texto de la página",
+      "afirmaciones": [
+        "El último dígito de un código es un dígito de control que asegura que el código esté correctamente compuesto; se calcula con los otros números"
+      ],
+      "respalda": [
+        "c7"
+      ],
+      "consultadaEl": "2026-12-23"
+    }
+  ],
+  "controlEditorial": {
+    "estado": "borrador",
+    "revisadoPor": null,
+    "fechaRevision": null
+  }
+}

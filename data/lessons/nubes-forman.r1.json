@@ -1,0 +1,186 @@
+{
+  "schemaVersion": "2.0",
+  "id": "nubes-forman",
+  "revision": 1,
+  "idioma": "es-CL",
+  "disciplina": "Ciencias de la Tierra",
+  "familia": "geografia",
+  "titulo": "¿Cómo se forman las nubes?",
+  "subtitulo": "Vapor invisible que se enfría y se junta en gotitas.",
+  "minutosEstimados": 5,
+  "tarjetas": [
+    {
+      "id": "c1",
+      "tipo": "portada",
+      "titulo": "¿Cómo se forman las nubes?",
+      "texto": "Una nube parece flotar en el cielo como un copo de algodón. ¿De qué está hecha y cómo aparece?",
+      "fuenteIds": [
+        "nasa-nubes"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Una nube flotando en el cielo y la pregunta de qué está hecha</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><path d=\"M69.6 112.4 Q40.8 106 53.6 77.2 Q63.2 54.8 88.8 61.2 Q101.6 26 140 32.4 Q175.2 29.2 184.8 58 Q220 51.6 226.4 83.6 Q232.8 112.4 204 112.4 Z\" class=\"as-svg__soft\"/><path d=\"M69.6 112.4 Q40.8 106 53.6 77.2 Q63.2 54.8 88.8 61.2 Q101.6 26 140 32.4 Q175.2 29.2 184.8 58 Q220 51.6 226.4 83.6 Q232.8 112.4 204 112.4 Z\" class=\"as-svg__ink\"/><circle cx=\"270\" cy=\"46\" r=\"20\" class=\"as-svg__sun\"/><circle cx=\"270\" cy=\"46\" r=\"20\" class=\"as-svg__ink\"/><text x=\"160\" y=\"170\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"18\">¿de qué está hecha?</text></svg>"
+    },
+    {
+      "id": "c2",
+      "tipo": "idea",
+      "titulo": "Agua invisible",
+      "texto": "El agua de una toalla mojada se evapora y se convierte en vapor de agua, un gas invisible que queda en el aire.",
+      "fuenteIds": [
+        "nasa-nubes"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>El agua de una toalla mojada se evapora y se convierte en vapor de agua, un gas invisible</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><line x1=\"20\" y1=\"70\" x2=\"300\" y2=\"70\" class=\"as-svg__ink\" stroke-width=\"2\"/><path d=\"M90 70 L170 70 L170 146 L160 152 L150 146 L140 152 L130 146 L120 152 L110 146 L100 152 L90 146 Z\" class=\"as-svg__cool\"/><path d=\"M90 70 L170 70 L170 146 L160 152 L150 146 L140 152 L130 146 L120 152 L110 146 L100 152 L90 146 Z\" class=\"as-svg__ink\"/><circle cx=\"100\" cy=\"70\" r=\"4\" class=\"as-svg__warm\"/><circle cx=\"100\" cy=\"70\" r=\"4\" class=\"as-svg__ink\"/><circle cx=\"160\" cy=\"70\" r=\"4\" class=\"as-svg__warm\"/><circle cx=\"160\" cy=\"70\" r=\"4\" class=\"as-svg__ink\"/><path d=\"M110 60 L112 58.4 L113.5 56.8 L114 55.2 L113.5 53.7 L112 52.1 L110 50.5 L108 48.9 L106.5 47.3 L106 45.8 L106.5 44.2 L108 42.6 L110 41 L112 39.4 L113.5 37.8 L114 36.2 L113.5 34.7 L112 33.1 L110 31.5 L108 29.9 L106.5 28.3 L106 26.8 L106.5 25.2 L108 23.6 L110 22\" class=\"as-svg__ink\" stroke-width=\"2\" stroke-dasharray=\"4 3\"/><path d=\"M130 60 L132 58.2 L133.5 56.3 L134 54.5 L133.5 52.7 L132 50.8 L130 49 L128 47.2 L126.5 45.3 L126 43.5 L126.5 41.7 L128 39.8 L130 38 L132 36.2 L133.5 34.3 L134 32.5 L133.5 30.7 L132 28.8 L130 27 L128 25.2 L126.5 23.3 L126 21.5 L126.5 19.7 L128 17.8 L130 16\" class=\"as-svg__ink\" stroke-width=\"2\" stroke-dasharray=\"4 3\"/><path d=\"M150 60 L152 58.4 L153.5 56.8 L154 55.2 L153.5 53.7 L152 52.1 L150 50.5 L148 48.9 L146.5 47.3 L146 45.8 L146.5 44.2 L148 42.6 L150 41 L152 39.4 L153.5 37.8 L154 36.2 L153.5 34.7 L152 33.1 L150 31.5 L148 29.9 L146.5 28.3 L146 26.8 L146.5 25.2 L148 23.6 L150 22\" class=\"as-svg__ink\" stroke-width=\"2\" stroke-dasharray=\"4 3\"/><text x=\"240\" y=\"110\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">vapor de agua:</text><text x=\"240\" y=\"130\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">un gas invisible</text><text x=\"130\" y=\"176\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">toalla mojada</text></svg>"
+    },
+    {
+      "id": "c3",
+      "tipo": "pregunta",
+      "pregunta": "¿Qué le pasa al aire cuando sube desde el suelo hacia lo alto de la atmósfera?",
+      "correctaId": "a",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Se expande y se enfría",
+          "retro": "¡Correcto! Arriba hay menos presión: el aire se expande y se enfría."
+        },
+        {
+          "id": "b",
+          "texto": "Se calienta cada vez más",
+          "retro": "No: al subir, el aire se expande por la menor presión y se enfría."
+        },
+        {
+          "id": "c",
+          "texto": "Se vuelve más pesado y baja",
+          "retro": "No: al subir, se expande y se enfría. Es la forma más común en que el aire llega a formar nubes."
+        }
+      ],
+      "fuenteIds": [
+        "noaa-nubes"
+      ]
+    },
+    {
+      "id": "c4",
+      "tipo": "idea",
+      "titulo": "Del gas a la gotita",
+      "texto": "Mientras más frío está el aire, menos vapor puede contener. Si se enfría lo suficiente, el vapor que sobra se convierte en gotitas de agua o en cristales de hielo.",
+      "fuenteIds": [
+        "nasa-nubes",
+        "noaa-nubes"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Al enfriarse el aire, el vapor sobrante se convierte en gotitas de agua o en cristales de hielo</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"nubes-forman-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><rect x=\"33\" y=\"40\" width=\"14\" height=\"90\" rx=\"7\" class=\"as-svg__soft\"/><rect x=\"33\" y=\"40\" width=\"14\" height=\"90\" rx=\"7\" class=\"as-svg__ink\"/><circle cx=\"40\" cy=\"136\" r=\"11\" class=\"as-svg__fill\"/><circle cx=\"40\" cy=\"136\" r=\"11\" class=\"as-svg__ink\"/><rect x=\"37\" y=\"107.5\" width=\"6\" height=\"26.5\" class=\"as-svg__fill\"/><line x1=\"66\" y1=\"50\" x2=\"66\" y2=\"120\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"2.5\" marker-end=\"url(#nubes-forman-ah)\"/><text x=\"40\" y=\"30\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">aire frío</text><circle cx=\"110\" cy=\"70\" r=\"2\" class=\"as-svg__fill\"/><circle cx=\"124\" cy=\"96\" r=\"2\" class=\"as-svg__fill\"/><circle cx=\"104\" cy=\"116\" r=\"2\" class=\"as-svg__fill\"/><circle cx=\"130\" cy=\"132\" r=\"2\" class=\"as-svg__fill\"/><circle cx=\"118\" cy=\"84\" r=\"2\" class=\"as-svg__fill\"/><text x=\"118\" y=\"162\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">vapor</text><line x1=\"146\" y1=\"100\" x2=\"186\" y2=\"100\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"2.5\" marker-end=\"url(#nubes-forman-ah)\"/><path d=\"M222 64 C212.2 78 212.2 87.8 222 87.8 C231.8 87.8 231.8 78 222 64 Z\" class=\"as-svg__cool\"/><path d=\"M222 64 C212.2 78 212.2 87.8 222 87.8 C231.8 87.8 231.8 78 222 64 Z\" class=\"as-svg__ink\"/><path d=\"M250 86 C241.6 98 241.6 106.4 250 106.4 C258.4 106.4 258.4 98 250 86 Z\" class=\"as-svg__cool\"/><path d=\"M250 86 C241.6 98 241.6 106.4 250 106.4 C258.4 106.4 258.4 98 250 86 Z\" class=\"as-svg__ink\"/><line x1=\"216\" y1=\"126\" x2=\"236\" y2=\"126\" class=\"as-svg__ink\" stroke-width=\"2\"/><line x1=\"221\" y1=\"117.3\" x2=\"231\" y2=\"134.7\" class=\"as-svg__ink\" stroke-width=\"2\"/><line x1=\"231\" y1=\"117.3\" x2=\"221\" y2=\"134.7\" class=\"as-svg__ink\" stroke-width=\"2\"/><line x1=\"254\" y1=\"136\" x2=\"270\" y2=\"136\" class=\"as-svg__ink\" stroke-width=\"2\"/><line x1=\"258\" y1=\"129.1\" x2=\"266\" y2=\"142.9\" class=\"as-svg__ink\" stroke-width=\"2\"/><line x1=\"266\" y1=\"129.1\" x2=\"258\" y2=\"142.9\" class=\"as-svg__ink\" stroke-width=\"2\"/><text x=\"240\" y=\"30\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">gotitas</text><text x=\"244\" y=\"172\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">o hielo</text></svg>"
+    },
+    {
+      "id": "c5",
+      "tipo": "idea",
+      "titulo": "Una semilla para cada gota",
+      "texto": "Las gotitas se forman sobre partículas diminutas, como polvo, sal del mar o ceniza de volcanes. Cada gota de nube tiene una de estas motas en su centro.",
+      "fuenteIds": [
+        "nasa-nubes",
+        "noaa-nubes"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Cada gota de nube se forma sobre una partícula: polvo, sal del mar o ceniza de volcanes</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><path d=\"M110 30 C61 100 61 149 110 149 C159 149 159 100 110 30 Z\" class=\"as-svg__cool\"/><path d=\"M110 30 C61 100 61 149 110 149 C159 149 159 100 110 30 Z\" class=\"as-svg__ink\"/><circle cx=\"110\" cy=\"116\" r=\"9\" class=\"as-svg__label\"/><circle cx=\"110\" cy=\"116\" r=\"9\" class=\"as-svg__ink\"/><text x=\"110\" y=\"186\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">una mota en el centro</text><text x=\"250\" y=\"60\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">polvo</text><text x=\"250\" y=\"100\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">sal del mar</text><text x=\"250\" y=\"140\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">ceniza</text></svg>"
+    },
+    {
+      "id": "c6",
+      "tipo": "pregunta",
+      "pregunta": "Entonces, ¿qué es una nube?",
+      "correctaId": "c",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Vapor de agua, que es invisible",
+          "retro": "No: el vapor es invisible. La nube que vemos es un montón de gotitas o cristales de hielo."
+        },
+        {
+          "id": "b",
+          "texto": "Humo que sube del suelo",
+          "retro": "No: es una gran acumulación de gotitas de agua o de cristales de hielo."
+        },
+        {
+          "id": "c",
+          "texto": "Un montón de gotitas de agua o cristales de hielo",
+          "retro": "¡Exacto! Una gran acumulación de gotitas o cristales de hielo es una nube."
+        }
+      ],
+      "fuenteIds": [
+        "nasa-nubes"
+      ]
+    },
+    {
+      "id": "c7",
+      "tipo": "revelar",
+      "titulo": "Nubes que cambian",
+      "texto": "Las nubes aparecen, desaparecen y cambian de forma. ¿Por qué no se quedan quietas?",
+      "revelado": "El aire seco de alrededor se mezcla con la nube. Así, dentro de ella las gotitas se forman y se evaporan sin parar.",
+      "fuenteIds": [
+        "noaa-nubes"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Dentro de la nube, las gotitas se forman y se evaporan sin parar porque se mezcla aire seco</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"nubes-forman-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><path d=\"M80.8 129.2 Q48.4 122 62.8 89.6 Q73.6 64.4 102.4 71.6 Q116.8 32 160 39.2 Q199.6 35.6 210.4 68 Q250 60.8 257.2 96.8 Q264.4 129.2 232 129.2 Z\" class=\"as-svg__soft\"/><path d=\"M80.8 129.2 Q48.4 122 62.8 89.6 Q73.6 64.4 102.4 71.6 Q116.8 32 160 39.2 Q199.6 35.6 210.4 68 Q250 60.8 257.2 96.8 Q264.4 129.2 232 129.2 Z\" class=\"as-svg__ink\"/><path d=\"M140 88 C133 98 133 105 140 105 C147 105 147 98 140 88 Z\" class=\"as-svg__cool\"/><path d=\"M140 88 C133 98 133 105 140 105 C147 105 147 98 140 88 Z\" class=\"as-svg__ink\"/><path d=\"M178 94 C171 104 171 111 178 111 C185 111 185 104 178 94 Z\" class=\"as-svg__cool\"/><path d=\"M178 94 C171 104 171 111 178 111 C185 111 185 104 178 94 Z\" class=\"as-svg__ink\"/><path d=\"M160 111 C153.7 120 153.7 126.3 160 126.3 C166.3 126.3 166.3 120 160 111 Z\" class=\"as-svg__cool\"/><path d=\"M160 111 C153.7 120 153.7 126.3 160 126.3 C166.3 126.3 166.3 120 160 111 Z\" class=\"as-svg__ink\"/><line x1=\"20\" y1=\"104\" x2=\"52\" y2=\"104\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"2.5\" marker-end=\"url(#nubes-forman-ah)\"/><text x=\"42\" y=\"150\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">aire seco</text><text x=\"160\" y=\"30\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">se forman y se evaporan</text><text x=\"160\" y=\"186\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">por eso cambian de forma</text></svg>"
+    },
+    {
+      "id": "c8",
+      "tipo": "dato",
+      "texto": "Cuando una nube se forma a ras de suelo, se llama niebla.",
+      "fuenteIds": [
+        "nasa-nubes"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Una nube a ras de suelo se llama niebla</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><line x1=\"10\" y1=\"160\" x2=\"310\" y2=\"160\" class=\"as-svg__ink\" stroke-width=\"3\"/><rect x=\"40\" y=\"110\" width=\"50\" height=\"50\" rx=\"2\" class=\"as-svg__warm\"/><rect x=\"40\" y=\"110\" width=\"50\" height=\"50\" rx=\"2\" class=\"as-svg__ink\"/><path d=\"M34 112 L65 86 L96 112 Z\" class=\"as-svg__fill\"/><path d=\"M34 112 L65 86 L96 112 Z\" class=\"as-svg__ink\"/><path d=\"M117.2 164.8 Q95.6 160 105.2 138.4 Q112.4 121.6 131.6 126.4 Q141.2 100 170 104.8 Q196.4 102.4 203.6 124 Q230 119.2 234.8 143.2 Q239.6 164.8 218 164.8 Z\" class=\"as-svg__soft\"/><path d=\"M117.2 164.8 Q95.6 160 105.2 138.4 Q112.4 121.6 131.6 126.4 Q141.2 100 170 104.8 Q196.4 102.4 203.6 124 Q230 119.2 234.8 143.2 Q239.6 164.8 218 164.8 Z\" class=\"as-svg__ink\"/><path d=\"M206 164 Q188 160 196 142 Q202 128 218 132 Q226 110 250 114 Q272 112 278 130 Q300 126 304 146 Q308 164 290 164 Z\" class=\"as-svg__soft\"/><path d=\"M206 164 Q188 160 196 142 Q202 128 218 132 Q226 110 250 114 Q272 112 278 130 Q300 126 304 146 Q308 164 290 164 Z\" class=\"as-svg__ink\"/><text x=\"200\" y=\"60\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">nube a ras de suelo</text><text x=\"200\" y=\"84\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">= niebla</text></svg>"
+    }
+  ],
+  "resumen": {
+    "titulo": "Las nubes",
+    "puntos": [
+      "El agua se evapora y queda en el aire como vapor, un gas invisible.",
+      "Cuando el aire sube y se enfría, el vapor que sobra se convierte en gotitas o cristales de hielo.",
+      "Cada gotita se forma sobre una partícula diminuta; muchas juntas son una nube."
+    ]
+  },
+  "fuentes": [
+    {
+      "id": "nasa-nubes",
+      "entidad": "NASA Science",
+      "titulo": "How Do Clouds Form?",
+      "url": "https://science.nasa.gov/kids/earth/how-do-clouds-form/",
+      "ubicacion": "Texto completo",
+      "afirmaciones": [
+        "Las nubes se crean cuando el vapor de agua, un gas invisible, se convierte en gotitas de agua líquida",
+        "El agua de una toalla mojada pasa a ser un gas invisible llamado vapor de agua",
+        "Mientras mayor es la temperatura o la presión, más vapor puede contener el aire; si el aire saturado se enfría, el exceso pasa a líquido o sólido (hielo)",
+        "Partículas como polvo, cristales de sal del rocío marino o ceniza volcánica dan superficies donde el vapor se convierte en gotitas o cristales de hielo",
+        "Una gran acumulación de gotitas o cristales de hielo es una nube",
+        "Una nube a nivel del suelo se llama niebla"
+      ],
+      "respalda": [
+        "c1",
+        "c2",
+        "c4",
+        "c5",
+        "c6",
+        "c8"
+      ],
+      "consultadaEl": "2026-12-23"
+    },
+    {
+      "id": "noaa-nubes",
+      "entidad": "NOAA, National Weather Service (JetStream)",
+      "titulo": "How Clouds Form",
+      "url": "https://www.noaa.gov/jetstream/clouds/how-clouds-form",
+      "ubicacion": "Texto completo",
+      "afirmaciones": [
+        "La forma más común de saturación es el aire que sube desde la superficie y se enfría",
+        "Al subir, el aire se expande por la menor presión y se enfría",
+        "Cada gota de nube tiene una mota de tierra, polvo o un cristal de sal en su centro",
+        "El aire seco se mezcla con la nube; hay condensación y evaporación continuas, y las nubes aparecen, desaparecen y cambian de forma"
+      ],
+      "respalda": [
+        "c3",
+        "c4",
+        "c5",
+        "c7"
+      ],
+      "consultadaEl": "2026-12-23"
+    }
+  ],
+  "controlEditorial": {
+    "estado": "borrador",
+    "revisadoPor": null,
+    "fechaRevision": null
+  }
+}

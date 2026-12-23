@@ -1,0 +1,205 @@
+{
+  "schemaVersion": "2.0",
+  "id": "primera-junta",
+  "revision": 1,
+  "idioma": "es-CL",
+  "disciplina": "Historia",
+  "familia": "historia",
+  "titulo": "¿Qué fue la Primera Junta Nacional de Gobierno de 1810?",
+  "subtitulo": "El día en que comenzó el camino hacia la independencia.",
+  "minutosEstimados": 5,
+  "tarjetas": [
+    {
+      "id": "c1",
+      "tipo": "portada",
+      "titulo": "¿Qué fue la Primera Junta Nacional de Gobierno de 1810?",
+      "texto": "En septiembre de 1810 se formó en Santiago un nuevo gobierno. ¿Por qué nació y qué hizo?",
+      "fuenteIds": [
+        "mc-junta",
+        "bcn-1810"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Santiago, septiembre de 1810: se forma un nuevo gobierno</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><path d=\"M97 70 L160.0 42 L223 70 Z\" class=\"as-svg__soft\"/><path d=\"M97 70 L160.0 42 L223 70 Z\" class=\"as-svg__ink\"/><rect x=\"105\" y=\"70\" width=\"110\" height=\"70\" rx=\"2\" class=\"as-svg__warm\"/><rect x=\"105\" y=\"70\" width=\"110\" height=\"70\" rx=\"2\" class=\"as-svg__ink\"/><line x1=\"117\" y1=\"78\" x2=\"117\" y2=\"134\" class=\"as-svg__ink\" stroke-width=\"3\"/><line x1=\"138.5\" y1=\"78\" x2=\"138.5\" y2=\"134\" class=\"as-svg__ink\" stroke-width=\"3\"/><line x1=\"160\" y1=\"78\" x2=\"160\" y2=\"134\" class=\"as-svg__ink\" stroke-width=\"3\"/><line x1=\"181.5\" y1=\"78\" x2=\"181.5\" y2=\"134\" class=\"as-svg__ink\" stroke-width=\"3\"/><line x1=\"203\" y1=\"78\" x2=\"203\" y2=\"134\" class=\"as-svg__ink\" stroke-width=\"3\"/><text x=\"160\" y=\"172\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">septiembre de 1810</text><text x=\"160\" y=\"194\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">Santiago</text></svg>"
+    },
+    {
+      "id": "c2",
+      "tipo": "idea",
+      "titulo": "Un rey cautivo",
+      "texto": "En 1808, Napoleón invadió España, tomó cautivo al rey Fernando VII y puso en su lugar a José Bonaparte.",
+      "fuenteIds": [
+        "mc-junta",
+        "bcn-1810"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>1808: Napoleón invade España, toma cautivo al rey Fernando VII y pone en su lugar a José Bonaparte</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><path d=\"M44 99.2 L44 68 L62 82.4 L80 58.4 L98 82.4 L116 68 L116 99.2 Z\" class=\"as-svg__sun\"/><path d=\"M44 99.2 L44 68 L62 82.4 L80 58.4 L98 82.4 L116 68 L116 99.2 Z\" class=\"as-svg__ink\"/><line x1=\"46\" y1=\"54\" x2=\"46\" y2=\"124\" class=\"as-svg__ink\" stroke-width=\"3\"/><line x1=\"58\" y1=\"54\" x2=\"58\" y2=\"124\" class=\"as-svg__ink\" stroke-width=\"3\"/><line x1=\"70\" y1=\"54\" x2=\"70\" y2=\"124\" class=\"as-svg__ink\" stroke-width=\"3\"/><line x1=\"82\" y1=\"54\" x2=\"82\" y2=\"124\" class=\"as-svg__ink\" stroke-width=\"3\"/><line x1=\"94\" y1=\"54\" x2=\"94\" y2=\"124\" class=\"as-svg__ink\" stroke-width=\"3\"/><line x1=\"106\" y1=\"54\" x2=\"106\" y2=\"124\" class=\"as-svg__ink\" stroke-width=\"3\"/><text x=\"80\" y=\"150\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">Fernando VII,</text><text x=\"80\" y=\"170\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">cautivo</text><text x=\"230\" y=\"60\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"18\">1808</text><text x=\"230\" y=\"90\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">Napoleón invade</text><text x=\"230\" y=\"110\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">España</text><text x=\"230\" y=\"150\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">en su lugar:</text><text x=\"230\" y=\"170\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">José Bonaparte</text></svg>"
+    },
+    {
+      "id": "c3",
+      "tipo": "pregunta",
+      "pregunta": "Al principio, ¿cómo reaccionaron en Chile ante la prisión del rey?",
+      "correctaId": "a",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Con lealtad hacia el rey preso",
+          "retro": "¡Correcto! La primera reacción fue de absoluta lealtad hacia Fernando VII."
+        },
+        {
+          "id": "b",
+          "texto": "Declarando de inmediato la independencia",
+          "retro": "No: la primera reacción fue de absoluta lealtad hacia el rey preso."
+        },
+        {
+          "id": "c",
+          "texto": "Apoyando a José Bonaparte",
+          "retro": "No: en Chile la reacción fue de lealtad hacia Fernando VII, el rey preso."
+        }
+      ],
+      "fuenteIds": [
+        "mc-junta"
+      ]
+    },
+    {
+      "id": "c4",
+      "tipo": "idea",
+      "titulo": "El cabildo abierto",
+      "texto": "El 18 de septiembre de 1810, unos 400 vecinos se reunieron en el edificio del Consulado de Santiago. Allí se aprobó, por aclamación, una Junta de Gobierno.",
+      "fuenteIds": [
+        "bcn-1810",
+        "mc-junta"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>El 18 de septiembre de 1810, unos 400 vecinos en el Consulado de Santiago aprueban por aclamación una Junta de Gobierno</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><path d=\"M22 60 L80.0 32 L138 60 Z\" class=\"as-svg__soft\"/><path d=\"M22 60 L80.0 32 L138 60 Z\" class=\"as-svg__ink\"/><rect x=\"30\" y=\"60\" width=\"100\" height=\"70\" rx=\"2\" class=\"as-svg__warm\"/><rect x=\"30\" y=\"60\" width=\"100\" height=\"70\" rx=\"2\" class=\"as-svg__ink\"/><line x1=\"42\" y1=\"68\" x2=\"42\" y2=\"124\" class=\"as-svg__ink\" stroke-width=\"3\"/><line x1=\"61\" y1=\"68\" x2=\"61\" y2=\"124\" class=\"as-svg__ink\" stroke-width=\"3\"/><line x1=\"80\" y1=\"68\" x2=\"80\" y2=\"124\" class=\"as-svg__ink\" stroke-width=\"3\"/><line x1=\"99\" y1=\"68\" x2=\"99\" y2=\"124\" class=\"as-svg__ink\" stroke-width=\"3\"/><line x1=\"118\" y1=\"68\" x2=\"118\" y2=\"124\" class=\"as-svg__ink\" stroke-width=\"3\"/><text x=\"80\" y=\"152\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">Consulado</text><circle cx=\"160\" cy=\"70\" r=\"8\" class=\"as-svg__warm\"/><circle cx=\"160\" cy=\"70\" r=\"8\" class=\"as-svg__ink\"/><circle cx=\"184\" cy=\"70\" r=\"8\" class=\"as-svg__fill\"/><circle cx=\"184\" cy=\"70\" r=\"8\" class=\"as-svg__ink\"/><circle cx=\"208\" cy=\"70\" r=\"8\" class=\"as-svg__warm\"/><circle cx=\"208\" cy=\"70\" r=\"8\" class=\"as-svg__ink\"/><circle cx=\"232\" cy=\"70\" r=\"8\" class=\"as-svg__fill\"/><circle cx=\"232\" cy=\"70\" r=\"8\" class=\"as-svg__ink\"/><circle cx=\"256\" cy=\"70\" r=\"8\" class=\"as-svg__warm\"/><circle cx=\"256\" cy=\"70\" r=\"8\" class=\"as-svg__ink\"/><circle cx=\"280\" cy=\"70\" r=\"8\" class=\"as-svg__fill\"/><circle cx=\"280\" cy=\"70\" r=\"8\" class=\"as-svg__ink\"/><circle cx=\"160\" cy=\"94\" r=\"8\" class=\"as-svg__warm\"/><circle cx=\"160\" cy=\"94\" r=\"8\" class=\"as-svg__ink\"/><circle cx=\"184\" cy=\"94\" r=\"8\" class=\"as-svg__fill\"/><circle cx=\"184\" cy=\"94\" r=\"8\" class=\"as-svg__ink\"/><circle cx=\"208\" cy=\"94\" r=\"8\" class=\"as-svg__warm\"/><circle cx=\"208\" cy=\"94\" r=\"8\" class=\"as-svg__ink\"/><circle cx=\"232\" cy=\"94\" r=\"8\" class=\"as-svg__fill\"/><circle cx=\"232\" cy=\"94\" r=\"8\" class=\"as-svg__ink\"/><circle cx=\"256\" cy=\"94\" r=\"8\" class=\"as-svg__warm\"/><circle cx=\"256\" cy=\"94\" r=\"8\" class=\"as-svg__ink\"/><circle cx=\"280\" cy=\"94\" r=\"8\" class=\"as-svg__fill\"/><circle cx=\"280\" cy=\"94\" r=\"8\" class=\"as-svg__ink\"/><circle cx=\"160\" cy=\"118\" r=\"8\" class=\"as-svg__warm\"/><circle cx=\"160\" cy=\"118\" r=\"8\" class=\"as-svg__ink\"/><circle cx=\"184\" cy=\"118\" r=\"8\" class=\"as-svg__fill\"/><circle cx=\"184\" cy=\"118\" r=\"8\" class=\"as-svg__ink\"/><circle cx=\"208\" cy=\"118\" r=\"8\" class=\"as-svg__warm\"/><circle cx=\"208\" cy=\"118\" r=\"8\" class=\"as-svg__ink\"/><circle cx=\"232\" cy=\"118\" r=\"8\" class=\"as-svg__fill\"/><circle cx=\"232\" cy=\"118\" r=\"8\" class=\"as-svg__ink\"/><circle cx=\"256\" cy=\"118\" r=\"8\" class=\"as-svg__warm\"/><circle cx=\"256\" cy=\"118\" r=\"8\" class=\"as-svg__ink\"/><circle cx=\"280\" cy=\"118\" r=\"8\" class=\"as-svg__fill\"/><circle cx=\"280\" cy=\"118\" r=\"8\" class=\"as-svg__ink\"/><text x=\"226\" y=\"160\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">unos 400 vecinos</text><text x=\"160\" y=\"30\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">18 de septiembre de 1810</text><text x=\"226\" y=\"186\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">por aclamación</text></svg>"
+    },
+    {
+      "id": "c5",
+      "tipo": "idea",
+      "titulo": "Quiénes la formaban",
+      "texto": "La presidía Mateo de Toro y Zambrano. La integraban también el obispo José Antonio Martínez de Aldunate, Fernando Márquez de la Plata, Juan Martínez de Rozas e Ignacio de la Carrera.",
+      "fuenteIds": [
+        "mc-junta"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Cinco integrantes en la Junta: la presidía Mateo de Toro y Zambrano</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><rect x=\"34\" y=\"56\" width=\"32\" height=\"34\" rx=\"4\" class=\"as-svg__fill\"/><rect x=\"34\" y=\"56\" width=\"32\" height=\"34\" rx=\"4\" class=\"as-svg__ink\"/><rect x=\"30\" y=\"90\" width=\"40\" height=\"10\" rx=\"3\" class=\"as-svg__fill\"/><rect x=\"30\" y=\"90\" width=\"40\" height=\"10\" rx=\"3\" class=\"as-svg__ink\"/><line x1=\"34\" y1=\"100\" x2=\"34\" y2=\"118\" class=\"as-svg__ink\" /><line x1=\"66\" y1=\"100\" x2=\"66\" y2=\"118\" class=\"as-svg__ink\" /><rect x=\"99\" y=\"56\" width=\"32\" height=\"34\" rx=\"4\" class=\"as-svg__soft\"/><rect x=\"99\" y=\"56\" width=\"32\" height=\"34\" rx=\"4\" class=\"as-svg__ink\"/><rect x=\"95\" y=\"90\" width=\"40\" height=\"10\" rx=\"3\" class=\"as-svg__soft\"/><rect x=\"95\" y=\"90\" width=\"40\" height=\"10\" rx=\"3\" class=\"as-svg__ink\"/><line x1=\"99\" y1=\"100\" x2=\"99\" y2=\"118\" class=\"as-svg__ink\" /><line x1=\"131\" y1=\"100\" x2=\"131\" y2=\"118\" class=\"as-svg__ink\" /><rect x=\"154\" y=\"56\" width=\"32\" height=\"34\" rx=\"4\" class=\"as-svg__soft\"/><rect x=\"154\" y=\"56\" width=\"32\" height=\"34\" rx=\"4\" class=\"as-svg__ink\"/><rect x=\"150\" y=\"90\" width=\"40\" height=\"10\" rx=\"3\" class=\"as-svg__soft\"/><rect x=\"150\" y=\"90\" width=\"40\" height=\"10\" rx=\"3\" class=\"as-svg__ink\"/><line x1=\"154\" y1=\"100\" x2=\"154\" y2=\"118\" class=\"as-svg__ink\" /><line x1=\"186\" y1=\"100\" x2=\"186\" y2=\"118\" class=\"as-svg__ink\" /><rect x=\"209\" y=\"56\" width=\"32\" height=\"34\" rx=\"4\" class=\"as-svg__soft\"/><rect x=\"209\" y=\"56\" width=\"32\" height=\"34\" rx=\"4\" class=\"as-svg__ink\"/><rect x=\"205\" y=\"90\" width=\"40\" height=\"10\" rx=\"3\" class=\"as-svg__soft\"/><rect x=\"205\" y=\"90\" width=\"40\" height=\"10\" rx=\"3\" class=\"as-svg__ink\"/><line x1=\"209\" y1=\"100\" x2=\"209\" y2=\"118\" class=\"as-svg__ink\" /><line x1=\"241\" y1=\"100\" x2=\"241\" y2=\"118\" class=\"as-svg__ink\" /><rect x=\"264\" y=\"56\" width=\"32\" height=\"34\" rx=\"4\" class=\"as-svg__soft\"/><rect x=\"264\" y=\"56\" width=\"32\" height=\"34\" rx=\"4\" class=\"as-svg__ink\"/><rect x=\"260\" y=\"90\" width=\"40\" height=\"10\" rx=\"3\" class=\"as-svg__soft\"/><rect x=\"260\" y=\"90\" width=\"40\" height=\"10\" rx=\"3\" class=\"as-svg__ink\"/><line x1=\"264\" y1=\"100\" x2=\"264\" y2=\"118\" class=\"as-svg__ink\" /><line x1=\"296\" y1=\"100\" x2=\"296\" y2=\"118\" class=\"as-svg__ink\" /><text x=\"50\" y=\"150\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">presidente</text><text x=\"197\" y=\"150\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">y cuatro integrantes más</text><text x=\"160\" y=\"182\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">Mateo de Toro y Zambrano presidía</text></svg>"
+    },
+    {
+      "id": "c6",
+      "tipo": "pregunta",
+      "pregunta": "¿La Junta declaró la independencia de Chile?",
+      "correctaId": "b",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Sí, ese mismo día",
+          "retro": "No: sus integrantes juraron fidelidad a Fernando VII. Pero la Junta marca el inicio del proceso de independencia."
+        },
+        {
+          "id": "b",
+          "texto": "No, pero dio inicio al proceso de independencia",
+          "retro": "¡Así es! Juró fidelidad al rey, y a la vez fue una primera forma de autogobierno."
+        },
+        {
+          "id": "c",
+          "texto": "No, porque nunca llegó a gobernar",
+          "retro": "No: sí gobernó. No declaró la independencia, pero dio inicio a ese proceso."
+        }
+      ],
+      "fuenteIds": [
+        "bcn-1810",
+        "mc-junta"
+      ]
+    },
+    {
+      "id": "c7",
+      "tipo": "revelar",
+      "titulo": "Lo que hizo la Junta",
+      "texto": "La Junta debía gobernar mientras el rey estuviera cautivo. ¿Qué medidas tomó?",
+      "revelado": "Redactó el primer reglamento electoral, convocó a un Congreso Nacional y abrió al libre comercio los puertos de Valdivia, Talcahuano, Valparaíso y Coquimbo.",
+      "fuenteIds": [
+        "bcn-1810",
+        "mc-congreso"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Medidas de la Junta: reglamento electoral, convocatoria a un Congreso Nacional y puertos abiertos al libre comercio</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><rect x=\"28\" y=\"50\" width=\"70\" height=\"60\" rx=\"4\" class=\"as-svg__warm\"/><rect x=\"28\" y=\"50\" width=\"70\" height=\"60\" rx=\"4\" class=\"as-svg__ink\"/><rect x=\"52\" y=\"44\" width=\"22\" height=\"8\" rx=\"2\" class=\"as-svg__ink\"/><rect x=\"52\" y=\"44\" width=\"22\" height=\"8\" rx=\"2\" class=\"as-svg__ink\"/><text x=\"63\" y=\"136\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">reglamento</text><text x=\"63\" y=\"156\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">electoral</text><path d=\"M120 66 L160.0 38 L200 66 Z\" class=\"as-svg__soft\"/><path d=\"M120 66 L160.0 38 L200 66 Z\" class=\"as-svg__ink\"/><rect x=\"128\" y=\"66\" width=\"64\" height=\"44\" rx=\"2\" class=\"as-svg__warm\"/><rect x=\"128\" y=\"66\" width=\"64\" height=\"44\" rx=\"2\" class=\"as-svg__ink\"/><line x1=\"140\" y1=\"74\" x2=\"140\" y2=\"104\" class=\"as-svg__ink\" stroke-width=\"3\"/><line x1=\"150\" y1=\"74\" x2=\"150\" y2=\"104\" class=\"as-svg__ink\" stroke-width=\"3\"/><line x1=\"160\" y1=\"74\" x2=\"160\" y2=\"104\" class=\"as-svg__ink\" stroke-width=\"3\"/><line x1=\"170\" y1=\"74\" x2=\"170\" y2=\"104\" class=\"as-svg__ink\" stroke-width=\"3\"/><line x1=\"180\" y1=\"74\" x2=\"180\" y2=\"104\" class=\"as-svg__ink\" stroke-width=\"3\"/><text x=\"160\" y=\"136\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">Congreso</text><text x=\"160\" y=\"156\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">Nacional</text><path d=\"M228 90 L288 90 L278 104 L238 104 Z\" class=\"as-svg__warm\"/><path d=\"M228 90 L288 90 L278 104 L238 104 Z\" class=\"as-svg__ink\"/><line x1=\"258\" y1=\"90\" x2=\"258\" y2=\"60\" class=\"as-svg__ink\" /><path d=\"M260 62 L280 84 L260 84 Z\" class=\"as-svg__soft\"/><path d=\"M260 62 L280 84 L260 84 Z\" class=\"as-svg__ink\"/><text x=\"258\" y=\"136\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">puertos</text><text x=\"258\" y=\"156\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">abiertos</text></svg>"
+    },
+    {
+      "id": "c8",
+      "tipo": "dato",
+      "texto": "El Primer Congreso Nacional, convocado por la Junta, se instaló en Santiago el 4 de julio de 1811.",
+      "fuenteIds": [
+        "bcn-1810"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>El Primer Congreso Nacional se instaló en Santiago el 4 de julio de 1811</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><rect x=\"24\" y=\"44\" width=\"120\" height=\"104\" rx=\"6\" class=\"as-svg__soft\"/><rect x=\"24\" y=\"44\" width=\"120\" height=\"104\" rx=\"6\" class=\"as-svg__ink\"/><rect x=\"24\" y=\"44\" width=\"120\" height=\"22\" rx=\"6\" class=\"as-svg__fill\"/><line x1=\"38\" y1=\"38\" x2=\"38\" y2=\"52\" class=\"as-svg__ink\" stroke-width=\"3\"/><line x1=\"130\" y1=\"38\" x2=\"130\" y2=\"52\" class=\"as-svg__ink\" stroke-width=\"3\"/><text x=\"84.0\" y=\"110.0\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">4 de julio</text><text x=\"84.0\" y=\"130.0\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">de 1811</text><path d=\"M178 84 L236.0 56 L294 84 Z\" class=\"as-svg__soft\"/><path d=\"M178 84 L236.0 56 L294 84 Z\" class=\"as-svg__ink\"/><rect x=\"186\" y=\"84\" width=\"100\" height=\"64\" rx=\"2\" class=\"as-svg__warm\"/><rect x=\"186\" y=\"84\" width=\"100\" height=\"64\" rx=\"2\" class=\"as-svg__ink\"/><line x1=\"198\" y1=\"92\" x2=\"198\" y2=\"142\" class=\"as-svg__ink\" stroke-width=\"3\"/><line x1=\"217\" y1=\"92\" x2=\"217\" y2=\"142\" class=\"as-svg__ink\" stroke-width=\"3\"/><line x1=\"236\" y1=\"92\" x2=\"236\" y2=\"142\" class=\"as-svg__ink\" stroke-width=\"3\"/><line x1=\"255\" y1=\"92\" x2=\"255\" y2=\"142\" class=\"as-svg__ink\" stroke-width=\"3\"/><line x1=\"274\" y1=\"92\" x2=\"274\" y2=\"142\" class=\"as-svg__ink\" stroke-width=\"3\"/><text x=\"236\" y=\"172\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">Primer Congreso</text><text x=\"236\" y=\"192\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">Nacional</text></svg>"
+    }
+  ],
+  "resumen": {
+    "titulo": "La Primera Junta de 1810",
+    "puntos": [
+      "Nació porque el rey Fernando VII estaba cautivo de Napoleón.",
+      "El 18 de septiembre de 1810, un cabildo abierto aprobó una Junta presidida por Mateo de Toro y Zambrano.",
+      "Juró fidelidad al rey, pero inició el proceso de independencia y convocó al primer Congreso."
+    ]
+  },
+  "fuentes": [
+    {
+      "id": "mc-junta",
+      "entidad": "Memoria Chilena, Biblioteca Nacional de Chile",
+      "titulo": "Primera Junta de Gobierno (1810)",
+      "url": "https://www.memoriachilena.gob.cl/602/w3-article-593.html",
+      "ubicacion": "Presentación",
+      "afirmaciones": [
+        "En 1808 Napoleón invadió España y tomó cautivo al rey Fernando VII, poniendo en su lugar a José Bonaparte",
+        "La reacción inicial fue de absoluta lealtad hacia el monarca preso",
+        "Cabildo abierto del 18 de septiembre de 1810 con unos cuatrocientos ciudadanos",
+        "Integrantes: Mateo de Toro y Zambrano (presidente), José Antonio Martínez de Aldunate (vicepresidente, obispo de Santiago), Fernando Márquez de la Plata, Juan Martínez de Rozas e Ignacio de la Carrera",
+        "El cabildo dio inicio al proceso de la Independencia, aun cuando primaba el deseo de conservar la soberanía del rey"
+      ],
+      "respalda": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5",
+        "c6"
+      ],
+      "consultadaEl": "2026-12-23"
+    },
+    {
+      "id": "bcn-1810",
+      "entidad": "Biblioteca del Congreso Nacional de Chile",
+      "titulo": "Periodo 1810-1811",
+      "url": "https://www.bcn.cl/historiapolitica/hitos_periodo/detalle_periodo.html?per=1810-1811",
+      "ubicacion": "Introducción y cronología del periodo",
+      "afirmaciones": [
+        "En 1808, la invasión francesa al territorio español y el apresamiento del rey Fernando VII por Napoleón Bonaparte",
+        "Reunidos alrededor de 400 vecinos notables en el edificio del Consulado de Santiago, se aprobó por aclamación el establecimiento de una Junta de Gobierno",
+        "Sus integrantes juran obediencia y fidelidad al rey Fernando VII; la instalación marca el inicio del proceso de independencia, como primera forma de autogobierno",
+        "La Junta redactó el primer reglamento electoral, convocó al Primer Congreso Nacional y abrió al comercio libre los puertos de Valdivia, Talcahuano, Valparaíso y Coquimbo",
+        "El periodo va hasta la instauración del primer Congreso Nacional, el 4 de julio de 1811"
+      ],
+      "respalda": [
+        "c1",
+        "c2",
+        "c4",
+        "c6",
+        "c7",
+        "c8"
+      ],
+      "consultadaEl": "2026-12-23"
+    },
+    {
+      "id": "mc-congreso",
+      "entidad": "Memoria Chilena, Biblioteca Nacional de Chile",
+      "titulo": "Primer Congreso Nacional",
+      "url": "https://www.memoriachilena.gob.cl/602/w3-article-93013.html",
+      "ubicacion": "Presentación",
+      "afirmaciones": [
+        "Tras el cabildo abierto de septiembre de 1810 se crearon la Junta de Gobierno y las juntas provinciales para gobernar mientras el rey Fernando VII estuviera cautivo"
+      ],
+      "respalda": [
+        "c7"
+      ],
+      "consultadaEl": "2026-12-23"
+    }
+  ],
+  "controlEditorial": {
+    "estado": "borrador",
+    "revisadoPor": null,
+    "fechaRevision": null
+  }
+}
