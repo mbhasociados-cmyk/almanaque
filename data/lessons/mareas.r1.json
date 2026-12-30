@@ -1,0 +1,200 @@
+{
+  "schemaVersion": "2.0",
+  "id": "mareas",
+  "revision": 1,
+  "idioma": "es-CL",
+  "disciplina": "Astronomía",
+  "familia": "astronomia",
+  "titulo": "¿Por qué hay mareas?",
+  "subtitulo": "La Luna y el Sol tiran del mar.",
+  "minutosEstimados": 5,
+  "tarjetas": [
+    {
+      "id": "c1",
+      "tipo": "portada",
+      "titulo": "¿Por qué hay mareas?",
+      "texto": "En la playa, el mar sube y baja varias veces al día. ¿Qué lo mueve?",
+      "fuenteIds": [
+        "nesdis-mareas"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>En la playa el mar sube y baja: marea alta y marea baja</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"mareas-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><path d=\"M10 170 L200 170 L310 110 L310 190 L10 190 Z\" class=\"as-svg__warm\"/><path d=\"M10 170 L200 170 L310 110 L310 190 L10 190 Z\" class=\"as-svg__ink\"/><path d=\"M10 70 L250 70\" class=\"as-svg__coolline\"/><path d=\"M10 130 L180 130\" class=\"as-svg__coolline\"/><rect x=\"10\" y=\"130\" width=\"170\" height=\"40\" class=\"as-svg__cool\"/><text x=\"70\" y=\"60\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">marea alta</text><text x=\"70\" y=\"122\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">marea baja</text><line x1=\"220\" y1=\"124\" x2=\"220\" y2=\"80\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"2.5\" marker-end=\"url(#mareas-ah)\"/><line x1=\"250\" y1=\"80\" x2=\"250\" y2=\"120\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"2.5\" marker-end=\"url(#mareas-ah)\"/><text x=\"240\" y=\"40\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">sube y baja</text></svg>"
+    },
+    {
+      "id": "c2",
+      "tipo": "idea",
+      "titulo": "La Luna tira del mar",
+      "texto": "Las mareas se deben a la atracción de la gravedad de la Luna y del Sol sobre los océanos. La que más influye es la Luna.",
+      "fuenteIds": [
+        "noaa-causa"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>La gravedad de la Luna y del Sol atrae los océanos; la Luna es la que más influye</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"mareas-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><line x1=\"62\" y1=\"100\" x2=\"69\" y2=\"100\" class=\"as-svg__ink\" stroke-width=\"2.5\"/><line x1=\"54.4\" y1=\"118.4\" x2=\"59.3\" y2=\"123.3\" class=\"as-svg__ink\" stroke-width=\"2.5\"/><line x1=\"36\" y1=\"126\" x2=\"36\" y2=\"133\" class=\"as-svg__ink\" stroke-width=\"2.5\"/><line x1=\"17.6\" y1=\"118.4\" x2=\"12.7\" y2=\"123.3\" class=\"as-svg__ink\" stroke-width=\"2.5\"/><line x1=\"10\" y1=\"100\" x2=\"3\" y2=\"100\" class=\"as-svg__ink\" stroke-width=\"2.5\"/><line x1=\"17.6\" y1=\"81.6\" x2=\"12.7\" y2=\"76.7\" class=\"as-svg__ink\" stroke-width=\"2.5\"/><line x1=\"36\" y1=\"74\" x2=\"36\" y2=\"67\" class=\"as-svg__ink\" stroke-width=\"2.5\"/><line x1=\"54.4\" y1=\"81.6\" x2=\"59.3\" y2=\"76.7\" class=\"as-svg__ink\" stroke-width=\"2.5\"/><circle cx=\"36\" cy=\"100\" r=\"22\" class=\"as-svg__sun\"/><circle cx=\"36\" cy=\"100\" r=\"22\" class=\"as-svg__ink\"/><circle cx=\"170\" cy=\"100\" r=\"30\" class=\"as-svg__cool\"/><circle cx=\"170\" cy=\"100\" r=\"30\" class=\"as-svg__ink\"/><path d=\"M155 88 Q170 76 179 94 Q170 103 155 88 Z\" class=\"as-svg__fill\"/><path d=\"M155 88 Q170 76 179 94 Q170 103 155 88 Z\" class=\"as-svg__ink\"/><circle cx=\"270\" cy=\"100\" r=\"14\" class=\"as-svg__soft\"/><circle cx=\"270\" cy=\"100\" r=\"14\" class=\"as-svg__ink\"/><line x1=\"248\" y1=\"100\" x2=\"206\" y2=\"100\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"4\" marker-end=\"url(#mareas-ah)\"/><line x1=\"72\" y1=\"100\" x2=\"134\" y2=\"100\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"1.5\" marker-end=\"url(#mareas-ah)\"/><text x=\"262\" y=\"140\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">Luna:</text><text x=\"240\" y=\"160\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">la que más influye</text><text x=\"50\" y=\"152\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">Sol</text><text x=\"170\" y=\"40\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">océanos atraídos</text></svg>"
+    },
+    {
+      "id": "c3",
+      "tipo": "pregunta",
+      "pregunta": "¿Cuánto influye el Sol en las mareas, comparado con la Luna?",
+      "correctaId": "b",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "El doble que la Luna",
+          "retro": "No: aunque el Sol es enorme, está mucho más lejos. Su efecto es cerca de la mitad del de la Luna."
+        },
+        {
+          "id": "b",
+          "texto": "Cerca de la mitad que la Luna",
+          "retro": "¡Correcto! La fuerza del Sol que genera mareas es cerca de la mitad de la de la Luna, porque está mucho más lejos."
+        },
+        {
+          "id": "c",
+          "texto": "Nada: solo influye la Luna",
+          "retro": "No: el Sol también produce mareas, aunque su efecto es cerca de la mitad del de la Luna."
+        }
+      ],
+      "fuenteIds": [
+        "noaa-causa"
+      ]
+    },
+    {
+      "id": "c4",
+      "tipo": "idea",
+      "titulo": "Dos abultamientos de agua",
+      "texto": "El agua se abulta en el lado de la Tierra que mira a la Luna y también en el lado opuesto. Al girar la Tierra, cada costa pasa por esos abultamientos.",
+      "fuenteIds": [
+        "noaa-frecuencia",
+        "nesdis-mareas"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>El agua se abulta hacia la Luna y en el lado opuesto; al girar la Tierra, las costas pasan por esos abultamientos</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"mareas-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><ellipse cx=\"140\" cy=\"100\" rx=\"80\" ry=\"46\" class=\"as-svg__cool\"/><ellipse cx=\"140\" cy=\"100\" rx=\"80\" ry=\"46\" class=\"as-svg__ink\"/><circle cx=\"140\" cy=\"100\" r=\"38\" class=\"as-svg__cool\"/><circle cx=\"140\" cy=\"100\" r=\"38\" class=\"as-svg__ink\"/><path d=\"M121 84.8 Q140 69.6 151.4 92.4 Q140 103.8 121 84.8 Z\" class=\"as-svg__fill\"/><path d=\"M121 84.8 Q140 69.6 151.4 92.4 Q140 103.8 121 84.8 Z\" class=\"as-svg__ink\"/><circle cx=\"290\" cy=\"100\" r=\"14\" class=\"as-svg__soft\"/><circle cx=\"290\" cy=\"100\" r=\"14\" class=\"as-svg__ink\"/><text x=\"290\" y=\"140\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">Luna</text><text x=\"240\" y=\"60\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">abultamiento</text><text x=\"50\" y=\"40\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">abultamiento</text><text x=\"50\" y=\"58\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">opuesto</text><path d=\"M110 160 Q140 176 170 160\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"2.5\" marker-end=\"url(#mareas-ah)\"/><text x=\"140\" y=\"194\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">la Tierra gira</text></svg>"
+    },
+    {
+      "id": "c5",
+      "tipo": "idea",
+      "titulo": "Dos altas y dos bajas",
+      "texto": "Por eso, en la mayoría de las costas del mundo hay dos mareas altas y dos mareas bajas en cada ciclo de 24 horas y 50 minutos.",
+      "fuenteIds": [
+        "noaa-frecuencia",
+        "nesdis-mareas"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>En la mayoría de las costas hay dos mareas altas y dos bajas en cada ciclo de 24 horas y 50 minutos</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><line x1=\"20\" y1=\"100\" x2=\"300\" y2=\"100\" class=\"as-svg__ink\" stroke-dasharray=\"4 4\"/><path d=\"M20 100 C50 40 80 40 90 100 S130 160 160 100 S200 40 230 100 S270 160 300 100\" class=\"as-svg__coolline\"/><text x=\"55\" y=\"40\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">alta</text><text x=\"195\" y=\"40\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">alta</text><text x=\"125\" y=\"168\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">baja</text><text x=\"265\" y=\"168\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">baja</text><text x=\"160\" y=\"192\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">un ciclo: 24 horas y 50 minutos</text></svg>"
+    },
+    {
+      "id": "c6",
+      "tipo": "pregunta",
+      "pregunta": "¿Por qué el ciclo de mareas dura 24 horas y 50 minutos, y no 24 horas justas?",
+      "correctaId": "c",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Porque el agua es lenta para moverse",
+          "retro": "No: se debe a la Luna, que avanza en su órbita mientras la Tierra gira."
+        },
+        {
+          "id": "b",
+          "texto": "Porque el Sol se atrasa cada día",
+          "retro": "No: se debe a la Luna, que avanza en su órbita en el mismo sentido en que gira la Tierra."
+        },
+        {
+          "id": "c",
+          "texto": "Porque la Luna avanza en el mismo sentido en que gira la Tierra, y la Tierra tarda unos 50 minutos más en alcanzarla",
+          "retro": "¡Así es! Por eso el ciclo de mareas dura 24 horas y 50 minutos."
+        }
+      ],
+      "fuenteIds": [
+        "noaa-frecuencia"
+      ]
+    },
+    {
+      "id": "c7",
+      "tipo": "revelar",
+      "titulo": "Mareas más grandes",
+      "texto": "Cada cierto tiempo, el Sol, la Tierra y la Luna quedan en línea: ocurre con luna nueva o luna llena. ¿Qué pasa entonces con las mareas?",
+      "revelado": "Las mareas de la Luna y del Sol se suman y son más extremas: se llaman mareas vivas. Cuando se contrarrestan, las mareas son pequeñas y se llaman mareas muertas.",
+      "fuenteIds": [
+        "nesdis-mareas"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Cuando el Sol, la Tierra y la Luna se alinean, en luna nueva o llena, las mareas se suman: mareas vivas. Cuando se contrarrestan, son pequeñas: mareas muertas</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><line x1=\"54\" y1=\"50\" x2=\"61\" y2=\"50\" class=\"as-svg__ink\" stroke-width=\"2.5\"/><line x1=\"48.1\" y1=\"64.1\" x2=\"53.1\" y2=\"69.1\" class=\"as-svg__ink\" stroke-width=\"2.5\"/><line x1=\"34\" y1=\"70\" x2=\"34\" y2=\"77\" class=\"as-svg__ink\" stroke-width=\"2.5\"/><line x1=\"19.9\" y1=\"64.1\" x2=\"14.9\" y2=\"69.1\" class=\"as-svg__ink\" stroke-width=\"2.5\"/><line x1=\"14\" y1=\"50\" x2=\"7\" y2=\"50\" class=\"as-svg__ink\" stroke-width=\"2.5\"/><line x1=\"19.9\" y1=\"35.9\" x2=\"14.9\" y2=\"30.9\" class=\"as-svg__ink\" stroke-width=\"2.5\"/><line x1=\"34\" y1=\"30\" x2=\"34\" y2=\"23\" class=\"as-svg__ink\" stroke-width=\"2.5\"/><line x1=\"48.1\" y1=\"35.9\" x2=\"53.1\" y2=\"30.9\" class=\"as-svg__ink\" stroke-width=\"2.5\"/><circle cx=\"34\" cy=\"50\" r=\"16\" class=\"as-svg__sun\"/><circle cx=\"34\" cy=\"50\" r=\"16\" class=\"as-svg__ink\"/><circle cx=\"116\" cy=\"50\" r=\"16\" class=\"as-svg__cool\"/><circle cx=\"116\" cy=\"50\" r=\"16\" class=\"as-svg__ink\"/><path d=\"M108 43.6 Q116 37.2 120.8 46.8 Q116 51.6 108 43.6 Z\" class=\"as-svg__fill\"/><path d=\"M108 43.6 Q116 37.2 120.8 46.8 Q116 51.6 108 43.6 Z\" class=\"as-svg__ink\"/><circle cx=\"166\" cy=\"50\" r=\"8\" class=\"as-svg__soft\"/><circle cx=\"166\" cy=\"50\" r=\"8\" class=\"as-svg__ink\"/><line x1=\"58\" y1=\"50\" x2=\"158\" y2=\"50\" class=\"as-svg__ink\" stroke-dasharray=\"4 4\"/><text x=\"250\" y=\"46\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">en línea:</text><text x=\"250\" y=\"64\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">mareas vivas</text><line x1=\"54\" y1=\"136\" x2=\"61\" y2=\"136\" class=\"as-svg__ink\" stroke-width=\"2.5\"/><line x1=\"48.1\" y1=\"150.1\" x2=\"53.1\" y2=\"155.1\" class=\"as-svg__ink\" stroke-width=\"2.5\"/><line x1=\"34\" y1=\"156\" x2=\"34\" y2=\"163\" class=\"as-svg__ink\" stroke-width=\"2.5\"/><line x1=\"19.9\" y1=\"150.1\" x2=\"14.9\" y2=\"155.1\" class=\"as-svg__ink\" stroke-width=\"2.5\"/><line x1=\"14\" y1=\"136\" x2=\"7\" y2=\"136\" class=\"as-svg__ink\" stroke-width=\"2.5\"/><line x1=\"19.9\" y1=\"121.9\" x2=\"14.9\" y2=\"116.9\" class=\"as-svg__ink\" stroke-width=\"2.5\"/><line x1=\"34\" y1=\"116\" x2=\"34\" y2=\"109\" class=\"as-svg__ink\" stroke-width=\"2.5\"/><line x1=\"48.1\" y1=\"121.9\" x2=\"53.1\" y2=\"116.9\" class=\"as-svg__ink\" stroke-width=\"2.5\"/><circle cx=\"34\" cy=\"136\" r=\"16\" class=\"as-svg__sun\"/><circle cx=\"34\" cy=\"136\" r=\"16\" class=\"as-svg__ink\"/><circle cx=\"116\" cy=\"136\" r=\"16\" class=\"as-svg__cool\"/><circle cx=\"116\" cy=\"136\" r=\"16\" class=\"as-svg__ink\"/><path d=\"M108 129.6 Q116 123.2 120.8 132.8 Q116 137.6 108 129.6 Z\" class=\"as-svg__fill\"/><path d=\"M108 129.6 Q116 123.2 120.8 132.8 Q116 137.6 108 129.6 Z\" class=\"as-svg__ink\"/><circle cx=\"116\" cy=\"182\" r=\"8\" class=\"as-svg__soft\"/><circle cx=\"116\" cy=\"182\" r=\"8\" class=\"as-svg__ink\"/><line x1=\"58\" y1=\"136\" x2=\"100\" y2=\"136\" class=\"as-svg__ink\" stroke-dasharray=\"4 4\"/><line x1=\"116\" y1=\"152\" x2=\"116\" y2=\"174\" class=\"as-svg__ink\" stroke-dasharray=\"4 4\"/><text x=\"250\" y=\"132\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">se contrarrestan:</text><text x=\"250\" y=\"150\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">mareas muertas</text></svg>"
+    },
+    {
+      "id": "c8",
+      "tipo": "dato",
+      "texto": "Los continentes impiden que el agua siga perfectamente el tirón de la Luna. Por eso, en algunos lugares la diferencia entre la marea alta y la baja es pequeña.",
+      "fuenteIds": [
+        "nesdis-mareas"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Los continentes impiden que el agua siga perfectamente el tirón de la Luna; en algunos lugares la diferencia entre marea alta y baja es pequeña</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"mareas-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><rect x=\"10\" y=\"70\" width=\"200\" height=\"74\" rx=\"8\" class=\"as-svg__cool\"/><path d=\"M170 40 L260 30 L300 70 L290 144 L190 146 L176 106 Z\" class=\"as-svg__warm\"/><path d=\"M170 40 L260 30 L300 70 L290 144 L190 146 L176 106 Z\" class=\"as-svg__ink\"/><line x1=\"40\" y1=\"106\" x2=\"160\" y2=\"106\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"3\" marker-end=\"url(#mareas-ah)\"/><line x1=\"167\" y1=\"97\" x2=\"185\" y2=\"115\" class=\"as-svg__ink\" stroke-width=\"3\"/><line x1=\"167\" y1=\"115\" x2=\"185\" y2=\"97\" class=\"as-svg__ink\" stroke-width=\"3\"/><text x=\"240\" y=\"96\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">continente</text><text x=\"90\" y=\"32\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">el continente frena</text><text x=\"90\" y=\"52\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">al agua</text><text x=\"160\" y=\"170\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">en algunos lugares:</text><text x=\"160\" y=\"190\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">diferencia pequeña</text></svg>"
+    }
+  ],
+  "resumen": {
+    "titulo": "Las mareas",
+    "puntos": [
+      "Se deben a la gravedad de la Luna y, en menor medida, del Sol.",
+      "El agua se abulta hacia la Luna y en el lado opuesto; por eso la mayoría de las costas tiene dos mareas altas y dos bajas cada 24 horas y 50 minutos.",
+      "Con luna nueva o llena, la Luna y el Sol se suman y hay mareas más grandes, llamadas mareas vivas."
+    ]
+  },
+  "fuentes": [
+    {
+      "id": "noaa-causa",
+      "entidad": "NOAA, National Ocean Service",
+      "titulo": "What Causes Tides? (Tides and Water Levels)",
+      "url": "https://oceanservice.noaa.gov/education/tutorial_tides/tides02_cause.html",
+      "ubicacion": "Texto completo",
+      "afirmaciones": [
+        "Las mareas oceánicas resultan de la atracción gravitacional del Sol y la Luna sobre los océanos de la Tierra",
+        "La fuerza generadora de mareas del Sol es cerca de la mitad de la de la Luna, porque el Sol está mucho más lejos",
+        "La Luna es la fuerza dominante en las mareas de la Tierra"
+      ],
+      "respalda": [
+        "c2",
+        "c3"
+      ],
+      "consultadaEl": "2026-12-30"
+    },
+    {
+      "id": "noaa-frecuencia",
+      "entidad": "NOAA, National Ocean Service",
+      "titulo": "How frequent are tides?",
+      "url": "https://oceanservice.noaa.gov/facts/tidefrequency.html",
+      "ubicacion": "Texto completo",
+      "afirmaciones": [
+        "Las zonas costeras tienen dos mareas bajas y dos altas cada día lunar, de 24 horas y 50 minutos",
+        "La Luna gira alrededor de la Tierra en el mismo sentido en que la Tierra gira; a la Tierra le toma 50 minutos extra 'alcanzar' a la Luna",
+        "La atracción de la Luna es más fuerte en el lado que la mira; en el lado opuesto gana la inercia, el océano se abulta y hay marea alta",
+        "Al girar la Tierra, distintas zonas quedan frente a la Luna y las mareas recorren el planeta"
+      ],
+      "respalda": [
+        "c4",
+        "c5",
+        "c6"
+      ],
+      "consultadaEl": "2026-12-30"
+    },
+    {
+      "id": "nesdis-mareas",
+      "entidad": "NOAA, National Environmental Satellite, Data, and Information Service (NESDIS)",
+      "titulo": "What Causes Tides?",
+      "url": "https://www.nesdis.noaa.gov/about/k-12-education/oceans-coasts/what-causes-tides",
+      "ubicacion": "Texto completo",
+      "afirmaciones": [
+        "La fuerza de marea hace que la Tierra y su agua se abulten en el lado más cercano a la Luna y en el más lejano",
+        "El ciclo de dos mareas altas y dos bajas ocurre la mayoría de los días en la mayoría de las costas del mundo; un ciclo dura 24 horas y 50 minutos",
+        "Cuando la Tierra, la Luna y el Sol se alinean, con luna llena o nueva, las mareas lunares y solares se refuerzan y hay mareas más extremas, llamadas mareas vivas",
+        "Cuando se contrarrestan, el resultado son mareas inusualmente pequeñas, llamadas mareas muertas",
+        "Los continentes impiden que el agua siga perfectamente el tirón de la Luna; por eso en algunos lugares la diferencia entre marea alta y baja no es muy grande"
+      ],
+      "respalda": [
+        "c1",
+        "c4",
+        "c5",
+        "c7",
+        "c8"
+      ],
+      "consultadaEl": "2026-12-30"
+    }
+  ],
+  "controlEditorial": {
+    "estado": "borrador",
+    "revisadoPor": null,
+    "fechaRevision": null
+  }
+}

@@ -1,0 +1,219 @@
+{
+  "schemaVersion": "2.0",
+  "id": "bostezo",
+  "revision": 1,
+  "idioma": "es-CL",
+  "disciplina": "Salud",
+  "familia": "salud",
+  "titulo": "¿Por qué bostezamos?",
+  "subtitulo": "Un gesto de todos los días que la ciencia aún estudia.",
+  "minutosEstimados": 5,
+  "tarjetas": [
+    {
+      "id": "c1",
+      "tipo": "portada",
+      "titulo": "¿Por qué bostezamos?",
+      "texto": "Todos bostezamos, y muchas veces nos dan ganas de bostezar al ver a otra persona hacerlo. ¿Para qué sirve un bostezo?",
+      "fuenteIds": [
+        "frontiers-bostezo"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Una persona bosteza y, al verla, a otra persona le dan ganas de bostezar</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"bostezo-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><circle cx=\"80\" cy=\"86\" r=\"40\" class=\"as-svg__warm\"/><circle cx=\"80\" cy=\"86\" r=\"40\" class=\"as-svg__ink\"/><line x1=\"62\" y1=\"76\" x2=\"74\" y2=\"76\" class=\"as-svg__ink\" stroke-width=\"2.5\"/><line x1=\"86\" y1=\"76\" x2=\"98\" y2=\"76\" class=\"as-svg__ink\" stroke-width=\"2.5\"/><ellipse cx=\"80\" cy=\"100\" rx=\"8.8\" ry=\"14\" class=\"as-svg__fill\"/><ellipse cx=\"80\" cy=\"100\" rx=\"8.8\" ry=\"14\" class=\"as-svg__ink\"/><circle cx=\"240\" cy=\"86\" r=\"40\" class=\"as-svg__warm\"/><circle cx=\"240\" cy=\"86\" r=\"40\" class=\"as-svg__ink\"/><line x1=\"222\" y1=\"76\" x2=\"234\" y2=\"76\" class=\"as-svg__ink\" stroke-width=\"2.5\"/><line x1=\"246\" y1=\"76\" x2=\"258\" y2=\"76\" class=\"as-svg__ink\" stroke-width=\"2.5\"/><ellipse cx=\"240\" cy=\"100\" rx=\"8.8\" ry=\"14\" class=\"as-svg__fill\"/><ellipse cx=\"240\" cy=\"100\" rx=\"8.8\" ry=\"14\" class=\"as-svg__ink\"/><line x1=\"130\" y1=\"86\" x2=\"190\" y2=\"86\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"3\" marker-end=\"url(#bostezo-ah)\"/><text x=\"80\" y=\"156\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">bosteza</text><text x=\"240\" y=\"156\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">al verla, bosteza</text><text x=\"160\" y=\"188\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">¿para qué sirve?</text></svg>"
+    },
+    {
+      "id": "c2",
+      "tipo": "idea",
+      "titulo": "Qué es un bostezo",
+      "texto": "Un bostezo es una gran apertura de la boca con una inspiración profunda de aire, seguida de una exhalación.",
+      "fuenteIds": [
+        "frontiers-bostezo",
+        "smithsonian-bostezo"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Un bostezo: se abre mucho la boca, se inspira aire profundamente y luego se exhala</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"bostezo-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><circle cx=\"100\" cy=\"96\" r=\"50\" class=\"as-svg__warm\"/><circle cx=\"100\" cy=\"96\" r=\"50\" class=\"as-svg__ink\"/><line x1=\"77.5\" y1=\"83.5\" x2=\"92.5\" y2=\"83.5\" class=\"as-svg__ink\" stroke-width=\"2.5\"/><line x1=\"107.5\" y1=\"83.5\" x2=\"122.5\" y2=\"83.5\" class=\"as-svg__ink\" stroke-width=\"2.5\"/><ellipse cx=\"100\" cy=\"113.5\" rx=\"11\" ry=\"17.5\" class=\"as-svg__fill\"/><ellipse cx=\"100\" cy=\"113.5\" rx=\"11\" ry=\"17.5\" class=\"as-svg__ink\"/><line x1=\"250\" y1=\"70\" x2=\"130\" y2=\"110\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"3\" marker-end=\"url(#bostezo-ah)\"/><line x1=\"136\" y1=\"128\" x2=\"250\" y2=\"150\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"2\" marker-end=\"url(#bostezo-ah)\"/><text x=\"250\" y=\"56\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">inspiración profunda</text><text x=\"250\" y=\"172\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">luego, exhalación</text><text x=\"100\" y=\"172\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">boca muy abierta</text></svg>"
+    },
+    {
+      "id": "c3",
+      "tipo": "pregunta",
+      "pregunta": "¿Bostezamos para conseguir más oxígeno?",
+      "correctaId": "a",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "No: respirar oxígeno puro no cambia cuánto bostezamos",
+          "retro": "¡Correcto! Hace décadas se comprobó que ni el oxígeno puro ni más dióxido de carbono cambian la frecuencia de los bostezos."
+        },
+        {
+          "id": "b",
+          "texto": "Sí: el bostezo llena la sangre de oxígeno",
+          "retro": "No: no hay evidencia de que bostezar cambie el oxígeno en la sangre; esa explicación es un mito."
+        },
+        {
+          "id": "c",
+          "texto": "Sí, es su única función",
+          "retro": "No: la idea del oxígeno fue descartada por las investigaciones."
+        }
+      ],
+      "fuenteIds": [
+        "frontiers-bostezo",
+        "smithsonian-bostezo"
+      ]
+    },
+    {
+      "id": "c4",
+      "tipo": "idea",
+      "titulo": "¿Un enfriador del cerebro?",
+      "texto": "Una hipótesis propone que el bostezo ayuda a enfriar el cerebro. En estudios con ratas, la temperatura del cerebro subía antes de un bostezo y bajaba poco después.",
+      "fuenteIds": [
+        "frontiers-bostezo"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Hipótesis del enfriamiento: en estudios con ratas, la temperatura del cerebro subía antes del bostezo y bajaba poco después</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><path d=\"M112.4 84 Q98.4 56 126.4 39.2 Q146 19.6 168.4 33.6 Q196.4 22.4 207.6 50.4 Q224.4 75.6 202 95.2 Q160 112 112.4 84 Z\" class=\"as-svg__warm\"/><path d=\"M112.4 84 Q98.4 56 126.4 39.2 Q146 19.6 168.4 33.6 Q196.4 22.4 207.6 50.4 Q224.4 75.6 202 95.2 Q160 112 112.4 84 Z\" class=\"as-svg__ink\"/><path d=\"M151.6 36.4 Q140.4 64.4 162.8 78.4\" class=\"as-svg__ink\"/><text x=\"160\" y=\"24\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">¿enfría el cerebro?</text><rect x=\"39\" y=\"92\" width=\"14\" height=\"60\" rx=\"7\" class=\"as-svg__soft\"/><rect x=\"39\" y=\"92\" width=\"14\" height=\"60\" rx=\"7\" class=\"as-svg__ink\"/><circle cx=\"46\" cy=\"158\" r=\"11\" class=\"as-svg__fill\"/><circle cx=\"46\" cy=\"158\" r=\"11\" class=\"as-svg__ink\"/><rect x=\"43\" y=\"101\" width=\"6\" height=\"55\" class=\"as-svg__fill\"/><text x=\"10\" y=\"186\" text-anchor=\"start\" class=\"as-svg__label\" font-size=\"15\">antes: sube</text><rect x=\"263\" y=\"92\" width=\"14\" height=\"60\" rx=\"7\" class=\"as-svg__soft\"/><rect x=\"263\" y=\"92\" width=\"14\" height=\"60\" rx=\"7\" class=\"as-svg__ink\"/><circle cx=\"270\" cy=\"158\" r=\"11\" class=\"as-svg__fill\"/><circle cx=\"270\" cy=\"158\" r=\"11\" class=\"as-svg__ink\"/><rect x=\"267\" y=\"134\" width=\"6\" height=\"22\" class=\"as-svg__fill\"/><text x=\"312\" y=\"186\" text-anchor=\"end\" class=\"as-svg__label\" font-size=\"15\">después: baja</text><text x=\"160\" y=\"150\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">estudios</text><text x=\"160\" y=\"170\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">con ratas</text></svg>"
+    },
+    {
+      "id": "c5",
+      "tipo": "idea",
+      "titulo": "Todavía hay misterio",
+      "texto": "Los científicos aún no tienen una respuesta definitiva sobre por qué bostezamos. Sí saben que solemos bostezar de noche, cuando tenemos sueño, y al despertar.",
+      "fuenteIds": [
+        "cleveland-bostezo",
+        "frontiers-bostezo"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Aún no hay una respuesta definitiva; sí se sabe que bostezamos más con sueño en la noche y al despertar</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><path d=\"M70 38 A22 22 0 1 0 70 82 A13.2 22 0 1 1 70 38 Z\" class=\"as-svg__sun\"/><path d=\"M70 38 A22 22 0 1 0 70 82 A13.2 22 0 1 1 70 38 Z\" class=\"as-svg__ink\"/><text x=\"70\" y=\"112\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">de noche,</text><text x=\"70\" y=\"132\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">con sueño</text><line x1=\"272\" y1=\"60\" x2=\"279\" y2=\"60\" class=\"as-svg__ink\" stroke-width=\"2.5\"/><line x1=\"265.6\" y1=\"75.6\" x2=\"270.5\" y2=\"80.5\" class=\"as-svg__ink\" stroke-width=\"2.5\"/><line x1=\"250\" y1=\"82\" x2=\"250\" y2=\"89\" class=\"as-svg__ink\" stroke-width=\"2.5\"/><line x1=\"234.4\" y1=\"75.6\" x2=\"229.5\" y2=\"80.5\" class=\"as-svg__ink\" stroke-width=\"2.5\"/><line x1=\"228\" y1=\"60\" x2=\"221\" y2=\"60\" class=\"as-svg__ink\" stroke-width=\"2.5\"/><line x1=\"234.4\" y1=\"44.4\" x2=\"229.5\" y2=\"39.5\" class=\"as-svg__ink\" stroke-width=\"2.5\"/><line x1=\"250\" y1=\"38\" x2=\"250\" y2=\"31\" class=\"as-svg__ink\" stroke-width=\"2.5\"/><line x1=\"265.6\" y1=\"44.4\" x2=\"270.5\" y2=\"39.5\" class=\"as-svg__ink\" stroke-width=\"2.5\"/><circle cx=\"250\" cy=\"60\" r=\"18\" class=\"as-svg__sun\"/><circle cx=\"250\" cy=\"60\" r=\"18\" class=\"as-svg__ink\"/><text x=\"250\" y=\"112\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">al</text><text x=\"250\" y=\"132\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">despertar</text><text x=\"160\" y=\"76\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"18\">?</text><text x=\"160\" y=\"182\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">sin respuesta definitiva</text></svg>"
+    },
+    {
+      "id": "c6",
+      "tipo": "pregunta",
+      "pregunta": "¿Qué puede provocar un bostezo contagioso?",
+      "correctaId": "c",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Solo ver bostezar a un familiar",
+          "retro": "No: puede provocarlo cualquier persona, e incluso oír, leer o pensar en un bostezo."
+        },
+        {
+          "id": "b",
+          "texto": "Solo el aburrimiento",
+          "retro": "No: el bostezo contagioso aparece al ver, oír, leer o pensar en un bostezo."
+        },
+        {
+          "id": "c",
+          "texto": "Ver, oír, leer o incluso pensar en un bostezo",
+          "retro": "¡Así es! Oír, leer o pensar en un bostezo también puede hacernos bostezar."
+        }
+      ],
+      "fuenteIds": [
+        "smithsonian-bostezo",
+        "sciam-bostezo"
+      ]
+    },
+    {
+      "id": "c7",
+      "tipo": "revelar",
+      "titulo": "¿Desde cuándo bostezamos?",
+      "texto": "Bostezamos toda la vida. ¿Cuándo empieza?",
+      "revelado": "Antes de nacer: los bebés ya bostezan dentro del útero, antes de dar su primera respiración.",
+      "fuenteIds": [
+        "frontiers-bostezo",
+        "smithsonian-bostezo"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Antes de nacer: un bebé dentro del útero ya bosteza</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><ellipse cx=\"160\" cy=\"96\" rx=\"90\" ry=\"74\" class=\"as-svg__soft\"/><ellipse cx=\"160\" cy=\"96\" rx=\"90\" ry=\"74\" class=\"as-svg__ink\"/><circle cx=\"140\" cy=\"86\" r=\"22\" class=\"as-svg__warm\"/><circle cx=\"140\" cy=\"86\" r=\"22\" class=\"as-svg__ink\"/><ellipse cx=\"150\" cy=\"98\" rx=\"6\" ry=\"9\" class=\"as-svg__fill\"/><ellipse cx=\"150\" cy=\"98\" rx=\"6\" ry=\"9\" class=\"as-svg__ink\"/><path d=\"M156 104 Q196 108 196 140 Q176 156 150 136 Z\" class=\"as-svg__warm\"/><path d=\"M156 104 Q196 108 196 140 Q176 156 150 136 Z\" class=\"as-svg__ink\"/><text x=\"270\" y=\"186\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">útero</text><text x=\"80\" y=\"186\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">antes de nacer</text></svg>"
+    },
+    {
+      "id": "c8",
+      "tipo": "dato",
+      "texto": "Un estudio encontró que las especies con cerebros más grandes, aunque no necesariamente con cuerpos más grandes, tienen bostezos más largos.",
+      "fuenteIds": [
+        "frontiers-bostezo"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Las especies con cerebro más grande tienen bostezos más largos</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><path d=\"M45.6 76 Q39.6 64 51.6 56.8 Q60 48.4 69.6 54.4 Q81.6 49.6 86.4 61.6 Q93.6 72.4 84 80.8 Q66 88 45.6 76 Z\" class=\"as-svg__warm\"/><path d=\"M45.6 76 Q39.6 64 51.6 56.8 Q60 48.4 69.6 54.4 Q81.6 49.6 86.4 61.6 Q93.6 72.4 84 80.8 Q66 88 45.6 76 Z\" class=\"as-svg__ink\"/><path d=\"M62.4 55.6 Q57.6 67.6 67.2 73.6\" class=\"as-svg__ink\"/><text x=\"66\" y=\"116\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">cerebro menor</text><rect x=\"130\" y=\"58\" width=\"50\" height=\"22\" rx=\"4\" class=\"as-svg__fill\"/><rect x=\"130\" y=\"58\" width=\"50\" height=\"22\" rx=\"4\" class=\"as-svg__ink\"/><path d=\"M32 160 Q22 140 42 128 Q56 114 72 124 Q92 116 100 136 Q112 154 96 168 Q66 180 32 160 Z\" class=\"as-svg__warm\"/><path d=\"M32 160 Q22 140 42 128 Q56 114 72 124 Q92 116 100 136 Q112 154 96 168 Q66 180 32 160 Z\" class=\"as-svg__ink\"/><path d=\"M60 126 Q52 146 68 156\" class=\"as-svg__ink\"/><text x=\"66\" y=\"196\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">cerebro mayor</text><rect x=\"130\" y=\"138\" width=\"160\" height=\"22\" rx=\"4\" class=\"as-svg__fill\"/><rect x=\"130\" y=\"138\" width=\"160\" height=\"22\" rx=\"4\" class=\"as-svg__ink\"/><text x=\"225\" y=\"40\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">duración del bostezo</text><text x=\"225\" y=\"120\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">más corto</text><text x=\"225\" y=\"186\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">más largo</text></svg>"
+    }
+  ],
+  "resumen": {
+    "titulo": "El bostezo",
+    "puntos": [
+      "Un bostezo es una gran apertura de la boca con una inspiración profunda, seguida de una exhalación.",
+      "No sirve para conseguir más oxígeno; una hipótesis es que ayuda a enfriar el cerebro, pero aún no hay respuesta definitiva.",
+      "Es contagioso: ver, oír, leer o pensar en un bostezo puede provocarlo."
+    ]
+  },
+  "fuentes": [
+    {
+      "id": "frontiers-bostezo",
+      "entidad": "Frontiers for Young Minds (Gallup y Eldakar, 2017)",
+      "titulo": "Yawns Are Cool",
+      "url": "https://kids.frontiersin.org/articles/10.3389/frym.2017.00052",
+      "ubicacion": "Artículo completo",
+      "afirmaciones": [
+        "El bostezo es una poderosa apertura de la mandíbula con una inspiración profunda de aire",
+        "Ni respirar oxígeno puro ni aumentar el dióxido de carbono alteraron la frecuencia de bostezos en humanos",
+        "Se propuso que los bostezos funcionan como mecanismo para enfriar el cerebro; en ratas, la temperatura cerebral subía antes de los bostezos y bajaba poco después",
+        "El bostezo espontáneo ocurre a menudo de noche, con sueño, y al despertar",
+        "Bostezamos cuando vemos a otros bostezar e incluso cuando leemos sobre bostezos",
+        "Los humanos empiezan a bostezar en el útero, antes de su primera respiración",
+        "Las especies con cerebros más grandes, pero no necesariamente con cuerpos más grandes, tienen bostezos más largos"
+      ],
+      "respalda": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5",
+        "c7",
+        "c8"
+      ],
+      "consultadaEl": "2026-12-30"
+    },
+    {
+      "id": "smithsonian-bostezo",
+      "entidad": "Smithsonian Magazine",
+      "titulo": "Why Do We Yawn and Why Is It Contagious?",
+      "url": "https://www.smithsonianmag.com/science-nature/why-do-we-yawn-and-why-is-it-contagious-3749674/",
+      "ubicacion": "Artículo completo (28-06-2013)",
+      "afirmaciones": [
+        "El bostezo es un estiramiento de la mandíbula, una gran apertura de la boca y una inspiración larga y profunda, seguida de una exhalación",
+        "No hay evidencia de que bostezar afecte el oxígeno en la sangre; esa explicación es un mito",
+        "Al oír, leer o pensar en la palabra o la acción, a menudo bostezamos",
+        "Incluso los bebés bostezan dentro del útero"
+      ],
+      "respalda": [
+        "c2",
+        "c3",
+        "c6",
+        "c7"
+      ],
+      "consultadaEl": "2026-12-30"
+    },
+    {
+      "id": "cleveland-bostezo",
+      "entidad": "Cleveland Clinic",
+      "titulo": "Why Do You Yawn and Is It Contagious?",
+      "url": "https://health.clevelandclinic.org/why-do-you-yawn-and-is-it-contagious",
+      "ubicacion": "Texto completo",
+      "afirmaciones": [
+        "No tenemos una respuesta definitiva sobre por qué bostezamos"
+      ],
+      "respalda": [
+        "c5"
+      ],
+      "consultadaEl": "2026-12-30"
+    },
+    {
+      "id": "sciam-bostezo",
+      "entidad": "Scientific American (respuesta de Mark A. W. Andrews, 2002)",
+      "titulo": "Why do we yawn when we are tired?",
+      "url": "https://www.scientificamerican.com/article/why-do-we-yawn-when-we-ar/",
+      "ubicacion": "Respuesta completa",
+      "afirmaciones": [
+        "Ver, oír o pensar en un bostezo puede desencadenarlo"
+      ],
+      "respalda": [
+        "c6"
+      ],
+      "consultadaEl": "2026-12-30"
+    }
+  ],
+  "controlEditorial": {
+    "estado": "borrador",
+    "revisadoPor": null,
+    "fechaRevision": null
+  }
+}

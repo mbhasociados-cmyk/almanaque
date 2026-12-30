@@ -1105,6 +1105,90 @@
       "estado": "publicado",
       "archivo": "data/lessons/nino-nina.r1.json",
       "sha256": "e31ac96b3d42272a5803fbc1867c1a6c2bc4aa00acc09a09917db865e58151b2"
+    },
+    {
+      "id": "luciernagas-brillan",
+      "revision": 1,
+      "schemaVersion": "2.0",
+      "titulo": "¿Por qué brillan las luciérnagas?",
+      "disciplina": "Biología",
+      "familia": "biologia",
+      "minutosEstimados": 5,
+      "estado": "publicado",
+      "archivo": "data/lessons/luciernagas-brillan.r1.json",
+      "sha256": "3ba730de228718a0b4118b1d90c325ba933014b3959fc023c629f916bb90f43f"
+    },
+    {
+      "id": "panel-solar",
+      "revision": 1,
+      "schemaVersion": "2.0",
+      "titulo": "¿Cómo funciona un panel solar?",
+      "disciplina": "Tecnología",
+      "familia": "tecnologia",
+      "minutosEstimados": 5,
+      "estado": "publicado",
+      "archivo": "data/lessons/panel-solar.r1.json",
+      "sha256": "925bd7f9ba8a25c05d1bc8ee5386b766232d95bc2f96d1f7ebcbccac2a37bdb0"
+    },
+    {
+      "id": "aceite-agua",
+      "revision": 1,
+      "schemaVersion": "2.0",
+      "titulo": "¿Por qué el aceite y el agua no se mezclan?",
+      "disciplina": "Química",
+      "familia": "quimica",
+      "minutosEstimados": 5,
+      "estado": "publicado",
+      "archivo": "data/lessons/aceite-agua.r1.json",
+      "sha256": "b71a6721fa5841292e478f233f3bf91aa2b3f01159086552b2dbc00c2bb84e3e"
+    },
+    {
+      "id": "pib-mide",
+      "revision": 1,
+      "schemaVersion": "2.0",
+      "titulo": "¿Qué mide el PIB?",
+      "disciplina": "Economía",
+      "familia": "economia",
+      "minutosEstimados": 5,
+      "estado": "publicado",
+      "archivo": "data/lessons/pib-mide.r1.json",
+      "sha256": "9cf8486a489046d7e52ba7d573733d3c6c70089d24511151a3f90bd71ed181da"
+    },
+    {
+      "id": "roberto-matta",
+      "revision": 1,
+      "schemaVersion": "2.0",
+      "titulo": "¿Qué distingue la pintura de Roberto Matta?",
+      "disciplina": "Arte",
+      "familia": "arte",
+      "minutosEstimados": 5,
+      "estado": "publicado",
+      "archivo": "data/lessons/roberto-matta.r1.json",
+      "sha256": "8238214995c6a1de7ed0a9c62ac3215b7ab5471546e58dff68c115fc4482f00a"
+    },
+    {
+      "id": "mareas",
+      "revision": 1,
+      "schemaVersion": "2.0",
+      "titulo": "¿Por qué hay mareas?",
+      "disciplina": "Astronomía",
+      "familia": "astronomia",
+      "minutosEstimados": 5,
+      "estado": "publicado",
+      "archivo": "data/lessons/mareas.r1.json",
+      "sha256": "0a59662cc74a3265c80e0047ca749e307b95137b1c3a5bc07fc813b0816e0eab"
+    },
+    {
+      "id": "bostezo",
+      "revision": 1,
+      "schemaVersion": "2.0",
+      "titulo": "¿Por qué bostezamos?",
+      "disciplina": "Salud",
+      "familia": "salud",
+      "minutosEstimados": 5,
+      "estado": "publicado",
+      "archivo": "data/lessons/bostezo.r1.json",
+      "sha256": "059f36c201337e202e30970a31d0b63053898e8f6edb265b3f950a3ee3e2736b"
     }
   ]
 }

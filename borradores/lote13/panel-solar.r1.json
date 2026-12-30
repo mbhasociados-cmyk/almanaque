@@ -1,0 +1,203 @@
+{
+  "schemaVersion": "2.0",
+  "id": "panel-solar",
+  "revision": 1,
+  "idioma": "es-CL",
+  "disciplina": "Tecnología",
+  "familia": "tecnologia",
+  "titulo": "¿Cómo funciona un panel solar?",
+  "subtitulo": "Luz que se convierte en electricidad.",
+  "minutosEstimados": 5,
+  "tarjetas": [
+    {
+      "id": "c1",
+      "tipo": "portada",
+      "titulo": "¿Cómo funciona un panel solar?",
+      "texto": "Un panel solar convierte la luz del Sol directamente en electricidad, sin partes mecánicas. ¿Cómo lo logra?",
+      "fuenteIds": [
+        "eia-solar"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>El Sol ilumina un panel solar, que convierte esa luz directamente en electricidad, sin partes mecánicas</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"panel-solar-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><line x1=\"74\" y1=\"56\" x2=\"81\" y2=\"56\" class=\"as-svg__ink\" stroke-width=\"2.5\"/><line x1=\"67\" y1=\"73\" x2=\"71.9\" y2=\"77.9\" class=\"as-svg__ink\" stroke-width=\"2.5\"/><line x1=\"50\" y1=\"80\" x2=\"50\" y2=\"87\" class=\"as-svg__ink\" stroke-width=\"2.5\"/><line x1=\"33\" y1=\"73\" x2=\"28.1\" y2=\"77.9\" class=\"as-svg__ink\" stroke-width=\"2.5\"/><line x1=\"26\" y1=\"56\" x2=\"19\" y2=\"56\" class=\"as-svg__ink\" stroke-width=\"2.5\"/><line x1=\"33\" y1=\"39\" x2=\"28.1\" y2=\"34.1\" class=\"as-svg__ink\" stroke-width=\"2.5\"/><line x1=\"50\" y1=\"32\" x2=\"50\" y2=\"25\" class=\"as-svg__ink\" stroke-width=\"2.5\"/><line x1=\"67\" y1=\"39\" x2=\"71.9\" y2=\"34.1\" class=\"as-svg__ink\" stroke-width=\"2.5\"/><circle cx=\"50\" cy=\"56\" r=\"20\" class=\"as-svg__sun\"/><circle cx=\"50\" cy=\"56\" r=\"20\" class=\"as-svg__ink\"/><line x1=\"82\" y1=\"70\" x2=\"116\" y2=\"86\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"2.5\" marker-end=\"url(#panel-solar-ah)\"/><rect x=\"121\" y=\"69\" width=\"86\" height=\"54\" rx=\"3\" class=\"as-svg__soft\"/><rect x=\"121\" y=\"69\" width=\"86\" height=\"54\" rx=\"3\" class=\"as-svg__ink\"/><rect x=\"125\" y=\"73\" width=\"14\" height=\"14\" class=\"as-svg__cool\"/><rect x=\"125\" y=\"89\" width=\"14\" height=\"14\" class=\"as-svg__cool\"/><rect x=\"125\" y=\"105\" width=\"14\" height=\"14\" class=\"as-svg__cool\"/><rect x=\"141\" y=\"73\" width=\"14\" height=\"14\" class=\"as-svg__cool\"/><rect x=\"141\" y=\"89\" width=\"14\" height=\"14\" class=\"as-svg__cool\"/><rect x=\"141\" y=\"105\" width=\"14\" height=\"14\" class=\"as-svg__cool\"/><rect x=\"157\" y=\"73\" width=\"14\" height=\"14\" class=\"as-svg__cool\"/><rect x=\"157\" y=\"89\" width=\"14\" height=\"14\" class=\"as-svg__cool\"/><rect x=\"157\" y=\"105\" width=\"14\" height=\"14\" class=\"as-svg__cool\"/><rect x=\"173\" y=\"73\" width=\"14\" height=\"14\" class=\"as-svg__cool\"/><rect x=\"173\" y=\"89\" width=\"14\" height=\"14\" class=\"as-svg__cool\"/><rect x=\"173\" y=\"105\" width=\"14\" height=\"14\" class=\"as-svg__cool\"/><rect x=\"189\" y=\"73\" width=\"14\" height=\"14\" class=\"as-svg__cool\"/><rect x=\"189\" y=\"89\" width=\"14\" height=\"14\" class=\"as-svg__cool\"/><rect x=\"189\" y=\"105\" width=\"14\" height=\"14\" class=\"as-svg__cool\"/><line x1=\"216\" y1=\"96\" x2=\"250\" y2=\"96\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"2.5\" marker-end=\"url(#panel-solar-ah)\"/><path d=\"M277.6 73.6 L260.8 98.8 L272 98.8 L266.4 118.4 L283.2 93.2 L272 93.2 Z\" class=\"as-svg__fill\"/><path d=\"M277.6 73.6 L260.8 98.8 L272 98.8 L266.4 118.4 L283.2 93.2 L272 93.2 Z\" class=\"as-svg__ink\"/><text x=\"50\" y=\"110\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">luz</text><text x=\"166\" y=\"146\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">panel solar</text><text x=\"272\" y=\"134\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">electricidad</text><text x=\"160\" y=\"182\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">sin partes mecánicas</text></svg>"
+    },
+    {
+      "id": "c2",
+      "tipo": "idea",
+      "titulo": "Hecho de un semiconductor",
+      "texto": "Cada celda solar está hecha de un material semiconductor. El más usado es el silicio, un elemento abundante que se encuentra en la arena.",
+      "fuenteIds": [
+        "doe-celda",
+        "doe-pv101"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>La celda solar está hecha de un semiconductor; el más usado es el silicio, que se encuentra en la arena</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"panel-solar-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><rect x=\"27\" y=\"47\" width=\"72\" height=\"72\" rx=\"3\" class=\"as-svg__soft\"/><rect x=\"27\" y=\"47\" width=\"72\" height=\"72\" rx=\"3\" class=\"as-svg__ink\"/><rect x=\"31\" y=\"51\" width=\"20\" height=\"20\" class=\"as-svg__cool\"/><rect x=\"31\" y=\"73\" width=\"20\" height=\"20\" class=\"as-svg__cool\"/><rect x=\"31\" y=\"95\" width=\"20\" height=\"20\" class=\"as-svg__cool\"/><rect x=\"53\" y=\"51\" width=\"20\" height=\"20\" class=\"as-svg__cool\"/><rect x=\"53\" y=\"73\" width=\"20\" height=\"20\" class=\"as-svg__cool\"/><rect x=\"53\" y=\"95\" width=\"20\" height=\"20\" class=\"as-svg__cool\"/><rect x=\"75\" y=\"51\" width=\"20\" height=\"20\" class=\"as-svg__cool\"/><rect x=\"75\" y=\"73\" width=\"20\" height=\"20\" class=\"as-svg__cool\"/><rect x=\"75\" y=\"95\" width=\"20\" height=\"20\" class=\"as-svg__cool\"/><text x=\"66\" y=\"140\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">celda solar</text><text x=\"66\" y=\"160\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">semiconductor</text><path d=\"M190 150 Q240 96 300 150 Z\" class=\"as-svg__warm\"/><path d=\"M190 150 Q240 96 300 150 Z\" class=\"as-svg__ink\"/><circle cx=\"208\" cy=\"140\" r=\"2\" class=\"as-svg__label\"/><circle cx=\"221\" cy=\"133\" r=\"2\" class=\"as-svg__label\"/><circle cx=\"234\" cy=\"126\" r=\"2\" class=\"as-svg__label\"/><circle cx=\"247\" cy=\"119\" r=\"2\" class=\"as-svg__label\"/><circle cx=\"260\" cy=\"138\" r=\"2\" class=\"as-svg__label\"/><circle cx=\"273\" cy=\"131\" r=\"2\" class=\"as-svg__label\"/><circle cx=\"286\" cy=\"124\" r=\"2\" class=\"as-svg__label\"/><circle cx=\"219\" cy=\"117\" r=\"2\" class=\"as-svg__label\"/><circle cx=\"232\" cy=\"136\" r=\"2\" class=\"as-svg__label\"/><circle cx=\"245\" cy=\"129\" r=\"2\" class=\"as-svg__label\"/><circle cx=\"258\" cy=\"122\" r=\"2\" class=\"as-svg__label\"/><circle cx=\"271\" cy=\"115\" r=\"2\" class=\"as-svg__label\"/><circle cx=\"284\" cy=\"134\" r=\"2\" class=\"as-svg__label\"/><circle cx=\"217\" cy=\"127\" r=\"2\" class=\"as-svg__label\"/><text x=\"245\" y=\"176\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">arena</text><text x=\"245\" y=\"88\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"18\">silicio</text><line x1=\"210\" y1=\"84\" x2=\"120\" y2=\"84\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"2.5\" marker-end=\"url(#panel-solar-ah)\"/></svg>"
+    },
+    {
+      "id": "c3",
+      "tipo": "pregunta",
+      "pregunta": "¿Qué ocurre cuando la luz del Sol llega a la celda?",
+      "correctaId": "b",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "La celda se calienta y mueve una turbina",
+          "retro": "No: un panel solar no tiene partes mecánicas. La luz entrega su energía a los electrones del material."
+        },
+        {
+          "id": "b",
+          "texto": "Su energía pone en movimiento electrones, y eso es corriente eléctrica",
+          "retro": "¡Correcto! La celda absorbe la energía de la luz y se la traspasa a los electrones, que fluyen como corriente eléctrica."
+        },
+        {
+          "id": "c",
+          "texto": "La luz queda guardada dentro de la celda",
+          "retro": "No: la energía de la luz pasa a los electrones, que fluyen como corriente eléctrica."
+        }
+      ],
+      "fuenteIds": [
+        "doe-celda"
+      ]
+    },
+    {
+      "id": "c4",
+      "tipo": "idea",
+      "titulo": "Luz que suelta electrones",
+      "texto": "La luz está hecha de partículas de energía llamadas fotones. Cuando la celda absorbe suficiente luz, se sueltan electrones del material, y si la celda está conectada a un circuito, la electricidad fluye.",
+      "fuenteIds": [
+        "eia-solar"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Los fotones de la luz sueltan electrones en la celda; al conectarla a un circuito, la electricidad fluye</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"panel-solar-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><line x1=\"56\" y1=\"40\" x2=\"63\" y2=\"40\" class=\"as-svg__ink\" stroke-width=\"2.5\"/><line x1=\"50.1\" y1=\"54.1\" x2=\"55.1\" y2=\"59.1\" class=\"as-svg__ink\" stroke-width=\"2.5\"/><line x1=\"36\" y1=\"60\" x2=\"36\" y2=\"67\" class=\"as-svg__ink\" stroke-width=\"2.5\"/><line x1=\"21.9\" y1=\"54.1\" x2=\"16.9\" y2=\"59.1\" class=\"as-svg__ink\" stroke-width=\"2.5\"/><line x1=\"16\" y1=\"40\" x2=\"9\" y2=\"40\" class=\"as-svg__ink\" stroke-width=\"2.5\"/><line x1=\"21.9\" y1=\"25.9\" x2=\"16.9\" y2=\"20.9\" class=\"as-svg__ink\" stroke-width=\"2.5\"/><line x1=\"36\" y1=\"20\" x2=\"36\" y2=\"13\" class=\"as-svg__ink\" stroke-width=\"2.5\"/><line x1=\"50.1\" y1=\"25.9\" x2=\"55.1\" y2=\"20.9\" class=\"as-svg__ink\" stroke-width=\"2.5\"/><circle cx=\"36\" cy=\"40\" r=\"16\" class=\"as-svg__sun\"/><circle cx=\"36\" cy=\"40\" r=\"16\" class=\"as-svg__ink\"/><circle cx=\"70\" cy=\"48\" r=\"4\" class=\"as-svg__sun\"/><circle cx=\"70\" cy=\"48\" r=\"4\" class=\"as-svg__ink\"/><circle cx=\"86\" cy=\"56\" r=\"4\" class=\"as-svg__sun\"/><circle cx=\"86\" cy=\"56\" r=\"4\" class=\"as-svg__ink\"/><circle cx=\"102\" cy=\"64\" r=\"4\" class=\"as-svg__sun\"/><circle cx=\"102\" cy=\"64\" r=\"4\" class=\"as-svg__ink\"/><text x=\"70\" y=\"100\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">fotones</text><rect x=\"120\" y=\"86\" width=\"90\" height=\"34\" rx=\"3\" class=\"as-svg__cool\"/><rect x=\"120\" y=\"86\" width=\"90\" height=\"34\" rx=\"3\" class=\"as-svg__ink\"/><circle cx=\"136\" cy=\"103\" r=\"6\" class=\"as-svg__soft\"/><circle cx=\"136\" cy=\"103\" r=\"6\" class=\"as-svg__ink\"/><circle cx=\"156\" cy=\"103\" r=\"6\" class=\"as-svg__soft\"/><circle cx=\"156\" cy=\"103\" r=\"6\" class=\"as-svg__ink\"/><circle cx=\"176\" cy=\"103\" r=\"6\" class=\"as-svg__soft\"/><circle cx=\"176\" cy=\"103\" r=\"6\" class=\"as-svg__ink\"/><circle cx=\"196\" cy=\"103\" r=\"6\" class=\"as-svg__soft\"/><circle cx=\"196\" cy=\"103\" r=\"6\" class=\"as-svg__ink\"/><path d=\"M210 103 L270 103 L270 168 L100 168 L100 124 L120 124\" class=\"as-svg__ink\" stroke-width=\"2.5\"/><line x1=\"270\" y1=\"130\" x2=\"270\" y2=\"150\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"2.5\" marker-end=\"url(#panel-solar-ah)\"/><line x1=\"160\" y1=\"168\" x2=\"120\" y2=\"168\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"2.5\" marker-end=\"url(#panel-solar-ah)\"/><text x=\"185\" y=\"152\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">electrones sueltos</text><text x=\"166\" y=\"190\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">circuito: fluye la electricidad</text></svg>"
+    },
+    {
+      "id": "c5",
+      "tipo": "idea",
+      "titulo": "De celda a panel",
+      "texto": "Una sola celda produce apenas 1 o 2 watts. Por eso muchas celdas se conectan dentro de un panel, y varios paneles se agrupan en un arreglo.",
+      "fuenteIds": [
+        "eia-solar"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Una celda produce apenas 1 o 2 watts; varias celdas forman un panel y varios paneles forman un arreglo</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"panel-solar-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><rect x=\"22\" y=\"70\" width=\"24\" height=\"24\" rx=\"2\" class=\"as-svg__cool\"/><rect x=\"22\" y=\"70\" width=\"24\" height=\"24\" rx=\"2\" class=\"as-svg__ink\"/><text x=\"34\" y=\"130\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">celda</text><text x=\"34\" y=\"150\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">1 o 2 W</text><line x1=\"56\" y1=\"82\" x2=\"80\" y2=\"82\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"2.5\" marker-end=\"url(#panel-solar-ah)\"/><rect x=\"89\" y=\"57\" width=\"62\" height=\"48\" rx=\"3\" class=\"as-svg__soft\"/><rect x=\"89\" y=\"57\" width=\"62\" height=\"48\" rx=\"3\" class=\"as-svg__ink\"/><rect x=\"93\" y=\"61\" width=\"12\" height=\"12\" class=\"as-svg__cool\"/><rect x=\"93\" y=\"75\" width=\"12\" height=\"12\" class=\"as-svg__cool\"/><rect x=\"93\" y=\"89\" width=\"12\" height=\"12\" class=\"as-svg__cool\"/><rect x=\"107\" y=\"61\" width=\"12\" height=\"12\" class=\"as-svg__cool\"/><rect x=\"107\" y=\"75\" width=\"12\" height=\"12\" class=\"as-svg__cool\"/><rect x=\"107\" y=\"89\" width=\"12\" height=\"12\" class=\"as-svg__cool\"/><rect x=\"121\" y=\"61\" width=\"12\" height=\"12\" class=\"as-svg__cool\"/><rect x=\"121\" y=\"75\" width=\"12\" height=\"12\" class=\"as-svg__cool\"/><rect x=\"121\" y=\"89\" width=\"12\" height=\"12\" class=\"as-svg__cool\"/><rect x=\"135\" y=\"61\" width=\"12\" height=\"12\" class=\"as-svg__cool\"/><rect x=\"135\" y=\"75\" width=\"12\" height=\"12\" class=\"as-svg__cool\"/><rect x=\"135\" y=\"89\" width=\"12\" height=\"12\" class=\"as-svg__cool\"/><text x=\"122\" y=\"130\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">panel</text><line x1=\"160\" y1=\"82\" x2=\"184\" y2=\"82\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"2.5\" marker-end=\"url(#panel-solar-ah)\"/><rect x=\"193\" y=\"37\" width=\"30\" height=\"30\" rx=\"3\" class=\"as-svg__soft\"/><rect x=\"193\" y=\"37\" width=\"30\" height=\"30\" rx=\"3\" class=\"as-svg__ink\"/><rect x=\"197\" y=\"41\" width=\"10\" height=\"10\" class=\"as-svg__cool\"/><rect x=\"197\" y=\"53\" width=\"10\" height=\"10\" class=\"as-svg__cool\"/><rect x=\"209\" y=\"41\" width=\"10\" height=\"10\" class=\"as-svg__cool\"/><rect x=\"209\" y=\"53\" width=\"10\" height=\"10\" class=\"as-svg__cool\"/><rect x=\"233\" y=\"37\" width=\"30\" height=\"30\" rx=\"3\" class=\"as-svg__soft\"/><rect x=\"233\" y=\"37\" width=\"30\" height=\"30\" rx=\"3\" class=\"as-svg__ink\"/><rect x=\"237\" y=\"41\" width=\"10\" height=\"10\" class=\"as-svg__cool\"/><rect x=\"237\" y=\"53\" width=\"10\" height=\"10\" class=\"as-svg__cool\"/><rect x=\"249\" y=\"41\" width=\"10\" height=\"10\" class=\"as-svg__cool\"/><rect x=\"249\" y=\"53\" width=\"10\" height=\"10\" class=\"as-svg__cool\"/><rect x=\"273\" y=\"37\" width=\"30\" height=\"30\" rx=\"3\" class=\"as-svg__soft\"/><rect x=\"273\" y=\"37\" width=\"30\" height=\"30\" rx=\"3\" class=\"as-svg__ink\"/><rect x=\"277\" y=\"41\" width=\"10\" height=\"10\" class=\"as-svg__cool\"/><rect x=\"277\" y=\"53\" width=\"10\" height=\"10\" class=\"as-svg__cool\"/><rect x=\"289\" y=\"41\" width=\"10\" height=\"10\" class=\"as-svg__cool\"/><rect x=\"289\" y=\"53\" width=\"10\" height=\"10\" class=\"as-svg__cool\"/><rect x=\"193\" y=\"79\" width=\"30\" height=\"30\" rx=\"3\" class=\"as-svg__soft\"/><rect x=\"193\" y=\"79\" width=\"30\" height=\"30\" rx=\"3\" class=\"as-svg__ink\"/><rect x=\"197\" y=\"83\" width=\"10\" height=\"10\" class=\"as-svg__cool\"/><rect x=\"197\" y=\"95\" width=\"10\" height=\"10\" class=\"as-svg__cool\"/><rect x=\"209\" y=\"83\" width=\"10\" height=\"10\" class=\"as-svg__cool\"/><rect x=\"209\" y=\"95\" width=\"10\" height=\"10\" class=\"as-svg__cool\"/><rect x=\"233\" y=\"79\" width=\"30\" height=\"30\" rx=\"3\" class=\"as-svg__soft\"/><rect x=\"233\" y=\"79\" width=\"30\" height=\"30\" rx=\"3\" class=\"as-svg__ink\"/><rect x=\"237\" y=\"83\" width=\"10\" height=\"10\" class=\"as-svg__cool\"/><rect x=\"237\" y=\"95\" width=\"10\" height=\"10\" class=\"as-svg__cool\"/><rect x=\"249\" y=\"83\" width=\"10\" height=\"10\" class=\"as-svg__cool\"/><rect x=\"249\" y=\"95\" width=\"10\" height=\"10\" class=\"as-svg__cool\"/><rect x=\"273\" y=\"79\" width=\"30\" height=\"30\" rx=\"3\" class=\"as-svg__soft\"/><rect x=\"273\" y=\"79\" width=\"30\" height=\"30\" rx=\"3\" class=\"as-svg__ink\"/><rect x=\"277\" y=\"83\" width=\"10\" height=\"10\" class=\"as-svg__cool\"/><rect x=\"277\" y=\"95\" width=\"10\" height=\"10\" class=\"as-svg__cool\"/><rect x=\"289\" y=\"83\" width=\"10\" height=\"10\" class=\"as-svg__cool\"/><rect x=\"289\" y=\"95\" width=\"10\" height=\"10\" class=\"as-svg__cool\"/><text x=\"256\" y=\"130\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">arreglo</text></svg>"
+    },
+    {
+      "id": "c6",
+      "tipo": "pregunta",
+      "pregunta": "Las celdas solares entregan corriente continua. ¿Qué aparato la transforma en corriente alterna?",
+      "correctaId": "a",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Un inversor",
+          "retro": "¡Así es! Los inversores convierten la corriente continua de los paneles en corriente alterna."
+        },
+        {
+          "id": "b",
+          "texto": "Un termostato",
+          "retro": "No: el termostato controla la temperatura. El que cambia la corriente es el inversor."
+        },
+        {
+          "id": "c",
+          "texto": "Una batería",
+          "retro": "No: una batería puede guardar energía para cuando no hay sol, pero el que transforma la corriente es el inversor."
+        }
+      ],
+      "fuenteIds": [
+        "eia-solar",
+        "doe-pv101"
+      ]
+    },
+    {
+      "id": "c7",
+      "tipo": "revelar",
+      "titulo": "¿Cuánta luz aprovecha?",
+      "texto": "A mediados de los años 80, los paneles comerciales convertían en promedio menos del 10 % de la luz en electricidad. ¿Y hoy?",
+      "revelado": "Los mejores módulos actuales se acercan al 25 %. Al aire libre, el calor, el polvo y la sombra pueden reducir ese rendimiento.",
+      "fuenteIds": [
+        "eia-solar",
+        "doe-pv101"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>A mediados de los años 80 los paneles convertían en promedio menos del 10 % de la luz; hoy los mejores se acercan al 25 %. El calor, el polvo y la sombra lo reducen</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><text x=\"20\" y=\"34\" text-anchor=\"start\" class=\"as-svg__label\" font-size=\"16\">luz convertida en electricidad</text><rect x=\"20\" y=\"48\" width=\"280\" height=\"28\" rx=\"4\" class=\"as-svg__soft\"/><rect x=\"20\" y=\"48\" width=\"280\" height=\"28\" rx=\"4\" class=\"as-svg__ink\"/><rect x=\"20\" y=\"48\" width=\"26\" height=\"28\" rx=\"4\" class=\"as-svg__fill\"/><text x=\"56\" y=\"68\" text-anchor=\"start\" class=\"as-svg__label\" font-size=\"15\">años 80: menos de 10 %</text><rect x=\"20\" y=\"92\" width=\"280\" height=\"28\" rx=\"4\" class=\"as-svg__soft\"/><rect x=\"20\" y=\"92\" width=\"280\" height=\"28\" rx=\"4\" class=\"as-svg__ink\"/><rect x=\"20\" y=\"92\" width=\"70\" height=\"28\" rx=\"4\" class=\"as-svg__fill\"/><text x=\"100\" y=\"112\" text-anchor=\"start\" class=\"as-svg__label\" font-size=\"15\">hoy: cerca de 25 %</text><text x=\"160\" y=\"160\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">lo reducen al aire libre:</text><text x=\"160\" y=\"182\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">calor, polvo y sombra</text></svg>"
+    },
+    {
+      "id": "c8",
+      "tipo": "dato",
+      "texto": "La primera celda solar práctica la crearon en 1954 investigadores de la compañía telefónica Bell. Desde fines de los años 50, las celdas solares dieron energía a satélites espaciales de Estados Unidos.",
+      "fuenteIds": [
+        "eia-solar"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Línea de tiempo: en 1954 se crea la primera celda solar práctica y desde fines de los años 50 las celdas dan energía a satélites</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><line x1=\"30\" y1=\"120\" x2=\"290\" y2=\"120\" class=\"as-svg__ink\" stroke-width=\"3\"/><circle cx=\"80\" cy=\"120\" r=\"9\" class=\"as-svg__fill\"/><circle cx=\"80\" cy=\"120\" r=\"9\" class=\"as-svg__ink\"/><circle cx=\"240\" cy=\"120\" r=\"9\" class=\"as-svg__fill\"/><circle cx=\"240\" cy=\"120\" r=\"9\" class=\"as-svg__ink\"/><text x=\"80\" y=\"96\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"18\">1954</text><text x=\"80\" y=\"150\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">primera celda</text><text x=\"80\" y=\"170\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">práctica</text><g transform=\"translate(240,60) scale(1.2)\"><rect x=\"-9\" y=\"-9\" width=\"18\" height=\"18\" rx=\"3\" class=\"as-svg__fill\"/><rect x=\"-9\" y=\"-9\" width=\"18\" height=\"18\" rx=\"3\" class=\"as-svg__ink\"/><rect x=\"-35\" y=\"-6\" width=\"22\" height=\"12\" class=\"as-svg__warm\"/><rect x=\"-35\" y=\"-6\" width=\"22\" height=\"12\" class=\"as-svg__ink\"/><rect x=\"13\" y=\"-6\" width=\"22\" height=\"12\" class=\"as-svg__warm\"/><rect x=\"13\" y=\"-6\" width=\"22\" height=\"12\" class=\"as-svg__ink\"/><line x1=\"-13\" y1=\"0\" x2=\"-9\" y2=\"0\" class=\"as-svg__ink\"/><line x1=\"9\" y1=\"0\" x2=\"13\" y2=\"0\" class=\"as-svg__ink\"/></g><text x=\"240\" y=\"150\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">fines de los 50:</text><text x=\"240\" y=\"170\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">satélites</text></svg>"
+    }
+  ],
+  "resumen": {
+    "titulo": "El panel solar",
+    "puntos": [
+      "Un panel solar convierte la luz del Sol directamente en electricidad, sin partes mecánicas.",
+      "Sus celdas son de un semiconductor, casi siempre silicio; la luz suelta electrones que forman una corriente.",
+      "Las celdas se agrupan en paneles, y un inversor transforma su corriente continua en alterna."
+    ]
+  },
+  "fuentes": [
+    {
+      "id": "eia-solar",
+      "entidad": "U.S. Energy Information Administration (EIA)",
+      "titulo": "Photovoltaics and electricity",
+      "url": "https://www.eia.gov/energyexplained/solar/photovoltaics-and-electricity.php",
+      "ubicacion": "Texto completo",
+      "afirmaciones": [
+        "Una celda fotovoltaica es un dispositivo no mecánico que convierte la luz solar directamente en electricidad",
+        "La luz solar está compuesta de fotones, partículas de energía solar",
+        "Cuando el semiconductor absorbe suficiente luz, se desprenden electrones de los átomos del material; al conectarlo a una carga externa, la electricidad fluye por el circuito",
+        "Una celda solo puede producir 1 o 2 watts; las celdas se conectan en un panel y los paneles se agrupan en un arreglo",
+        "Las celdas generan corriente continua; los inversores la convierten en corriente alterna",
+        "La eficiencia de los paneles comerciales promediaba menos de 10 % a mediados de los años 80 y hoy se acerca a 25 % en los módulos más avanzados",
+        "La primera celda fotovoltaica práctica fue desarrollada en 1954 por investigadores de Bell Telephone; desde fines de los años 50 se usaron en satélites de EE. UU.",
+        "Los sistemas pueden cargar una batería para dar electricidad cuando no hay sol"
+      ],
+      "respalda": [
+        "c1",
+        "c4",
+        "c5",
+        "c6",
+        "c7",
+        "c8"
+      ],
+      "consultadaEl": "2026-12-30"
+    },
+    {
+      "id": "doe-celda",
+      "entidad": "U.S. Department of Energy, Solar Energy Technologies Office",
+      "titulo": "Solar Photovoltaic Cell Basics",
+      "url": "https://www.energy.gov/eere/solar/solar-photovoltaic-cell-basics",
+      "ubicacion": "Texto completo",
+      "afirmaciones": [
+        "La celda fotovoltaica está compuesta de material semiconductor; el silicio es por lejos el más común",
+        "La celda absorbe la energía de la luz y la transfiere a los electrones, que fluyen por el material como corriente eléctrica"
+      ],
+      "respalda": [
+        "c2",
+        "c3"
+      ],
+      "consultadaEl": "2026-12-30"
+    },
+    {
+      "id": "doe-pv101",
+      "entidad": "U.S. Department of Energy, Solar Energy Technologies Office",
+      "titulo": "PV Cells 101: A Primer on the Solar Photovoltaic Cell",
+      "url": "https://www.energy.gov/eere/solar/articles/pv-cells-101-primer-solar-photovoltaic-cell",
+      "ubicacion": "Texto completo (03-12-2019)",
+      "afirmaciones": [
+        "El principal semiconductor de las celdas solares es el silicio, un elemento abundante que se encuentra en la arena",
+        "El inversor convierte la corriente continua en corriente alterna",
+        "En exteriores, el calor, la suciedad y la sombra pueden reducir la eficiencia de conversión"
+      ],
+      "respalda": [
+        "c2",
+        "c6",
+        "c7"
+      ],
+      "consultadaEl": "2026-12-30"
+    }
+  ],
+  "controlEditorial": {
+    "estado": "borrador",
+    "revisadoPor": null,
+    "fechaRevision": null
+  }
+}

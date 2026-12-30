@@ -77,13 +77,13 @@ Una lección por día. Al publicar un tema, márcalo como [x] y anota id y fecha
 - [x] 03-01 ¿Qué fue la Primera Junta Nacional de Gobierno de 1810? — primera-junta r1 (lote 12)
 - [x] 04-01 ¿Por qué se forma el rocío en las mañanas? — rocio-manana r1 (lote 12)
 - [x] 05-01 ¿Qué son El Niño y La Niña? — nino-nina r1 (lote 12)
-- [ ] ¿Por qué brillan las luciérnagas?
-- [ ] ¿Cómo funciona un panel solar?
-- [ ] ¿Por qué el aceite y el agua no se mezclan?
-- [ ] ¿Qué mide el PIB?
-- [ ] ¿Qué distingue la pintura de Roberto Matta?
-- [ ] ¿Por qué hay mareas?
-- [ ] ¿Por qué bostezamos?
+- [x] 06-01 ¿Por qué brillan las luciérnagas? — luciernagas-brillan r1 (lote 13)
+- [x] 07-01 ¿Cómo funciona un panel solar? — panel-solar r1 (lote 13)
+- [x] 08-01 ¿Por qué el aceite y el agua no se mezclan? — aceite-agua r1 (lote 13)
+- [x] 09-01 ¿Qué mide el PIB? — pib-mide r1 (lote 13)
+- [x] 10-01 ¿Qué distingue la pintura de Roberto Matta? — roberto-matta r1 (lote 13)
+- [x] 11-01 ¿Por qué hay mareas? — mareas r1 (lote 13)
+- [x] 12-01 ¿Por qué bostezamos? — bostezo r1 (lote 13)
 - [ ] ¿Cómo funciona una olla a presión?
 - [ ] ¿Cómo se hace el papel?
 - [ ] ¿Qué fue el salitre y por qué fue tan importante para Chile?
@@ -91,6 +91,14 @@ Una lección por día. Al publicar un tema, márcalo como [x] y anota id y fecha
 - [ ] ¿Qué es una cuenta de ahorro y en qué se diferencia de una inversión?
 - [ ] ¿Cómo respiran los peces bajo el agua?
 - [ ] ¿Por qué los años bisiestos tienen un día más?
+- [ ] ¿Cómo funciona un ascensor?
+- [ ] ¿Por qué se arrugan los dedos en el agua?
+- [ ] ¿Por qué la Antártica es tan fría?
+- [ ] ¿Qué son los moai de Rapa Nui?
+- [ ] ¿Para qué sirve un censo de población?
+- [ ] ¿Qué es un agujero negro?
+- [ ] ¿Qué distingue la poesía de Vicente Huidobro?
+- [ ] ¿Por qué el café nos quita el sueño?
 
 Cuando queden menos de 14 temas pendientes, la producción agrega nuevos temas cotidianos de cualquier disciplina, sin repetir los ya publicados, y los anota aquí.
 
@@ -107,3 +115,5 @@ Ampliado el 02-12-2026 (lote 9): se agregaron ocho temas nuevos porque quedaban 
 Ampliado el 09-12-2026 (lote 10): se agregaron ocho temas nuevos porque quedaban menos de 14 pendientes.
 
 Ampliado el 16-12-2026 (lote 11): se agregaron ocho temas nuevos porque quedaban menos de 14 pendientes.
+
+Ampliado el 30-12-2026 (lote 13): se agregaron ocho temas nuevos porque quedaban menos de 14 pendientes.

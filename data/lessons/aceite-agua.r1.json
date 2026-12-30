@@ -1,0 +1,220 @@
+{
+  "schemaVersion": "2.0",
+  "id": "aceite-agua",
+  "revision": 1,
+  "idioma": "es-CL",
+  "disciplina": "Química",
+  "familia": "quimica",
+  "titulo": "¿Por qué el aceite y el agua no se mezclan?",
+  "subtitulo": "Moléculas con y sin polos.",
+  "minutosEstimados": 5,
+  "tarjetas": [
+    {
+      "id": "c1",
+      "tipo": "portada",
+      "titulo": "¿Por qué el aceite y el agua no se mezclan?",
+      "texto": "Si echas aceite en un vaso con agua, el aceite queda en una capa aparte, sobre el agua. ¿Por qué no se mezclan?",
+      "fuenteIds": [
+        "sciam-aceite"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Un vaso con agua y aceite: el aceite queda en una capa aparte, sobre el agua</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"aceite-agua-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><path d=\"M61 44 L68 164 L142 164 L149 44 Z\" class=\"as-svg__cool\"/><path d=\"M61 44 L62.5 80 L147.5 80 L149 44 Z\" class=\"as-svg__sun\"/><line x1=\"62.5\" y1=\"80\" x2=\"147.5\" y2=\"80\" class=\"as-svg__ink\" stroke-width=\"2\"/><path d=\"M60 34 L68 164 L142 164 L150 34\" class=\"as-svg__surface\"/><path d=\"M60 34 L68 164 L142 164 L150 34\" class=\"as-svg__ink\"/><text x=\"186\" y=\"67\" text-anchor=\"start\" class=\"as-svg__label\" font-size=\"16\">capa de aceite</text><line x1=\"180\" y1=\"62\" x2=\"154\" y2=\"62\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"2\" marker-end=\"url(#aceite-agua-ah)\"/><text x=\"186\" y=\"131\" text-anchor=\"start\" class=\"as-svg__label\" font-size=\"16\">agua</text><line x1=\"180\" y1=\"126\" x2=\"154\" y2=\"126\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"2\" marker-end=\"url(#aceite-agua-ah)\"/><text x=\"160\" y=\"188\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">no se mezclan</text></svg>"
+    },
+    {
+      "id": "c2",
+      "tipo": "idea",
+      "titulo": "El agua tiene dos lados",
+      "texto": "La molécula de agua es polar: el lado del oxígeno tiene carga negativa y el lado de los hidrógenos, carga positiva.",
+      "fuenteIds": [
+        "usgs-solvente",
+        "yale-agua"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>La molécula de agua es polar: el lado del oxígeno tiene carga negativa y el lado de los hidrógenos, carga positiva</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"aceite-agua-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><circle cx=\"123.6\" cy=\"113.2\" r=\"20.8\" class=\"as-svg__soft\"/><circle cx=\"123.6\" cy=\"113.2\" r=\"20.8\" class=\"as-svg__ink\"/><circle cx=\"196.4\" cy=\"113.2\" r=\"20.8\" class=\"as-svg__soft\"/><circle cx=\"196.4\" cy=\"113.2\" r=\"20.8\" class=\"as-svg__ink\"/><circle cx=\"160\" cy=\"82\" r=\"33.8\" class=\"as-svg__cool\"/><circle cx=\"160\" cy=\"82\" r=\"33.8\" class=\"as-svg__ink\"/><text x=\"160\" y=\"87\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">−</text><text x=\"123.6\" y=\"126.2\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">+</text><text x=\"196.4\" y=\"126.2\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">+</text><text x=\"160\" y=\"30\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">oxígeno: carga negativa</text><text x=\"60\" y=\"172\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">hidrógeno:</text><text x=\"60\" y=\"190\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">carga positiva</text><text x=\"260\" y=\"172\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">hidrógeno:</text><text x=\"260\" y=\"190\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">carga positiva</text></svg>"
+    },
+    {
+      "id": "c3",
+      "tipo": "pregunta",
+      "pregunta": "¿Qué hacen las moléculas de agua entre sí?",
+      "correctaId": "c",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Se repelen y se alejan",
+          "retro": "No: gracias a su polaridad, se atraen entre sí."
+        },
+        {
+          "id": "b",
+          "texto": "No tienen ninguna relación",
+          "retro": "No: se atraen y forman enlaces llamados puentes de hidrógeno."
+        },
+        {
+          "id": "c",
+          "texto": "Se atraen y forman enlaces llamados puentes de hidrógeno",
+          "retro": "¡Correcto! Su polaridad les permite formar puentes de hidrógeno entre ellas."
+        }
+      ],
+      "fuenteIds": [
+        "yale-agua",
+        "sciam-aceite"
+      ]
+    },
+    {
+      "id": "c4",
+      "tipo": "idea",
+      "titulo": "El aceite no tiene polos",
+      "texto": "Las moléculas del aceite no son polares, así que no son atraídas por las del agua. Por eso se dice que el aceite es hidrófobo: que \"le teme al agua\".",
+      "fuenteIds": [
+        "sciam-aceite",
+        "libretexts-aceite"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Las moléculas de aceite no son polares y no son atraídas por las moléculas de agua: el aceite es hidrófobo</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><path d=\"M24 70 L38 80 L52 70 L66 80 L80 70 L94 80 L108 70 L122 80 L136 70\" class=\"as-svg__ink\" stroke-width=\"3\"/><path d=\"M24 104 L38 114 L52 104 L66 114 L80 104 L94 114 L108 104 L122 114 L136 104\" class=\"as-svg__ink\" stroke-width=\"3\"/><text x=\"80\" y=\"140\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">aceite: sin polos</text><circle cx=\"216\" cy=\"72\" r=\"8\" class=\"as-svg__soft\"/><circle cx=\"216\" cy=\"72\" r=\"8\" class=\"as-svg__ink\"/><circle cx=\"244\" cy=\"72\" r=\"8\" class=\"as-svg__soft\"/><circle cx=\"244\" cy=\"72\" r=\"8\" class=\"as-svg__ink\"/><circle cx=\"230\" cy=\"60\" r=\"13\" class=\"as-svg__cool\"/><circle cx=\"230\" cy=\"60\" r=\"13\" class=\"as-svg__ink\"/><circle cx=\"256\" cy=\"104\" r=\"8\" class=\"as-svg__soft\"/><circle cx=\"256\" cy=\"104\" r=\"8\" class=\"as-svg__ink\"/><circle cx=\"284\" cy=\"104\" r=\"8\" class=\"as-svg__soft\"/><circle cx=\"284\" cy=\"104\" r=\"8\" class=\"as-svg__ink\"/><circle cx=\"270\" cy=\"92\" r=\"13\" class=\"as-svg__cool\"/><circle cx=\"270\" cy=\"92\" r=\"13\" class=\"as-svg__ink\"/><circle cx=\"208\" cy=\"124\" r=\"8\" class=\"as-svg__soft\"/><circle cx=\"208\" cy=\"124\" r=\"8\" class=\"as-svg__ink\"/><circle cx=\"236\" cy=\"124\" r=\"8\" class=\"as-svg__soft\"/><circle cx=\"236\" cy=\"124\" r=\"8\" class=\"as-svg__ink\"/><circle cx=\"222\" cy=\"112\" r=\"13\" class=\"as-svg__cool\"/><circle cx=\"222\" cy=\"112\" r=\"13\" class=\"as-svg__ink\"/><text x=\"244\" y=\"150\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">agua</text><line x1=\"160\" y1=\"78\" x2=\"180\" y2=\"98\" class=\"as-svg__ink\" stroke-width=\"3\"/><line x1=\"160\" y1=\"98\" x2=\"180\" y2=\"78\" class=\"as-svg__ink\" stroke-width=\"3\"/><text x=\"160\" y=\"186\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">\"le teme al agua\": hidrófobo</text></svg>"
+    },
+    {
+      "id": "c5",
+      "tipo": "idea",
+      "titulo": "Lo semejante disuelve a lo semejante",
+      "texto": "En química se dice que \"lo semejante disuelve a lo semejante\": lo polar se mezcla con lo polar. La sal y el azúcar, en cambio, sí se disuelven en agua gracias a su polaridad.",
+      "fuenteIds": [
+        "libretexts-aceite",
+        "sciam-aceite",
+        "yale-agua"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Lo semejante disuelve a lo semejante: la sal y el azúcar se disuelven en agua gracias a su polaridad</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><text x=\"160\" y=\"30\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">lo polar con lo polar</text><path d=\"M50 58 L56 150 L114 150 L120 58 Z\" class=\"as-svg__cool\"/><path d=\"M50 50 L58 150 L112 150 L120 50\" class=\"as-svg__surface\"/><path d=\"M50 50 L58 150 L112 150 L120 50\" class=\"as-svg__ink\"/><path d=\"M73 100 L81 108.4 L97 91.6\" class=\"as-svg__ink\" stroke-width=\"3\"/><text x=\"85\" y=\"176\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">sal</text><path d=\"M200 58 L206 150 L264 150 L270 58 Z\" class=\"as-svg__cool\"/><path d=\"M200 50 L208 150 L262 150 L270 50\" class=\"as-svg__surface\"/><path d=\"M200 50 L208 150 L262 150 L270 50\" class=\"as-svg__ink\"/><path d=\"M223 100 L231 108.4 L247 91.6\" class=\"as-svg__ink\" stroke-width=\"3\"/><text x=\"235\" y=\"176\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">azúcar</text><text x=\"160\" y=\"196\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">se disuelven en agua</text></svg>"
+    },
+    {
+      "id": "c6",
+      "tipo": "pregunta",
+      "pregunta": "Si agitas fuerte una botella con agua y aceite, ¿qué pasa?",
+      "correctaId": "b",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Se mezclan para siempre",
+          "retro": "No: el aceite se rompe en gotitas, pero no se mezcla con el agua."
+        },
+        {
+          "id": "b",
+          "texto": "El aceite se rompe en gotitas, pero al poco rato vuelve a separarse",
+          "retro": "¡Así es! Las gotitas no se mezclan con el agua y, al dejar reposar la botella, se separan otra vez."
+        },
+        {
+          "id": "c",
+          "texto": "El aceite desaparece",
+          "retro": "No: solo se rompe en gotitas, que después vuelven a separarse del agua."
+        }
+      ],
+      "fuenteIds": [
+        "sciam-aceite"
+      ]
+    },
+    {
+      "id": "c7",
+      "tipo": "revelar",
+      "titulo": "¿Por qué arriba?",
+      "texto": "El aceite no solo se separa del agua: siempre termina sobre ella. ¿Por qué arriba y no abajo?",
+      "revelado": "Porque el aceite es menos denso que el agua. Por eso flota y forma una capa en la superficie.",
+      "fuenteIds": [
+        "sciam-aceite"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>El aceite es menos denso que el agua, por eso flota y forma una capa en la superficie</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"aceite-agua-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><path d=\"M41 44 L48 164 L122 164 L129 44 Z\" class=\"as-svg__cool\"/><path d=\"M41 44 L42.5 80 L127.5 80 L129 44 Z\" class=\"as-svg__sun\"/><line x1=\"42.5\" y1=\"80\" x2=\"127.5\" y2=\"80\" class=\"as-svg__ink\" stroke-width=\"2\"/><path d=\"M40 34 L48 164 L122 164 L130 34\" class=\"as-svg__surface\"/><path d=\"M40 34 L48 164 L122 164 L130 34\" class=\"as-svg__ink\"/><line x1=\"175\" y1=\"110\" x2=\"175\" y2=\"52\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"3\" marker-end=\"url(#aceite-agua-ah)\"/><text x=\"245\" y=\"60\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">menos denso:</text><text x=\"245\" y=\"80\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">flota</text><text x=\"245\" y=\"130\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">el agua,</text><text x=\"245\" y=\"150\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">más densa, abajo</text></svg>"
+    },
+    {
+      "id": "c8",
+      "tipo": "dato",
+      "texto": "El detergente de lavaloza tiene moléculas con una parte polar y otra no polar. Por eso actúa como un puente entre el aceite y el agua.",
+      "fuenteIds": [
+        "sciam-aceite"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Una molécula de detergente tiene una parte polar en el agua y una parte no polar en el aceite: hace de puente</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><rect x=\"10\" y=\"100\" width=\"300\" height=\"90\" rx=\"12\" class=\"as-svg__cool\"/><ellipse cx=\"115\" cy=\"54\" rx=\"95\" ry=\"34\" class=\"as-svg__sun\"/><ellipse cx=\"115\" cy=\"54\" rx=\"95\" ry=\"34\" class=\"as-svg__ink\"/><path d=\"M110 46 L120 54 L130 46 L140 54 L150 46 L160 54\" class=\"as-svg__ink\" stroke-width=\"3\"/><line x1=\"160\" y1=\"54\" x2=\"160\" y2=\"112\" class=\"as-svg__ink\" stroke-width=\"3\"/><circle cx=\"160\" cy=\"122\" r=\"12\" class=\"as-svg__fill\"/><circle cx=\"160\" cy=\"122\" r=\"12\" class=\"as-svg__ink\"/><text x=\"60\" y=\"60\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">aceite</text><text x=\"60\" y=\"160\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">agua</text><text x=\"258\" y=\"136\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">parte polar</text><text x=\"264\" y=\"50\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">parte no polar</text><text x=\"258\" y=\"172\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">un puente</text></svg>"
+    }
+  ],
+  "resumen": {
+    "titulo": "El aceite y el agua",
+    "puntos": [
+      "El agua es polar: sus moléculas tienen un lado negativo y otro positivo, y se atraen entre sí.",
+      "El aceite no es polar, así que no se mezcla con el agua; como es menos denso, flota.",
+      "Un detergente hace de puente entre ambos porque tiene una parte polar y otra no polar."
+    ]
+  },
+  "fuentes": [
+    {
+      "id": "usgs-solvente",
+      "entidad": "U.S. Geological Survey (USGS), Water Science School",
+      "titulo": "Water, the Universal Solvent",
+      "url": "https://www.usgs.gov/water-science-school/science/water-universal-solvent",
+      "ubicacion": "Texto completo",
+      "afirmaciones": [
+        "Un lado de la molécula de agua (hidrógeno) tiene carga eléctrica positiva y el otro (oxígeno), carga negativa",
+        "Se llama al agua 'solvente universal' porque disuelve más sustancias que cualquier otro líquido"
+      ],
+      "respalda": [
+        "c2"
+      ],
+      "consultadaEl": "2026-12-30"
+    },
+    {
+      "id": "yale-agua",
+      "entidad": "Yale University, Water Knowledge For All",
+      "titulo": "Water as a Molecule",
+      "url": "https://watermanagement.yale.edu/topics/water-science/water-as-a-molecule",
+      "ubicacion": "Texto completo",
+      "afirmaciones": [
+        "El agua es una molécula polar: el oxígeno adquiere una carga parcial negativa y los hidrógenos quedan con carga positiva",
+        "Esto produce una atracción entre moléculas llamada puente de hidrógeno",
+        "Las moléculas no polares se disuelven mal en agua y se llaman hidrófobas; entre ellas, los aceites vegetales",
+        "El azúcar se disuelve fácilmente porque es una molécula polar ('lo semejante disuelve a lo semejante')"
+      ],
+      "respalda": [
+        "c2",
+        "c3",
+        "c5"
+      ],
+      "consultadaEl": "2026-12-30"
+    },
+    {
+      "id": "libretexts-aceite",
+      "entidad": "LibreTexts Chemistry (University of North Texas, CHEM 1410)",
+      "titulo": "Oil and Water",
+      "url": "https://chem.libretexts.org/Courses/University_of_North_Texas/UNT%3A_CHEM_1410_-_General_Chemistry_for_Science_Majors_I/Text/10%3A_Solids_Liquids_and_Solutions/10.17%3A_Miscibility/Oil_and_Water",
+      "ubicacion": "Texto completo",
+      "afirmaciones": [
+        "En química se aprende que lo semejante disuelve a lo semejante: los solventes polares disuelven solutos polares",
+        "En el aceite ningún enlace es polar; como el aceite no es polar y el agua sí, no se mezclan"
+      ],
+      "respalda": [
+        "c4",
+        "c5"
+      ],
+      "consultadaEl": "2026-12-30"
+    },
+    {
+      "id": "sciam-aceite",
+      "entidad": "Scientific American / Science Buddies",
+      "titulo": "Mix It Up with Oil and Water",
+      "url": "https://www.scientificamerican.com/article/mix-it-up-with-oil-and-water/",
+      "ubicacion": "Texto completo",
+      "afirmaciones": [
+        "La polaridad permite a las moléculas de agua formar fuertes puentes de hidrógeno entre sí",
+        "Los aceites no son polares y no son atraídos por la polaridad del agua; son hidrófobos, 'temen al agua'",
+        "Como el aceite es menos denso que el agua, siempre flota sobre ella y forma una capa en la superficie",
+        "Al agitar la botella el aceite se rompe en gotitas que no se mezclan con el agua y que empiezan a separarse de nuevo casi de inmediato",
+        "Las sales y los azúcares se disuelven en agua gracias a su polaridad",
+        "El detergente es en parte polar y en parte no polar, y actúa como puente entre las moléculas de aceite y de agua"
+      ],
+      "respalda": [
+        "c1",
+        "c3",
+        "c4",
+        "c5",
+        "c6",
+        "c7",
+        "c8"
+      ],
+      "consultadaEl": "2026-12-30"
+    }
+  ],
+  "controlEditorial": {
+    "estado": "borrador",
+    "revisadoPor": null,
+    "fechaRevision": null
+  }
+}

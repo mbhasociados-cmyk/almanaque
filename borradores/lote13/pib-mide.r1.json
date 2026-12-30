@@ -1,0 +1,196 @@
+{
+  "schemaVersion": "2.0",
+  "id": "pib-mide",
+  "revision": 1,
+  "idioma": "es-CL",
+  "disciplina": "Economía",
+  "familia": "economia",
+  "titulo": "¿Qué mide el PIB?",
+  "subtitulo": "La producción de un país, sin contar dos veces.",
+  "minutosEstimados": 5,
+  "tarjetas": [
+    {
+      "id": "c1",
+      "tipo": "portada",
+      "titulo": "¿Qué mide el PIB?",
+      "texto": "El PIB es una de las cifras que más se mencionan cuando se habla de la economía. ¿Qué mide exactamente?",
+      "fuenteIds": [
+        "bcch-conceptos"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>La sigla PIB junto a una lupa y la pregunta de qué mide</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><rect x=\"70\" y=\"50\" width=\"120\" height=\"70\" rx=\"10\" class=\"as-svg__fill\"/><rect x=\"70\" y=\"50\" width=\"120\" height=\"70\" rx=\"10\" class=\"as-svg__ink\"/><text x=\"130\" y=\"96\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"18\">PIB</text><circle cx=\"236\" cy=\"84\" r=\"26\" class=\"as-svg__soft\"/><circle cx=\"236\" cy=\"84\" r=\"26\" class=\"as-svg__ink\"/><line x1=\"254\" y1=\"104\" x2=\"280\" y2=\"132\" class=\"as-svg__ink\" stroke-width=\"6\"/><text x=\"236\" y=\"90\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"18\">?</text><text x=\"160\" y=\"168\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">¿qué mide exactamente?</text></svg>"
+    },
+    {
+      "id": "c2",
+      "tipo": "idea",
+      "titulo": "La producción de un país",
+      "texto": "El Producto Interno Bruto, o PIB, resume el valor total de lo que produce una economía en un período, por ejemplo, un trimestre o un año.",
+      "fuenteIds": [
+        "bcch-conceptos",
+        "bcch-produccion"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>El PIB resume en un solo valor lo que produce una economía en un período, como un trimestre o un año</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"pib-mide-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><rect x=\"20\" y=\"120\" width=\"28\" height=\"40\" rx=\"3\" class=\"as-svg__warm\"/><rect x=\"20\" y=\"120\" width=\"28\" height=\"40\" rx=\"3\" class=\"as-svg__ink\"/><rect x=\"54\" y=\"102\" width=\"28\" height=\"58\" rx=\"3\" class=\"as-svg__warm\"/><rect x=\"54\" y=\"102\" width=\"28\" height=\"58\" rx=\"3\" class=\"as-svg__ink\"/><rect x=\"88\" y=\"84\" width=\"28\" height=\"76\" rx=\"3\" class=\"as-svg__warm\"/><rect x=\"88\" y=\"84\" width=\"28\" height=\"76\" rx=\"3\" class=\"as-svg__ink\"/><rect x=\"122\" y=\"120\" width=\"28\" height=\"40\" rx=\"3\" class=\"as-svg__warm\"/><rect x=\"122\" y=\"120\" width=\"28\" height=\"40\" rx=\"3\" class=\"as-svg__ink\"/><rect x=\"156\" y=\"102\" width=\"28\" height=\"58\" rx=\"3\" class=\"as-svg__warm\"/><rect x=\"156\" y=\"102\" width=\"28\" height=\"58\" rx=\"3\" class=\"as-svg__ink\"/><text x=\"100\" y=\"186\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">lo producido</text><line x1=\"196\" y1=\"120\" x2=\"222\" y2=\"120\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"2.5\" marker-end=\"url(#pib-mide-ah)\"/><rect x=\"232\" y=\"60\" width=\"70\" height=\"100\" rx=\"6\" class=\"as-svg__fill\"/><rect x=\"232\" y=\"60\" width=\"70\" height=\"100\" rx=\"6\" class=\"as-svg__ink\"/><text x=\"267\" y=\"115\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"18\">PIB</text><text x=\"160\" y=\"34\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">en un trimestre o un año</text></svg>"
+    },
+    {
+      "id": "c3",
+      "tipo": "pregunta",
+      "pregunta": "¿Quiénes generan la producción que resume el PIB?",
+      "correctaId": "c",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Solo las grandes empresas",
+          "retro": "No: también cuentan los hogares y el gobierno."
+        },
+        {
+          "id": "b",
+          "texto": "Solo el gobierno",
+          "retro": "No: también cuentan las empresas y los hogares."
+        },
+        {
+          "id": "c",
+          "texto": "Las empresas, los hogares y el gobierno que residen en el país",
+          "retro": "¡Correcto! El PIB resume la producción de los agentes que residen en el territorio nacional."
+        }
+      ],
+      "fuenteIds": [
+        "bcch-conceptos"
+      ]
+    },
+    {
+      "id": "c4",
+      "tipo": "idea",
+      "titulo": "Sin contar dos veces",
+      "texto": "Para no contar dos veces lo mismo, el PIB se basa en el valor agregado: lo que vale lo producido menos lo que se usó como insumo para producirlo.",
+      "fuenteIds": [
+        "bcch-produccion"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Valor agregado: lo que vale lo producido menos lo que se gastó en insumos</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><text x=\"20\" y=\"36\" text-anchor=\"start\" class=\"as-svg__label\" font-size=\"16\">lo que vale lo producido</text><rect x=\"20\" y=\"46\" width=\"280\" height=\"32\" rx=\"4\" class=\"as-svg__soft\"/><rect x=\"20\" y=\"46\" width=\"280\" height=\"32\" rx=\"4\" class=\"as-svg__ink\"/><text x=\"20\" y=\"112\" text-anchor=\"start\" class=\"as-svg__label\" font-size=\"16\">menos los insumos</text><rect x=\"20\" y=\"122\" width=\"100\" height=\"32\" rx=\"4\" class=\"as-svg__warm\"/><rect x=\"20\" y=\"122\" width=\"100\" height=\"32\" rx=\"4\" class=\"as-svg__ink\"/><rect x=\"120\" y=\"122\" width=\"180\" height=\"32\" rx=\"4\" class=\"as-svg__fill\"/><rect x=\"120\" y=\"122\" width=\"180\" height=\"32\" rx=\"4\" class=\"as-svg__ink\"/><text x=\"210\" y=\"144\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">valor agregado</text><text x=\"160\" y=\"186\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">así no se cuenta dos veces</text></svg>"
+    },
+    {
+      "id": "c5",
+      "tipo": "idea",
+      "titulo": "Tres maneras de mirarlo",
+      "texto": "El PIB se puede calcular con tres enfoques: la producción, el gasto y el ingreso. Las cuentas nacionales cuidan que los tres sean consistentes entre sí.",
+      "fuenteIds": [
+        "bcch-conceptos"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>Tres enfoques para calcular el PIB: producción, gasto e ingreso, que deben ser consistentes</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><defs><marker id=\"pib-mide-ah\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" class=\"as-svg__accent\"/></marker></defs><rect x=\"14\" y=\"24\" width=\"92\" height=\"36\" rx=\"6\" class=\"as-svg__warm\"/><rect x=\"14\" y=\"24\" width=\"92\" height=\"36\" rx=\"6\" class=\"as-svg__ink\"/><text x=\"60\" y=\"48\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"15\">producción</text><rect x=\"114\" y=\"24\" width=\"92\" height=\"36\" rx=\"6\" class=\"as-svg__warm\"/><rect x=\"114\" y=\"24\" width=\"92\" height=\"36\" rx=\"6\" class=\"as-svg__ink\"/><text x=\"160\" y=\"48\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">gasto</text><rect x=\"214\" y=\"24\" width=\"92\" height=\"36\" rx=\"6\" class=\"as-svg__warm\"/><rect x=\"214\" y=\"24\" width=\"92\" height=\"36\" rx=\"6\" class=\"as-svg__ink\"/><text x=\"260\" y=\"48\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">ingreso</text><line x1=\"60\" y1=\"64\" x2=\"132\" y2=\"108\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"2\" marker-end=\"url(#pib-mide-ah)\"/><line x1=\"160\" y1=\"64\" x2=\"160\" y2=\"104\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"2\" marker-end=\"url(#pib-mide-ah)\"/><line x1=\"260\" y1=\"64\" x2=\"188\" y2=\"108\" class=\"as-svg__ink as-svg__accent\" stroke-width=\"2\" marker-end=\"url(#pib-mide-ah)\"/><rect x=\"116\" y=\"112\" width=\"88\" height=\"40\" rx=\"8\" class=\"as-svg__fill\"/><rect x=\"116\" y=\"112\" width=\"88\" height=\"40\" rx=\"8\" class=\"as-svg__ink\"/><text x=\"160\" y=\"138\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"18\">PIB</text><text x=\"160\" y=\"182\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">los tres, consistentes</text></svg>"
+    },
+    {
+      "id": "c6",
+      "tipo": "pregunta",
+      "pregunta": "¿Quién elabora y difunde en Chile las cuentas nacionales, donde se calcula el PIB?",
+      "correctaId": "a",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "El Banco Central de Chile",
+          "retro": "¡Así es! El Banco Central es el responsable de elaborar y difundir las cuentas nacionales."
+        },
+        {
+          "id": "b",
+          "texto": "El Servicio de Impuestos Internos",
+          "retro": "No: el SII administra los impuestos. Las cuentas nacionales las elabora el Banco Central."
+        },
+        {
+          "id": "c",
+          "texto": "Cada empresa por separado",
+          "retro": "No: las cuentas nacionales las elabora y difunde el Banco Central de Chile."
+        }
+      ],
+      "fuenteIds": [
+        "bcch-conceptos"
+      ]
+    },
+    {
+      "id": "c7",
+      "tipo": "revelar",
+      "titulo": "Una pista cada mes",
+      "texto": "El PIB se calcula por trimestre y por año. ¿Hay alguna forma de seguir la actividad mes a mes?",
+      "revelado": "Sí: el Imacec, una estimación que resume la actividad de los distintos sectores en un mes. Su variación respecto del mismo mes del año anterior es una aproximación de cómo va el PIB.",
+      "fuenteIds": [
+        "bcch-conceptos",
+        "bcch-glosario"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>El PIB se publica por trimestre y por año; el Imacec resume la actividad de cada mes</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><text x=\"20\" y=\"34\" text-anchor=\"start\" class=\"as-svg__label\" font-size=\"16\">Imacec: cada mes</text><rect x=\"20\" y=\"44\" width=\"19\" height=\"26\" rx=\"3\" class=\"as-svg__fill\"/><rect x=\"20\" y=\"44\" width=\"19\" height=\"26\" rx=\"3\" class=\"as-svg__ink\"/><rect x=\"43.5\" y=\"44\" width=\"19\" height=\"26\" rx=\"3\" class=\"as-svg__fill\"/><rect x=\"43.5\" y=\"44\" width=\"19\" height=\"26\" rx=\"3\" class=\"as-svg__ink\"/><rect x=\"67\" y=\"44\" width=\"19\" height=\"26\" rx=\"3\" class=\"as-svg__fill\"/><rect x=\"67\" y=\"44\" width=\"19\" height=\"26\" rx=\"3\" class=\"as-svg__ink\"/><rect x=\"90.5\" y=\"44\" width=\"19\" height=\"26\" rx=\"3\" class=\"as-svg__fill\"/><rect x=\"90.5\" y=\"44\" width=\"19\" height=\"26\" rx=\"3\" class=\"as-svg__ink\"/><rect x=\"114\" y=\"44\" width=\"19\" height=\"26\" rx=\"3\" class=\"as-svg__fill\"/><rect x=\"114\" y=\"44\" width=\"19\" height=\"26\" rx=\"3\" class=\"as-svg__ink\"/><rect x=\"137.5\" y=\"44\" width=\"19\" height=\"26\" rx=\"3\" class=\"as-svg__fill\"/><rect x=\"137.5\" y=\"44\" width=\"19\" height=\"26\" rx=\"3\" class=\"as-svg__ink\"/><rect x=\"161\" y=\"44\" width=\"19\" height=\"26\" rx=\"3\" class=\"as-svg__fill\"/><rect x=\"161\" y=\"44\" width=\"19\" height=\"26\" rx=\"3\" class=\"as-svg__ink\"/><rect x=\"184.5\" y=\"44\" width=\"19\" height=\"26\" rx=\"3\" class=\"as-svg__fill\"/><rect x=\"184.5\" y=\"44\" width=\"19\" height=\"26\" rx=\"3\" class=\"as-svg__ink\"/><rect x=\"208\" y=\"44\" width=\"19\" height=\"26\" rx=\"3\" class=\"as-svg__fill\"/><rect x=\"208\" y=\"44\" width=\"19\" height=\"26\" rx=\"3\" class=\"as-svg__ink\"/><rect x=\"231.5\" y=\"44\" width=\"19\" height=\"26\" rx=\"3\" class=\"as-svg__fill\"/><rect x=\"231.5\" y=\"44\" width=\"19\" height=\"26\" rx=\"3\" class=\"as-svg__ink\"/><rect x=\"255\" y=\"44\" width=\"19\" height=\"26\" rx=\"3\" class=\"as-svg__fill\"/><rect x=\"255\" y=\"44\" width=\"19\" height=\"26\" rx=\"3\" class=\"as-svg__ink\"/><rect x=\"278.5\" y=\"44\" width=\"19\" height=\"26\" rx=\"3\" class=\"as-svg__fill\"/><rect x=\"278.5\" y=\"44\" width=\"19\" height=\"26\" rx=\"3\" class=\"as-svg__ink\"/><text x=\"20\" y=\"104\" text-anchor=\"start\" class=\"as-svg__label\" font-size=\"16\">PIB: cada trimestre</text><rect x=\"20\" y=\"114\" width=\"66\" height=\"26\" rx=\"3\" class=\"as-svg__soft\"/><rect x=\"20\" y=\"114\" width=\"66\" height=\"26\" rx=\"3\" class=\"as-svg__ink\"/><rect x=\"90.5\" y=\"114\" width=\"66\" height=\"26\" rx=\"3\" class=\"as-svg__soft\"/><rect x=\"90.5\" y=\"114\" width=\"66\" height=\"26\" rx=\"3\" class=\"as-svg__ink\"/><rect x=\"161\" y=\"114\" width=\"66\" height=\"26\" rx=\"3\" class=\"as-svg__soft\"/><rect x=\"161\" y=\"114\" width=\"66\" height=\"26\" rx=\"3\" class=\"as-svg__ink\"/><rect x=\"231.5\" y=\"114\" width=\"66\" height=\"26\" rx=\"3\" class=\"as-svg__soft\"/><rect x=\"231.5\" y=\"114\" width=\"66\" height=\"26\" rx=\"3\" class=\"as-svg__ink\"/><text x=\"160\" y=\"176\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">y también cada año</text></svg>"
+    },
+    {
+      "id": "c8",
+      "tipo": "dato",
+      "texto": "El Banco Central también calcula un Imacec no minero, que corresponde al Imacec sin la actividad minera.",
+      "fuenteIds": [
+        "bcch-glosario"
+      ],
+      "visual": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" class=\"as-svg\" role=\"img\"><title>El Imacec no minero corresponde al Imacec sin la actividad minera</title><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" rx=\"18\" class=\"as-svg__soft\"/><rect x=\"20\" y=\"40\" width=\"280\" height=\"50\" rx=\"6\" class=\"as-svg__soft\"/><rect x=\"20\" y=\"40\" width=\"280\" height=\"50\" rx=\"6\" class=\"as-svg__ink\"/><rect x=\"20\" y=\"40\" width=\"80\" height=\"50\" rx=\"6\" class=\"as-svg__warm\"/><rect x=\"20\" y=\"40\" width=\"80\" height=\"50\" rx=\"6\" class=\"as-svg__ink\"/><line x1=\"46\" y1=\"51\" x2=\"74\" y2=\"79\" class=\"as-svg__ink\" stroke-width=\"3\"/><line x1=\"46\" y1=\"79\" x2=\"74\" y2=\"51\" class=\"as-svg__ink\" stroke-width=\"3\"/><text x=\"60\" y=\"114\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">minería</text><text x=\"200\" y=\"70\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">resto de la actividad</text><text x=\"160\" y=\"152\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"17\">Imacec no minero:</text><text x=\"160\" y=\"176\" text-anchor=\"middle\" class=\"as-svg__label\" font-size=\"16\">excluye la minería</text></svg>"
+    }
+  ],
+  "resumen": {
+    "titulo": "El PIB",
+    "puntos": [
+      "El PIB resume el valor de lo que produce una economía en un trimestre o un año.",
+      "Se basa en el valor agregado para no contar dos veces lo mismo, y se puede calcular por producción, gasto o ingreso.",
+      "En Chile lo calcula el Banco Central; el Imacec da una aproximación mes a mes."
+    ]
+  },
+  "fuentes": [
+    {
+      "id": "bcch-conceptos",
+      "entidad": "Banco Central de Chile",
+      "titulo": "Cuentas Nacionales de Chile, métodos y fuentes de información: Capítulo 1, Aspectos conceptuales",
+      "url": "https://www.bcentral.cl/en/content/-/detalle/capitulo-i-aspectos-conceptuales",
+      "ubicacion": "Capítulo 1",
+      "afirmaciones": [
+        "El PIB sintetiza el valor total de la producción de una economía, para un período determinado, realizada por agentes (empresas, hogares y gobierno) que residen en el territorio nacional",
+        "El cuadro de oferta y utilización asegura la consistencia del PIB entre sus tres enfoques: producción, gasto e ingreso",
+        "Las cuentas se compilan en frecuencia trimestral y anual, en términos nominales y reales",
+        "El Banco Central de Chile es el ente responsable de la elaboración y difusión de las cuentas nacionales"
+      ],
+      "respalda": [
+        "c1",
+        "c2",
+        "c3",
+        "c5",
+        "c6",
+        "c7"
+      ],
+      "consultadaEl": "2026-12-30"
+    },
+    {
+      "id": "bcch-produccion",
+      "entidad": "Banco Central de Chile",
+      "titulo": "Cuentas Nacionales de Chile, métodos y fuentes de información: Capítulo 2, Perspectiva de la producción",
+      "url": "https://www.bcentral.cl/w/capitulo-ii-perspectiva-de-la-produccion-1",
+      "ubicacion": "Capítulo 2",
+      "afirmaciones": [
+        "El PIB es la medida de la producción generada en la economía en un periodo contable, por ejemplo, un año o un trimestre",
+        "El PIB está basado en el concepto de valor agregado, el valor de los bienes y servicios producidos en un periodo, libre de duplicaciones: la diferencia entre la producción y el consumo intermedio"
+      ],
+      "respalda": [
+        "c2",
+        "c4"
+      ],
+      "consultadaEl": "2026-12-30"
+    },
+    {
+      "id": "bcch-glosario",
+      "entidad": "Banco Central de Chile",
+      "titulo": "Informe de Política Monetaria, marzo 2021: Glosario",
+      "url": "https://www.bcentral.cl/documents/33528/2917755/Glosario_IPoM_2021.pdf/440b13ea-3657-a8f8-8982-0388ea305775?t=1617193043613",
+      "ubicacion": "Entradas Imacec e Imacec no minero",
+      "afirmaciones": [
+        "Imacec: estimación que resume la actividad de los distintos sectores económicos en un determinado mes; su variación interanual constituye una aproximación de la evolución mensual del PIB",
+        "Imacec no minero: corresponde al Imacec, excluyendo la actividad minería"
+      ],
+      "respalda": [
+        "c7",
+        "c8"
+      ],
+      "consultadaEl": "2026-12-30"
+    }
+  ],
+  "controlEditorial": {
+    "estado": "borrador",
+    "revisadoPor": null,
+    "fechaRevision": null
+  }
+}
